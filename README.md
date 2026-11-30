@@ -1,4 +1,11 @@
+![Banner](screenshots/repo_banner.png)
+
 # Medal of Honor: Heroes 2 (PSP) — Arabic Localization (التعريب الكامل)
+
+[![Status](https://img.shields.io/badge/Status-Complete-brightgreen.svg)]()
+[![Platform](https://img.shields.io/badge/Platform-PSP-informational.svg)]()
+[![Language: Arabic](https://img.shields.io/badge/Language-Arabic%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-gold.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 Complete Arabic fan localization, custom EA `FntM` Arabic font pipeline (13 fonts), `LOCH`/`LOCL` binary locale rebuilder, and verified FLIPS-compatible **BPS1** patch for **Medal of Honor: Heroes 2 (PSP, USA — `ULUS-10310`)**.
 
