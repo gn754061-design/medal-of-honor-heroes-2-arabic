@@ -1,0 +1,7 @@
+*.iso
+*.cso
+*.loc
+*.mfn
+*.bin
+*.bak
+__pycache__/

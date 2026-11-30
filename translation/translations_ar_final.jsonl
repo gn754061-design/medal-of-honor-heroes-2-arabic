@@ -1,0 +1,1974 @@
+{"id": 0, "en": "Infinite", "ar": "لا نهائي"}
+{"id": 1, "en": "Bronze Medal Awarded", "ar": "تم منح الوسام البرونزي"}
+{"id": 2, "en": "Gold Medal Awarded", "ar": "تم منح الوسام الذهبي"}
+{"id": 3, "en": "Silver Medal Awarded", "ar": "تم منح الوسام الفضي"}
+{"id": 4, "en": "Action", "ar": "تفاعل"}
+{"id": 5, "en": "Grenade", "ar": "قنبلة يدوية"}
+{"id": 6, "en": "Use Medkit", "ar": "استخدام حقيبة إسعاف"}
+{"id": 7, "en": "Activate Adrenaline", "ar": "تفعيل الأدرينالين"}
+{"id": 8, "en": "Aim", "ar": "تصويب"}
+{"id": 9, "en": "Look", "ar": "نظر"}
+{"id": 10, "en": "Recall Squad", "ar": "استدعاء الفرقة"}
+{"id": 11, "en": "Crouch/Prone", "ar": "انحناء/انبطاح"}
+{"id": 12, "en": "Jump/Stand", "ar": "قفز/وقوف"}
+{"id": 13, "en": "Mission Map", "ar": "خريطة المهمة"}
+{"id": 14, "en": "Melee", "ar": "قتال قريب"}
+{"id": 15, "en": "Move", "ar": "تحرك"}
+{"id": 16, "en": "Change Weapon", "ar": "تبديل السلاح"}
+{"id": 17, "en": "Not Used", "ar": "غير مستخدم"}
+{"id": 18, "en": "Pause", "ar": "إيقاف مؤقت"}
+{"id": 19, "en": "Reload", "ar": "إعادة التلقيم"}
+{"id": 20, "en": "Position Squad", "ar": "تمركز الفرقة"}
+{"id": 21, "en": "Fire", "ar": "إطلاق النار"}
+{"id": 22, "en": "Strafe", "ar": "حركة جانبية"}
+{"id": 23, "en": "Turn", "ar": "استدارة"}
+{"id": 24, "en": "Admin kick failed", "ar": "فشل طرد المشرف"}
+{"id": 25, "en": "Admin kick passed", "ar": "نجح طرد المشرف"}
+{"id": 26, "en": "Admin map change failed", "ar": "فشل تغيير الخريطة"}
+{"id": 27, "en": "Admin map change passed", "ar": "نجح تغيير الخريطة"}
+{"id": 28, "en": "Aim/Strafe Assist", "ar": "مساعدة التصويب والحركة"}
+{"id": 29, "en": "0123456789 AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz™", "ar": "0123456789 أبتثجحخدذرزسشصضطظعغفقكلمنهوي™"}
+{"id": 30, "en": "%1 %2", "ar": "%1 %2"}
+{"id": 31, "en": "Press 'Start button' to fill Primary Weapon.", "ar": "اضغط زر START لملء السلاح الرئيسي."}
+{"id": 32, "en": "%2 Ammo Full", "ar": "ذخيرة %2 ممتلئة"}
+{"id": 33, "en": "Ammo Full", "ar": "الذخيرة ممتلئة"}
+{"id": 34, "en": "Picked up %1 rounds of %2 ammo", "ar": "التقطت %1 طلقة من ذخيرة %2"}
+{"id": 35, "en": "Picked up 1 round of %1 ammo", "ar": "التقطت طلقة واحدة من ذخيرة %1"}
+{"id": 36, "en": "DONE", "ar": "تم"}
+{"id": 37, "en": "FIELD OPERATIONS MANUAL", "ar": "دليل العمليات الميدانية"}
+{"id": 38, "en": "TOP SECRET", "ar": "سري للغاية"}
+{"id": 39, "en": "VICTORY!", "ar": "نصر!"}
+{"id": 40, "en": "You now have the bomb!", "ar": "القنبلة بحوزتك الآن!"}
+{"id": 41, "en": "Peter", "ar": "بيتر"}
+{"id": 42, "en": "Daniel", "ar": "دانيال"}
+{"id": 43, "en": "Joel", "ar": "جويل"}
+{"id": 44, "en": "Willie", "ar": "ويلي"}
+{"id": 45, "en": "Demian", "ar": "ديميان"}
+{"id": 46, "en": "Ryan", "ar": "رايان"}
+{"id": 47, "en": "Tony", "ar": "توني"}
+{"id": 48, "en": "Walter", "ar": "والتر"}
+{"id": 49, "en": "Dave", "ar": "ديف"}
+{"id": 50, "en": "Rob", "ar": "روب"}
+{"id": 51, "en": "Garrett", "ar": "غاريت"}
+{"id": 52, "en": "Hanbeck", "ar": "هانبيك"}
+{"id": 53, "en": "Sami", "ar": "سامي"}
+{"id": 54, "en": "Dean", "ar": "دين"}
+{"id": 55, "en": "Jon", "ar": "جون"}
+{"id": 56, "en": "Jerry", "ar": "جيري"}
+{"id": 57, "en": "Clint", "ar": "كلينت"}
+{"id": 58, "en": "Stefan", "ar": "ستيفان"}
+{"id": 59, "en": "Josh", "ar": "جوش"}
+{"id": 60, "en": "Steve", "ar": "ستيف"}
+{"id": 61, "en": "Simon", "ar": "سايمون"}
+{"id": 62, "en": "Coby", "ar": "كوبي"}
+{"id": 63, "en": "Dom", "ar": "دوم"}
+{"id": 64, "en": "John", "ar": "جون"}
+{"id": 65, "en": "Matt", "ar": "مات"}
+{"id": 66, "en": "Daniel", "ar": "دانيال"}
+{"id": 67, "en": "Oliver", "ar": "أوليفر"}
+{"id": 68, "en": "Christopher", "ar": "كريستوفر"}
+{"id": 69, "en": "Brandon", "ar": "براندون"}
+{"id": 70, "en": "Bobby", "ar": "بوبي"}
+{"id": 71, "en": "Eric", "ar": "إريك"}
+{"id": 72, "en": "Jacques", "ar": "جاك"}
+{"id": 73, "en": "Andrea", "ar": "أندريا"}
+{"id": 74, "en": "Mike", "ar": "مايك"}
+{"id": 75, "en": "Alban", "ar": "ألبان"}
+{"id": 76, "en": "Adrien", "ar": "أدريان"}
+{"id": 77, "en": "Medal of Honor Heroes™ 2 Credits", "ar": "طاقم عمل MEDAL OF HONOR HEROES™ 2"}
+{"id": 78, "en": "Development Team", "ar": "فريق التطوير"}
+{"id": 79, "en": "Central Content & Technology", "ar": "المحتوى المركزي والتقنية"}
+{"id": 80, "en": "Leadership Team", "ar": "فريق القيادة"}
+{"id": 81, "en": "QA", "ar": "ضمان الجودة"}
+{"id": 82, "en": "Localization", "ar": "التعريب والترجمة"}
+{"id": 83, "en": "Marketing & PR", "ar": "التسويق والعلاقات العامة"}
+{"id": 84, "en": "Legal & Licensing", "ar": "الشؤون القانونية والتراخيص"}
+{"id": 85, "en": "Music by", "ar": "الموسيقى"}
+{"id": 86, "en": "Special Thanks", "ar": "شكر خاص"}
+{"id": 87, "en": "PRODUCER:", "ar": "المنتج:"}
+{"id": 88, "en": "Peter Choi", "ar": "PETER CHOI"}
+{"id": 90, "en": "DEVELOPMENT DIRECTOR:", "ar": "مدير التطوير:"}
+{"id": 91, "en": "Kevin Oh", "ar": "KEVIN OH"}
+{"id": 93, "en": "LEAD DESIGNER:", "ar": "كبير المصممين:"}
+{"id": 94, "en": "Matt Tomporowski", "ar": "MATT TOMPOROWSKI"}
+{"id": 96, "en": "PRODUCTION TEAM:", "ar": "فريق الإنتاج:"}
+{"id": 97, "en": "Willie Loh", "ar": "WILLIE LOH"}
+{"id": 98, "en": "Gregg McGillivray", "ar": "GREGG MCGILLIVRAY"}
+{"id": 99, "en": "Peder Skude", "ar": "PEDER SKUDE"}
+{"id": 100, "en": "Taylor Stewart", "ar": "TAYLOR STEWART"}
+{"id": 101, "en": "Dan Taylor", "ar": "DAN TAYLOR"}
+{"id": 103, "en": "DEVELOPMENT MANAGER:", "ar": "مدير التطوير:"}
+{"id": 104, "en": "Daniel Guillamot", "ar": "DANIEL GUILLAMOT"}
+{"id": 106, "en": "LEAD PROGRAMMER:", "ar": "كبير المبرمجين:"}
+{"id": 107, "en": "Sarah Yang", "ar": "SARAH YANG"}
+{"id": 109, "en": "PLATFORM LEAD PROGRAMMER:", "ar": "كبير مبرمجي المنصة:"}
+{"id": 110, "en": "Lance Wall", "ar": "LANCE WALL"}
+{"id": 112, "en": "PROGRAMMING TEAM:", "ar": "فريق البرمجة:"}
+{"id": 113, "en": "Aurelien Cordonnier", "ar": "AURELIEN CORDONNIER"}
+{"id": 114, "en": "Jun Fu", "ar": "JUN FU"}
+{"id": 115, "en": "Michael A. Jones", "ar": "MICHAEL A. JONES"}
+{"id": 116, "en": "Hong Thai Nguyen", "ar": "HONG THAI NGUYEN"}
+{"id": 117, "en": "Justin Price", "ar": "JUSTIN PRICE"}
+{"id": 118, "en": "James Saito", "ar": "JAMES SAITO"}
+{"id": 119, "en": "Andrea Schiel", "ar": "ANDREA SCHIEL"}
+{"id": 120, "en": "Bill Schnurr", "ar": "BILL SCHNURR"}
+{"id": 121, "en": "Mike Werner", "ar": "MIKE WERNER"}
+{"id": 124, "en": "LEAD ARTIST:", "ar": "كبير الفنانين:"}
+{"id": 125, "en": "Aryan Hanbeck", "ar": "ARYAN HANBECK"}
+{"id": 127, "en": "ART TEAM:", "ar": "فريق الرسوم:"}
+{"id": 128, "en": "Ivan Chan", "ar": "IVAN CHAN"}
+{"id": 129, "en": "Tam Huynh", "ar": "TAM HUYNH"}
+{"id": 130, "en": "Ken Lai", "ar": "KEN LAI"}
+{"id": 131, "en": "Josh Pulsifer", "ar": "JOSH PULSIFER"}
+{"id": 132, "en": "Clint Puritch", "ar": "CLINT PURITCH"}
+{"id": 133, "en": "Elliott Roessler", "ar": "ELLIOTT ROESSLER"}
+{"id": 134, "en": "Jason Rugge", "ar": "JASON RUGGE"}
+{"id": 135, "en": "Keith Walters", "ar": "KEITH WALTERS"}
+{"id": 137, "en": "INTERFACE DESIGN:", "ar": "تصميم الواجهة:"}
+{"id": 138, "en": "Justin Baker", "ar": "JUSTIN BAKER"}
+{"id": 140, "en": "TECHNICAL ART:", "ar": "الرسوم التقنية:"}
+{"id": 141, "en": "Edward Li", "ar": "EDWARD LI"}
+{"id": 142, "en": "Tetyana Manuylenko", "ar": "TETYANA MANUYLENKO"}
+{"id": 144, "en": "FRONT END LEAD PROGRAMMER:", "ar": "كبير مبرمجي الواجهة:"}
+{"id": 145, "en": "Demian Brecht", "ar": "DEMIAN BRECHT"}
+{"id": 147, "en": "FRONT END PROGRAMMING:", "ar": "برمجة الواجهة:"}
+{"id": 148, "en": "Johnson Tsai", "ar": "JOHNSON TSAI"}
+{"id": 150, "en": "AUDIO PROGRAMMING:", "ar": "برمجة الصوت:"}
+{"id": 151, "en": "Steven Liu", "ar": "STEVEN LIU"}
+{"id": 153, "en": "SOUND ARTIST:", "ar": "فنان الصوت:"}
+{"id": 154, "en": "Timothy W. Mehlenbacher", "ar": "TIMOTHY W. MEHLENBACHER"}
+{"id": 156, "en": "ART DIRECTOR:", "ar": "المدير الفني:"}
+{"id": 157, "en": "George Ashcroft", "ar": "GEORGE ASHCROFT"}
+{"id": 158, "en": "Terry Chui ", "ar": "TERRY CHUI"}
+{"id": 160, "en": "TECHNICAL DIRECTOR:", "ar": "المدير التقني:"}
+{"id": 161, "en": "Daniel Kennett", "ar": "DANIEL KENNETT"}
+{"id": 163, "en": "GROUP DEVELOPMENT DIRECTOR:", "ar": "مدير تطوير المجموعة:"}
+{"id": 164, "en": "Walter de Torres", "ar": "WALTER DE TORRES"}
+{"id": 166, "en": "DEVELOPMENT MANAGER:", "ar": "مدير التطوير:"}
+{"id": 167, "en": "Olivia Bogacki", "ar": "OLIVIA BOGACKI"}
+{"id": 168, "en": "Stephane Cayer", "ar": "STEPHANE CAYER"}
+{"id": 169, "en": "Patrick Coleman", "ar": "PATRICK COLEMAN"}
+{"id": 170, "en": "Julia Knot", "ar": "JULIA KNOT"}
+{"id": 171, "en": "Raymond Lum", "ar": "RAYMOND LUM"}
+{"id": 173, "en": "PROGRAMMING TEAM:", "ar": "فريق البرمجة:"}
+{"id": 174, "en": "Robert Basler", "ar": "ROBERT BASLER"}
+{"id": 175, "en": "John Bellini", "ar": "JOHN BELLINI"}
+{"id": 176, "en": "Nicolas Bergeron", "ar": "NICOLAS BERGERON"}
+{"id": 177, "en": "Rod Reddekopp", "ar": "ROD REDDEKOPP"}
+{"id": 178, "en": "Steve Watson", "ar": "STEVE WATSON"}
+{"id": 179, "en": "Tom Wilson", "ar": "TOM WILSON"}
+{"id": 181, "en": "ADDITIONAL PROGRAMMING:", "ar": "برمجة إضافية:"}
+{"id": 182, "en": "Alan Chung", "ar": "ALAN CHUNG"}
+{"id": 183, "en": "Jianghua Lu", "ar": "JIANGHUA LU"}
+{"id": 184, "en": "Michael Wong", "ar": "MICHAEL WONG"}
+{"id": 186, "en": "INTERFACE DESIGN:", "ar": "تصميم الواجهة:"}
+{"id": 187, "en": "Fayaz Ashraf", "ar": "FAYAZ ASHRAF"}
+{"id": 188, "en": "Tome Jozic", "ar": "TOME JOZIC"}
+{"id": 190, "en": "ART TEAM:", "ar": "فريق الرسوم:"}
+{"id": 191, "en": "Tom Bramall", "ar": "TOM BRAMALL"}
+{"id": 192, "en": "Phil Chow", "ar": "PHIL CHOW"}
+{"id": 193, "en": "Wayland Lo", "ar": "WAYLAND LO"}
+{"id": 194, "en": "Nick Small", "ar": "NICK SMALL"}
+{"id": 195, "en": "Blake Standard", "ar": "BLAKE STANDARD"}
+{"id": 196, "en": "Shawn Wagner", "ar": "SHAWN WAGNER"}
+{"id": 197, "en": "Kent Wilson", "ar": "KENT WILSON"}
+{"id": 199, "en": "PRODUCTION SUPPORT:", "ar": "دعم الإنتاج:"}
+{"id": 200, "en": "Darlene Desrosiers", "ar": "DARLENE DESROSIERS"}
+{"id": 201, "en": "Clara Sim", "ar": "CLARA SIM"}
+{"id": 203, "en": "SCREEN WRITER:", "ar": "كاتب السيناريو:"}
+{"id": 204, "en": "Raul Inglis", "ar": "RAUL INGLIS"}
+{"id": 206, "en": "VOICE TALENT:", "ar": "الأداء الصوتي:"}
+{"id": 207, "en": "Steve Bacic", "ar": "STEVE BACIC"}
+{"id": 208, "en": "Dexter Bell", "ar": "DEXTER BELL"}
+{"id": 209, "en": "Michael Dobson", "ar": "MICHAEL DOBSON"}
+{"id": 210, "en": "Anna Galvin", "ar": "ANNA GALVIN"}
+{"id": 211, "en": "Joe May", "ar": "JOE MAY"}
+{"id": 212, "en": "Douglas O'Keeffe", "ar": "DOUGLAS O'KEEFFE"}
+{"id": 213, "en": "Martin Van Steinburg", "ar": "MARTIN VAN STEINBURG"}
+{"id": 215, "en": "VIDEO EDITOR:", "ar": "مونتاج الفيديو:"}
+{"id": 216, "en": "Bruce MacKinnon", "ar": "BRUCE MACKINNON"}
+{"id": 218, "en": "AUDIO POST:", "ar": "معالجة الصوت:"}
+{"id": 219, "en": "Eric LeBlanc", "ar": "ERIC LEBLANC"}
+{"id": 220, "en": "Chris Popkey", "ar": "CHRIS POPKEY"}
+{"id": 222, "en": "EXECUTIVE PRODUCER:", "ar": "المنتج التنفيذي:"}
+{"id": 223, "en": "Dave McCarthy", "ar": "DAVE MCCARTHY"}
+{"id": 225, "en": "DIRECTOR, PRODUCT DEVELOPMENT:", "ar": "مدير تطوير المنتج:"}
+{"id": 226, "en": "Tony Lam", "ar": "TONY LAM"}
+{"id": 228, "en": "GROUP TECHNICAL DIRECTOR:", "ar": "المدير التقني للمجموعة:"}
+{"id": 229, "en": "Richard Seaborne", "ar": "RICHARD SEABORNE"}
+{"id": 231, "en": "QA MANAGERS:", "ar": "مديرو ضمان الجودة:"}
+{"id": 232, "en": "Terry Chan", "ar": "TERRY CHAN"}
+{"id": 233, "en": "Martin McQueen", "ar": "MARTIN MCQUEEN"}
+{"id": 234, "en": "Jason Schuss", "ar": "JASON SCHUSS"}
+{"id": 235, "en": "Carvy Spindler", "ar": "CARVY SPINDLER"}
+{"id": 237, "en": "QA TESTERS:", "ar": "مختبرو ضمان الجودة:"}
+{"id": 238, "en": "Ben Bolding-Jones", "ar": "BEN BOLDING-JONES"}
+{"id": 239, "en": "Dan Borthwick", "ar": "DAN BORTHWICK"}
+{"id": 240, "en": "Andrew Chan", "ar": "ANDREW CHAN"}
+{"id": 241, "en": "Eric Chan", "ar": "ERIC CHAN"}
+{"id": 242, "en": "John Ellenton", "ar": "JOHN ELLENTON"}
+{"id": 243, "en": "Matthew Freedman", "ar": "MATTHEW FREEDMAN"}
+{"id": 244, "en": "Jason Gandevia", "ar": "JASON GANDEVIA"}
+{"id": 245, "en": "Sam Gent", "ar": "SAM GENT"}
+{"id": 246, "en": "Richard Given", "ar": "RICHARD GIVEN"}
+{"id": 247, "en": "Michael Levesque", "ar": "MICHAEL LEVESQUE"}
+{"id": 248, "en": "Ian Matheson", "ar": "IAN MATHESON"}
+{"id": 249, "en": "Kris Pacardo", "ar": "KRIS PACARDO"}
+{"id": 250, "en": "Drew Stewart", "ar": "DREW STEWART"}
+{"id": 252, "en": "LOCALIZATION PRODUCTION:", "ar": "إنتاج الترجمة:"}
+{"id": 253, "en": "Sami Valkama", "ar": "SAMI VALKAMA"}
+{"id": 255, "en": "LOCALIZATION COORDINATION:", "ar": "تنسيق الترجمة:"}
+{"id": 256, "en": "Thomas Baedorff", "ar": "THOMAS BAEDORFF"}
+{"id": 257, "en": "Aurélie Bondon", "ar": "AURELIE BONDON"}
+{"id": 258, "en": "Chantal Cervoni", "ar": "CHANTAL CERVONI"}
+{"id": 259, "en": "Alvaro Corral", "ar": "ALVARO CORRAL"}
+{"id": 260, "en": "Marcel Elsner", "ar": "MARCEL ELSNER"}
+{"id": 261, "en": "Stefano Mozzi", "ar": "STEFANO MOZZI"}
+{"id": 262, "en": "Charles Ulbig", "ar": "CHARLES ULBIG"}
+{"id": 263, "en": "Ignacio Valladares", "ar": "IGNACIO VALLADARES"}
+{"id": 265, "en": "LOCALIZATION PROGRAMMING:", "ar": "برمجة الترجمة:"}
+{"id": 266, "en": "Mario Bergantiños", "ar": "MARIO BERGANTINOS"}
+{"id": 267, "en": "Sergio Diaz", "ar": "SERGIO DIAZ"}
+{"id": 268, "en": "Patrick C. Payne", "ar": "PATRICK C. PAYNE"}
+{"id": 269, "en": "Fernando San Nicolás Serrano", "ar": "FERNANDO SAN NICOLAS SERRANO"}
+{"id": 271, "en": "LOCALIZATION TESTING:", "ar": "اختبار الترجمة:"}
+{"id": 272, "en": "Ivan Barreras", "ar": "IVAN BARRERAS"}
+{"id": 273, "en": "Fausto Ceccarelli", "ar": "FAUSTO CECCARELLI"}
+{"id": 274, "en": "Israel Delgado", "ar": "ISRAEL DELGADO"}
+{"id": 275, "en": "Lucas Dupleix", "ar": "LUCAS DUPLEIX"}
+{"id": 276, "en": "Timothée Even", "ar": "TIMOTHEE EVEN"}
+{"id": 277, "en": "Lukas Kotrly", "ar": "LUKAS KOTRLY"}
+{"id": 278, "en": "Ross Mora", "ar": "ROSS MORA"}
+{"id": 279, "en": "Christian Müller", "ar": "CHRISTIAN MULLER"}
+{"id": 280, "en": "Tirdad Nosrati", "ar": "TIRDAD NOSRATI"}
+{"id": 281, "en": "Malte Ollroge", "ar": "MALTE OLLROGE"}
+{"id": 282, "en": "Selvaggia Salvati", "ar": "SELVAGGIA SALVATI"}
+{"id": 283, "en": "Hervé Trouilh", "ar": "HERVE TROUILH"}
+{"id": 285, "en": "NA PRODUCT MANAGER:", "ar": "مدير المنتج - أمريكا الشمالية:"}
+{"id": 286, "en": "Bryce Yang", "ar": "BRYCE YANG"}
+{"id": 288, "en": "EU PRODUCT MANAGER:", "ar": "مدير المنتج - أوروبا:"}
+{"id": 289, "en": "Peter O'Reilly", "ar": "PETER O'REILLY"}
+{"id": 291, "en": "DIRECTOR OF MARKETING:", "ar": "مدير التسويق:"}
+{"id": 292, "en": "Craig Owens", "ar": "CRAIG OWENS"}
+{"id": 294, "en": "VICE PRESIDENT OF MARKETING:", "ar": "نائب رئيس التسويق:"}
+{"id": 295, "en": "Clive Downie", "ar": "CLIVE DOWNIE"}
+{"id": 297, "en": "EUROPEAN MARKETING MANAGER:", "ar": "مدير التسويق الأوروبي:"}
+{"id": 298, "en": "Walter Grinberg", "ar": "WALTER GRINBERG"}
+{"id": 300, "en": "VICE PRESIDENT EUROPEAN MARKETING:", "ar": "نائب رئيس التسويق الأوروبي:"}
+{"id": 301, "en": "Rafael Martinez-Avial", "ar": "RAFAEL MARTINEZ-AVIAL"}
+{"id": 303, "en": "PUBLIC RELATIONS MANAGER:", "ar": "مدير العلاقات العامة:"}
+{"id": 304, "en": "Brooke Calahane", "ar": "BROOKE CALAHANE"}
+{"id": 306, "en": "PUBLIC RELATIONS COORDINATOR:", "ar": "منسق العلاقات العامة:"}
+{"id": 307, "en": "Palmira Farrow", "ar": "PALMIRA FARROW"}
+{"id": 309, "en": "COMMUNITY MANAGER:", "ar": "مدير المجتمع:"}
+{"id": 310, "en": "Justin Korthof", "ar": "JUSTIN KORTHOF"}
+{"id": 312, "en": "LEGAL APPROVALS:", "ar": "الموافقات القانونية:"}
+{"id": 313, "en": "Sue Garfield", "ar": "SUE GARFIELD"}
+{"id": 314, "en": "Lee Rawles", "ar": "LEE RAWLES"}
+{"id": 315, "en": "Alicia Truby", "ar": "ALICIA TRUBY"}
+{"id": 316, "en": "Alesia Young", "ar": "ALESIA YOUNG"}
+{"id": 318, "en": "Michael Giacchino", "ar": "MICHAEL GIACCHINO"}
+{"id": 320, "en": "Ashley Brookes", "ar": "ASHLEY BROOKES"}
+{"id": 321, "en": "Mike Brown", "ar": "MIKE BROWN"}
+{"id": 322, "en": "Nathan Charley", "ar": "NATHAN CHARLEY"}
+{"id": 323, "en": "Patrick Gilmore", "ar": "PATRICK GILMORE"}
+{"id": 324, "en": "Laura Hatch", "ar": "LAURA HATCH"}
+{"id": 325, "en": "John Paquette", "ar": "JOHN PAQUETTE"}
+{"id": 326, "en": "Jerry Siliverdis", "ar": "JERRY SILIVERDIS"}
+{"id": 327, "en": "Jennifer Tait", "ar": "JENNIFER TAIT"}
+{"id": 328, "en": "Piranha Games", "ar": "PIRANHA GAMES"}
+{"id": 329, "en": "© 2007 Getty Images", "ar": "© 2007 GETTY IMAGES"}
+{"id": 332, "en": "This product contains elements of the design,", "ar": "يحتوي هذا المنتج على عناصر من التصميم"}
+{"id": 333, "en": "code, and art from other console versions", "ar": "والبرمجة والرسوم من إصدارات أجهزة أخرى"}
+{"id": 334, "en": "of Medal of Honor™. The contributions of the", "ar": "للعبة MEDAL OF HONOR™. وقد كانت مساهمات"}
+{"id": 335, "en": "original teams have been invaluable in the", "ar": "الفرق الأصلية ذات قيمة كبيرة في"}
+{"id": 336, "en": "development of this product.", "ar": "تطوير هذا المنتج."}
+{"id": 339, "en": "Developed at EA Canada – WWW.EACANADA.COM", "ar": "تم التطوير في EA CANADA – WWW.EACANADA.COM"}
+{"id": 341, "en": "Press and Hold USE to Disarm the Bomb", "ar": "اضغط مطولا على زر الاستخدام لنزع القنبلة"}
+{"id": 342, "en": "Press and Hold USE to Arm the Bomb", "ar": "اضغط مطولا على زر الاستخدام لتفعيل القنبلة"}
+{"id": 343, "en": "Press and Hold USE to Set Charge", "ar": "اضغط مطولا على زر الاستخدام لزرع العبوة"}
+{"id": 344, "en": "This is bogus ToyBox text.", "ar": "هذا نص تجريبي غير صالح."}
+{"id": 345, "en": "Press 'Start button' to use the radio.", "ar": "اضغط زر START لاستخدام اللاسلكي."}
+{"id": 346, "en": "Hold 'L button' to use the radio", "ar": "اضغط مطولا على زر L لاستخدام اللاسلكي"}
+{"id": 347, "en": "Press USE to activate blast door.", "ar": "اضغط زر الاستخدام لتشغيل الباب المدرع."}
+{"id": 348, "en": "Hold 'L button' to activate blast door", "ar": "اضغط مطولا على زر L لتشغيل الباب المدرع"}
+{"id": 349, "en": "Coverfire!", "ar": "نيران تغطية!"}
+{"id": 350, "en": "Cautious", "ar": "حذر"}
+{"id": 351, "en": "Aggressive", "ar": "هجومي"}
+{"id": 352, "en": "Advance!", "ar": "تقدموا!"}
+{"id": 353, "en": "The enemy has taken your flag!", "ar": "استولى العدو على علمك!"}
+{"id": 354, "en": "The enemy has taken your flag!", "ar": "استولى العدو على علمك!"}
+{"id": 355, "en": "Allies flag returned", "ar": "تمت استعادة علم الحلفاء"}
+{"id": 356, "en": "Axis flag returned", "ar": "تمت استعادة علم المحور"}
+{"id": 357, "en": "Your team captured the flag", "ar": "استولى فريقك على العلم"}
+{"id": 358, "en": "Allies captured the flag", "ar": "استولى الحلفاء على العلم"}
+{"id": 359, "en": "Axis captured the flag", "ar": "استولى المحور على العلم"}
+{"id": 360, "en": "You have the enemy's flag", "ar": "علم العدو بحوزتك"}
+{"id": 361, "en": "You picked up the enemy's flag", "ar": "التقطت علم العدو"}
+{"id": 362, "en": "Your team has taken the enemy flag!", "ar": "استولى فريقك على علم العدو!"}
+{"id": 363, "en": "Play wirelessly against up to 7 of your friends.", "ar": "العب لاسلكيا ضد ما يصل إلى 7 من أصدقائك."}
+{"id": 364, "en": "Ad Hoc Stats and Service Record.", "ar": "إحصاءات AD HOC وسجل الخدمة."}
+{"id": 365, "en": "Assists you in aiming at the enemy.", "ar": "يساعدك في التصويب على العدو."}
+{"id": 366, "en": "Adjust the sensitivity of the aiming for both control schemes.", "ar": "ضبط حساسية التصويب لكلا نظامي التحكم."}
+{"id": 367, "en": "ALREADY VOTED", "ar": "تم التصويت مسبقا"}
+{"id": 368, "en": "Set if the Arcade Controls use the Wii Zapper configuration.", "ar": "تحديد استخدام إعداد WII ZAPPER في تحكم الأركيد."}
+{"id": 369, "en": "This Mission is locked. Complete the previous Mission in Arcade mode or in the Campaign to unlock.", "ar": "هذه المهمة مقفلة. أكمل المهمة السابقة في الأركيد أو الحملة لفتحها."}
+{"id": 370, "en": "In Arcade mode, the game controls your movement. You have unlimited ammo, and can shoot at Health Packs to replenish your health. Get ready to fire!", "ar": "في الأركيد تتحكم اللعبة بحركتك، مع ذخيرة غير محدودة وإمكانية إطلاق النار على حقائب الإسعاف لاستعادة صحتك. استعد لإطلاق النار!"}
+{"id": 371, "en": "Don't forget that you can play this mission in ARCADE mode. Just select ARCADE from the Main Menu.", "ar": "لا تنس أنه يمكنك لعب هذه المهمة في الأركيد. اختر الأركيد من القائمة الرئيسية."}
+{"id": 372, "en": "With your skills, maybe you want to play the Campaign mode?\n\nIf you move over to Campaign for the first time you will start at the first mission, but you can resume Arcade mode at any time from this point.", "ar": "بمهاراتك هذه، ربما تود تجربة الحملة؟\n\nعند الانتقال إلى الحملة لأول مرة ستبدأ من المهمة الأولى، ويمكنك استئناف الأركيد في أي وقت من هذه النقطة."}
+{"id": 373, "en": "If you move over to Campaign Mode you will have to start from the first level, but you can resume Arcade mode at any time from this point.", "ar": "عند الانتقال إلى الحملة ستبدأ من المستوى الأول، ويمكنك استئناف الأركيد في أي وقت من هذه النقطة."}
+{"id": 374, "en": "Automatically save your progress and stats. Recommended On.", "ar": "حفظ تقدمك وإحصاءاتك تلقائيا. يوصى بالتشغيل."}
+{"id": 375, "en": "View All Awards Achieved.", "ar": "عرض جميع الجوائز المحققة."}
+{"id": 376, "en": "Adjust Battle Chatter Volume.", "ar": "ضبط مستوى صوت محادثات المعركة."}
+{"id": 377, "en": "Set if the Bazooka is aimed with the Control Stick on the Nunchuk (Default) or by tilting the Wii Remote.", "ar": "تحديد تصويب البازوكا بعصا التحكم (افتراضي) أو بإمالة WII REMOTE."}
+{"id": 378, "en": "WE HAVE NOT IMPLEMETED THIS FEATURE. OPTION SHOULD BE CUT", "ar": "لم يتم تنفيذ هذه الميزة. يجب حذف هذا الخيار"}
+{"id": 379, "en": "Adjust the number of AI Bots.", "ar": "ضبط عدد مقاتلي الذكاء الاصطناعي."}
+{"id": 380, "en": "Adjust the number of Allied Bots.", "ar": "ضبط عدد مقاتلي الحلفاء."}
+{"id": 381, "en": "Adjust the number of Axis Bots.", "ar": "ضبط عدد مقاتلي المحور."}
+{"id": 382, "en": "Operation Avalanche", "ar": "عملية أفالانش"}
+{"id": 383, "en": "Operation Market Garden", "ar": "عملية ماركت غاردن"}
+{"id": 384, "en": "Battle of the Bulge", "ar": "معركة الثغرة"}
+{"id": 385, "en": "Play the Campaign mode to be able to control your character's movement for a different experience.", "ar": "العب وضع الحملة للتحكم بحركة شخصيتك وخوض تجربة مختلفة."}
+{"id": 386, "en": "Play the Campaign to go after Objectives unavailable in Arcade mode.", "ar": "العب الحملة لتحقيق أهداف غير متاحة في وضع الأركيد."}
+{"id": 387, "en": "Play the Campaign mode for the full story experience!", "ar": "العب وضع الحملة لتجربة القصة الكاملة!"}
+{"id": 388, "en": "Your Campaign Stats and Service Record.", "ar": "إحصائيات الحملة وسجل الخدمة الخاص بك."}
+{"id": 389, "en": "Or maybe you want to try this level on the Arcade mode?", "ar": "أم تريد تجربة هذه المرحلة في وضع الأركيد؟"}
+{"id": 390, "en": "Confirm Change Map to", "ar": "تأكيد تغيير الخريطة إلى"}
+{"id": 391, "en": "Confirm Change Game Type to", "ar": "تأكيد تغيير نوع اللعبة إلى"}
+{"id": 392, "en": "You need to increase your rank before you can lead this mission. Complete missions and earn medals to work towards your next rank promotion. Gold medals advance you quicker than Silver or Bronze medals.", "ar": "تحتاج لرفع رتبتك قبل قيادة هذه المهمة. أكمل المهام واجمع الأوسمة للترقية. الأوسمة الذهبية ترقيك أسرع من الفضية والبرونزية."}
+{"id": 393, "en": "Set which control scheme to play with.", "ar": "اختر نمط التحكم الذي تريد اللعب به."}
+{"id": 394, "en": "Change your control scheme.", "ar": "تغيير نمط التحكم الخاص بك."}
+{"id": 395, "en": "Create the vote!  Other players will be able to pass or fail your vote after it is created.", "ar": "أنشئ التصويت! سيتمكن اللاعبون الآخرون من الموافقة أو الرفض بعد إنشائه."}
+{"id": 396, "en": "Vote to Change Map to", "ar": "التصويت لتغيير الخريطة إلى"}
+{"id": 397, "en": "Vote to Kick Player", "ar": "التصويت لطرد اللاعب"}
+{"id": 398, "en": "Vote to Change Game Type to", "ar": "التصويت لتغيير نوع اللعبة إلى"}
+{"id": 399, "en": "The Dead Zone is the area on the screen where you can aim without affecting where you look. Change the size of the Dead Zone by moving the Control Stick or using the +Control Pad.", "ar": "المنطقة الميتة هي المساحة التي تصوب فيها دون تحريك الكاميرا. عدل حجمها عبر عصا التحكم أو لوحة الاتجاهات."}
+{"id": 400, "en": "Set the area where the crosshair will start to affect the camera.", "ar": "حدد المساحة التي يبدأ عندها مؤشر التصويب بتحريك الكاميرا."}
+{"id": 401, "en": "Delete a saved profile.", "ar": "حذف ملف شخصي محفوظ."}
+{"id": 402, "en": "Accept your changes and return to the previous screen.", "ar": "قبول التغييرات والعودة للشاشة السابقة."}
+{"id": 403, "en": "Green is recommended for beginners.", "ar": "ينصح بصعوبة مبتدئ للاعبين الجدد."}
+{"id": 404, "en": "1. This control scheme is adapted to the Wii Zapper.\n2. Movement and looking is controlled in the same way as in the ELITE control scheme, but some specific controls differ.\n3. Please see the TUTORIALS for details on the Wii Zapper control scheme.\n", "ar": "1. هذا النمط مخصص لوحدة WII ZAPPER.\n2. التحكم بالحركة والنظر مماثل لنمط النخبة، مع اختلاف بعض الأزرار.\n3. راجع الدروس التعليمية لتفاصيل تحكم WII ZAPPER.\n"}
+{"id": 405, "en": "For the EASY Control Scheme we recommend certain settings. Do you wish to set all the default settings for this control scheme?", "ar": "نوصي بإعدادات معينة لنمط التحكم السهل. هل تريد تطبيق جميع الإعدادات الافتراضية لهذا النمط؟"}
+{"id": 406, "en": "1. Walk forward or back by moving the Control Stick Forward or Back.\n2. Strafe by moving the Control Stick Left and Right.\n3. Aim with the Wii Remote and move the crosshair from the center of the screen to look up and down and to turn.\n", "ar": "1. تقدم أو تراجع بتحريك عصا التحكم للأمام أو الخلف.\n2. تحرك جانبيا بتحريك عصا التحكم يمينا ويسارا.\n3. صوب عبر WII REMOTE وحرك المؤشر من المركز للنظر للأعلى والأسفل والالتفاف.\n"}
+{"id": 407, "en": "Turn On or Off enemy indicators.", "ar": "تشغيل أو إيقاف مؤشرات الأعداء."}
+{"id": 408, "en": "The player can not injure teammates.", "ar": "لا يمكن للاعب إصابة زملائه."}
+{"id": 409, "en": "Allows the player to damage teammates.", "ar": "يسمح للاعب بإصابة زملائه."}
+{"id": 410, "en": "Damage to teammates is reflected back to the player.", "ar": "ينعكس الضرر الموجه للزملاء على اللاعب نفسه."}
+{"id": 411, "en": "Delete any existing files to free space.", "ar": "احذف أي ملفات موجودة لتوفير مساحة."}
+{"id": 412, "en": "Your team must find and hold various points on the map for an accumulating score. Once you achieve the target score your team wins.", "ar": "يجب على فريقك السيطرة على نقاط الخريطة لجمع النقاط. يفوز الفريق الذي يصل للهدف أولا."}
+{"id": 413, "en": "Find and grab the enemy flag then bring it back to your base for points.", "ar": "اعثر على علم العدو واستول عليه ثم أعده لقاعدتك لكسب النقاط."}
+{"id": 414, "en": "Your team's mission is to find the objective and demolish them. When all objectives have been destroyed your team is victorious.", "ar": "مهمة فريقك العثور على الأهداف وتدميرها. عند تدمير جميع الأهداف ينتصر فريقك."}
+{"id": 415, "en": "In Deathmatch you have no friends. Everyone is out to get you. Kill as many opponents as possible.", "ar": "في معركة الموت لا أصدقاء لك. الجميع يلاحقك. اقض على أكبر عدد ممكن من الخصوم."}
+{"id": 416, "en": "Hold this point as long as possible. Both teams will fight to control the one point. The longer you hold this point the more your points increase.", "ar": "دافع عن هذه النقطة لأطول وقت ممكن. يتنافس الفريقان للسيطرة عليها، وكلما صمدت زادت نقاطك."}
+{"id": 417, "en": "You get one chance to defeat the other team. If you died you must wait until the end of the round to try again.", "ar": "لديك فرصة واحدة لهزيمة الفريق الآخر. إذا قتلت فعليك الانتظار لنهاية الجولة للمحاولة مجددا."}
+{"id": 418, "en": "Your team must kill members of the other team. The team with the most kills wins.", "ar": "يجب على فريقك القضاء على أعضاء الفريق الآخر. الفريق صاحب أكبر عدد من القتلى يفوز."}
+{"id": 419, "en": "Select game mode.", "ar": "اختر وضع اللعب."}
+{"id": 420, "en": "Hero is recommended for expert players seeking to master the game.", "ar": "ينصح بصعوبة بطل للاعبين الخبراء الساعين لإتقان اللعبة."}
+{"id": 421, "en": "Help tips at the start of the maps.", "ar": "نصائح مساعدة عند بداية الخرائط."}
+{"id": 422, "en": "The Helper Arrow will guide you towards the next Objective", "ar": "سيرشدك سهم المساعدة نحو الهدف التالي"}
+{"id": 423, "en": "Congratulations! You made the Highscore list! Continue to enter your name.", "ar": "تهانينا! دخلت قائمة أعلى النقاط! تابع لإدخال اسمك."}
+{"id": 424, "en": "Adjust LEFT and RIGHT look speed.", "ar": "ضبط سرعة النظر يمينا ويسارا."}
+{"id": 425, "en": "Battle against up to 31 live players across the internet.", "ar": "قاتل ضد ما يصل إلى 31 لاعبا عبر الإنترنت."}
+{"id": 426, "en": "Set if Tutorials will appear in-game.", "ar": "تحديد ما إذا كانت الدروس التعليمية ستظهر أثناء اللعب."}
+{"id": 427, "en": "Swap UP and DOWN look control for the Bazooka Control Stick Controls.", "ar": "عكس النظر للأعلى والأسفل عند استخدام عصا التحكم للبازوكا."}
+{"id": 428, "en": "Swap LEFT and RIGHT look control.", "ar": "عكس تحكم النظر يمينا ويسارا."}
+{"id": 429, "en": "Swap ZOOM IN and ZOOM OUT controls for the sniper rifle.", "ar": "عكس أزرار التقريب والتبعيد لبندقية القنص."}
+{"id": 430, "en": "Swap UP and DOWN look control.", "ar": "عكس تحكم النظر للأعلى والأسفل."}
+{"id": 431, "en": "Confirm Kick Player", "ar": "تأكيد طرد اللاعب"}
+{"id": 432, "en": "Should \"%s\" be kicked out of the current game?", "ar": "هل يجب طرد \"%s\" من المباراة الحالية؟"}
+{"id": 433, "en": "Set the Number of Kills Needed to Complete the Round.", "ar": "حدد عدد القتلى المطلوب لإنهاء الجولة."}
+{"id": 434, "en": "Load your saved profile.", "ar": "تحميل ملفك الشخصي المحفوظ."}
+{"id": 435, "en": "Set the Lock On System ON/OFF. Only applicable to the Green difficulty setting.", "ar": "تشغيل أو إيقاف نظام التثبيت على الهدف. متاح فقط لصعوبة مبتدئ."}
+{"id": 436, "en": "Unlock this map by playing campaign and achieving awards.", "ar": "افتح هذه الخريطة عبر لعب الحملة وكسب الجوائز."}
+{"id": 437, "en": "Select map for the round.", "ar": "اختر خريطة الجولة."}
+{"id": 438, "en": "Obtained by completing the mission \"LIGHT THE WAY\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"أنر الطريق\" في وضع الحملة."}
+{"id": 439, "en": "Obtained by completing the mission \"TAKE THE AIRFIELD\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"السيطرة على المطار\" في وضع الحملة."}
+{"id": 440, "en": "Obtained by completing the mission \"CODE BREAKERS\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"فك الشيفرات\" في وضع الحملة."}
+{"id": 441, "en": "Obtained by completing the mission \"VILLAGE LIBERATION\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"تحرير القرية\" في وضع الحملة."}
+{"id": 442, "en": "Obtained by completing the mission \"CITY OFFENSIVE\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"الهجوم على المدينة\" في وضع الحملة."}
+{"id": 443, "en": "Obtained by completing the mission \"HOSTILE TERRITORY\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"أرض معادية\" في وضع الحملة."}
+{"id": 444, "en": "Obtained by completing the mission \"YOUR PAPERS, PLEASE.\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"أوراقك، من فضلك.\" في وضع الحملة."}
+{"id": 445, "en": "Obtained by completing the mission \"THE CHURCH\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"الكنيسة\" في وضع الحملة."}
+{"id": 446, "en": "Obtained by completing the mission \"THE BRIDGE\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"الجسر\" في وضع الحملة."}
+{"id": 447, "en": "Obtained by completing the mission \"THE COUNTER-ATTACK\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"الهجوم المضاد\" في وضع الحملة."}
+{"id": 448, "en": "Obtained by completing the mission \"ALONG THE RIVER\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"على طول النهر\" في وضع الحملة."}
+{"id": 449, "en": "Obtained by completing the mission \"STATION RAID\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"مداهمة المحطة\" في وضع الحملة."}
+{"id": 450, "en": "Obtained by completing the mission \"OUT FROM THE TRENCHES\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"الخروج من الخنادق\" في وضع الحملة."}
+{"id": 451, "en": "Obtained by completing the mission \"RECOVER THE PLANS\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"استعادة الخطط\" في وضع الحملة."}
+{"id": 452, "en": "Obtained by completing the mission \"END GAME\" in Campaign Mode.", "ar": "تحصل عليها بإكمال مهمة \"نهاية اللعبة\" في وضع الحملة."}
+{"id": 453, "en": "Set a max degree of freedom for looking UP and DOWN.", "ar": "حدد أقصى مدى لحرية النظر للأعلى والأسفل."}
+{"id": 454, "en": "Sink U-boats", "ar": "إغراق الغواصات"}
+{"id": 455, "en": "Destroy the Guns", "ar": "تدمير المدافع"}
+{"id": 456, "en": "Through the Sewers", "ar": "عبر المجاري"}
+{"id": 457, "en": "Destroy Train", "ar": "تدمير القطار"}
+{"id": 458, "en": "Monastery Assault", "ar": "اقتحام الدير"}
+{"id": 459, "en": "Base Demolition", "ar": "نسف القاعدة"}
+{"id": 460, "en": "Beach Attack", "ar": "هجوم الشاطئ"}
+{"id": 461, "en": "Downed Agent", "ar": "العميل المصاب"}
+{"id": 462, "en": "PORT", "ar": "الميناء"}
+{"id": 463, "en": "CITY", "ar": "المدينة"}
+{"id": 464, "en": "SEWERS", "ar": "المجاري"}
+{"id": 465, "en": "VILLAGE", "ar": "القرية"}
+{"id": 466, "en": "MONASTERY", "ar": "الدير"}
+{"id": 467, "en": "BASE", "ar": "القاعدة"}
+{"id": 468, "en": "BEACH", "ar": "الشاطئ"}
+{"id": 469, "en": "BOMBED CITY", "ar": "المدينة المقصوفة"}
+{"id": 470, "en": "Set if the Machine Gun can Lock On", "ar": "تحديد إمكانية تثبيت الرشاش على الهدف"}
+{"id": 471, "en": "Multiplayer Stats and Service Record", "ar": "إحصائيات اللعب الجماعي وسجل الخدمة"}
+{"id": 472, "en": "Adjust the Music Volume.", "ar": "ضبط مستوى صوت الموسيقى."}
+{"id": 473, "en": "Creating this game will automatically change your control scheme. If you do not want this, please change the Control Scheme setting for this game.", "ar": "إنشاء هذه المباراة سيغير نمط التحكم تلقائيا. إن لم ترغب بذلك، غير إعداد نمط التحكم لهذه المباراة."}
+{"id": 474, "en": "Joining this game will automatically change your control scheme. If you do not want this, please select another game.", "ar": "الانضمام لهذه المباراة سيغير نمط التحكم تلقائيا. إن لم ترغب بذلك، اختر مباراة أخرى."}
+{"id": 475, "en": "Create a new profile.", "ar": "إنشاء ملف شخصي جديد."}
+{"id": 476, "en": "Veteran is recommended for experienced players and those looking for a challenge.", "ar": "ينصح بصعوبة مخضرم للاعبين ذوي الخبرة والباحثين عن التحدي."}
+{"id": 477, "en": "Set the Number of Points Needed to Complete the Round.", "ar": "حدد عدد النقاط المطلوب لإنهاء الجولة."}
+{"id": 478, "en": "Set if the Pointer should be active in the menu system.", "ar": "تحديد ما إذا كان المؤشر نشطا في القوائم."}
+{"id": 479, "en": "Destroy the German U-boats", "ar": "دمر الغواصات الألمانية"}
+{"id": 480, "en": "Find a radio and contact OSS Control", "ar": "اعثر على لاسلكي وتواصل مع قيادة OSS"}
+{"id": 481, "en": "Secure the docks and advance to the city", "ar": "أمن الأرصفة وتقدم نحو المدينة"}
+{"id": 482, "en": "Find a sniper rifle and soften up the guardhouse", "ar": "اعثر على بندقية قنص وأضعف الحراسة"}
+{"id": 483, "en": "Find a way into the sub pens", "ar": "اعثر على طريق لدخول حظائر الغواصات"}
+{"id": 484, "en": "Assault the guardhouse and bazooka the fuel tank", "ar": "اقتحم نقطة الحراسة وفجر خزان الوقود بالبازوكا"}
+{"id": 485, "en": "Destroy the East and West anti-aircraft guns", "ar": "دمر المدافع المضادة للطائرات الشرقية والغربية"}
+{"id": 486, "en": "Destroy the rooftop anti-aircraft guns", "ar": "دمر المدافع المضادة للطائرات على الأسطح"}
+{"id": 487, "en": "Escape the city", "ar": "اهرب من المدينة"}
+{"id": 488, "en": "Find a radio and contact OSS Control", "ar": "اعثر على لاسلكي وتواصل مع قيادة OSS"}
+{"id": 489, "en": "Sabotage underground shelter", "ar": "خرب الملجأ تحت الأرض"}
+{"id": 490, "en": "Escape from the sewers", "ar": "اهرب من المجاري"}
+{"id": 491, "en": "Survive upper tunnel ambush", "ar": "انج من كمين النفق العلوي"}
+{"id": 492, "en": "Survive upper tunnel ambush", "ar": "انج من كمين النفق العلوي"}
+{"id": 493, "en": "Escape from the sewers", "ar": "اهرب من المجاري"}
+{"id": 494, "en": "Intercept the V2", "ar": "اعترض صاروخ V2"}
+{"id": 495, "en": "Flank the MMG", "ar": "التف حول الرشاش المتوسط"}
+{"id": 496, "en": "Secure the two farm-houses", "ar": "أمن المزرعتين"}
+{"id": 497, "en": "Use the mortar to hold off Axis reinforcements", "ar": "استخدم الهاون لصد تعزيزات المحور"}
+{"id": 498, "en": "Overrun the MMG with Baker Company", "ar": "اجتح موقع الرشاش مع سرية بيكر"}
+{"id": 499, "en": "Secure the MMG!", "ar": "سيطر على الرشاش المتوسط!"}
+{"id": 500, "en": "Take out Axis forces in the Monastery", "ar": "اقض على قوات المحور في الدير"}
+{"id": 501, "en": "Cover the squad as they secure the Courtyard", "ar": "غط الفرقة أثناء تأمين الفناء"}
+{"id": 502, "en": "Find a way to let the squad into the chapel", "ar": "اعثر على طريقة لإدخال الفرقة للكنيسة"}
+{"id": 503, "en": "Destroy the German convoy", "ar": "دمر القافلة الألمانية"}
+{"id": 504, "en": "Fight your way into the chapel", "ar": "شق طريقك قتالا إلى داخل الكنيسة"}
+{"id": 505, "en": "Soften up the courtyard with the sniper rifle", "ar": "أضعف دفاعات الفناء ببندقية القنص"}
+{"id": 506, "en": "Navigate the Minefield", "ar": "اعبر حقل الألغام"}
+{"id": 507, "en": "Destroy fuel tank", "ar": "دمر خزان الوقود"}
+{"id": 508, "en": "Infiltrate V2 Facility", "ar": "تسلل إلى منشأة V2"}
+{"id": 509, "en": "Find a way to sabotage V2 Production", "ar": "اعثر على طريقة لتخريب إنتاج V2"}
+{"id": 510, "en": "Escape", "ar": "اهرب"}
+{"id": 511, "en": "Use the sniper rifle to repel the assault.", "ar": "استخدم بندقية القنص لصد الهجوم."}
+{"id": 512, "en": "Get to the bunker at the end of the beach", "ar": "صل إلى التحصين في نهاية الشاطئ"}
+{"id": 513, "en": "Use a grenade to blow the ammo cache", "ar": "استخدم قنبلة يدوية لتفجير مخبأ الذخيرة"}
+{"id": 514, "en": "Breach the sea wall", "ar": "اخترق الجدار البحري"}
+{"id": 515, "en": "Meet with Captain Lasry and help extricate his intel", "ar": "التق بالنقيب لاسري وساعده على تهريب معلوماته"}
+{"id": 516, "en": "Rally with Baker Company on the other side of town", "ar": "التحم مع سرية بيكر على الطرف الآخر من البلدة"}
+{"id": 517, "en": "Find your way through the minefield", "ar": "اعثر على طريقك عبر حقل الألغام"}
+{"id": 518, "en": "Defend against Axis counterattack", "ar": "دافع ضد هجوم المحور المضاد"}
+{"id": 519, "en": "Escape the city", "ar": "اهرب من المدينة"}
+{"id": 520, "en": "Get off the sub before she blows!", "ar": "اخرج من الغواصة قبل أن تنفجر!"}
+{"id": 521, "en": "The squad's been overrun - let's move out!", "ar": "الفرقة محاصرة - لنتحرك!"}
+{"id": 522, "en": "Germans to the South - grab that sniper rifle!", "ar": "ألمان في الجنوب - التقط بندقية القنص!"}
+{"id": 523, "en": "Baker Company is pinned down - help them out!", "ar": "سرية بيكر تحت نيران كثيفة - ساعدهم!"}
+{"id": 524, "en": "Grab the Panzerschreck and blast the red fuel tank!", "ar": "التقط البانزرشريك وفجر خزان الوقود الأحمر!"}
+{"id": 525, "en": "Demo Complete! Thank you for playing!", "ar": "انتهت النسخة التجريبية! شكرا للعبك!"}
+{"id": 526, "en": "Shoot the torpedoes!", "ar": "أطلق النار على الطوربيدات!"}
+{"id": 527, "en": "More Nazis - take 'em out!", "ar": "المزيد من النازيين - اقض عليهم!"}
+{"id": 528, "en": "Watch out for snipers above", "ar": "احذر من القناصة في الأعلى"}
+{"id": 529, "en": "Press forward into the city - Baker Company will hold the area", "ar": "تقدم نحو المدينة - ستؤمن سرية بيكر المنطقة"}
+{"id": 530, "en": "The squad is pinned down - Help them out!", "ar": "الفرقة تحت نيران كثيفة - ساعدهم!"}
+{"id": 531, "en": "Get to safety!", "ar": "اذهب إلى بر الأمان!"}
+{"id": 532, "en": "Area secure!", "ar": "تم تأمين المنطقة!"}
+{"id": 533, "en": "Toss in a grenade!", "ar": "ارم قنبلة يدوية بالداخل!"}
+{"id": 534, "en": "Destroy the wood planks to let in your squadmates", "ar": "حطم الألواح الخشبية لإدخال رفاقك"}
+{"id": 535, "en": "Use the mortar to destroy the trucks", "ar": "استخدم الهاون لتدمير الشاحنات"}
+{"id": 536, "en": "Flank the snipers in the tower", "ar": "التف حول القناصة في البرج"}
+{"id": 537, "en": "Mission failed!", "ar": "فشلت المهمة!"}
+{"id": 538, "en": "Place explosives on the four columns!", "ar": "ازرع المتفجرات على الأعمدة الأربعة!"}
+{"id": 539, "en": "Are you sure you wish to quit the game?", "ar": "هل أنت متأكد من رغبتك في الخروج من اللعبة؟"}
+{"id": 540, "en": "Rank Achievements and Progress.", "ar": "إنجازات الرتبة والتقدم."}
+{"id": 541, "en": "Set if the screen should be frozen while reloading.", "ar": "تحديد ما إذا كانت الشاشة تتجمد أثناء إعادة التلقيم."}
+{"id": 542, "en": "Set if Tutorial Reminders will appear on the HUD in-game.", "ar": "تحديد ما إذا كانت تذكيرات الدروس ستظهر على الشاشة أثناء اللعب."}
+{"id": 543, "en": "Rename a Profile.", "ar": "إعادة تسمية ملف شخصي."}
+{"id": 544, "en": "Do you want to replay this mission or proceed to the next mission?", "ar": "هل تريد إعادة هذه المهمة أم الانتقال للمهمة التالية؟"}
+{"id": 545, "en": "This will reset all settings to default.", "ar": "سيؤدي هذا لإعادة جميع الإعدادات للافتراضي."}
+{"id": 546, "en": "Are you sure you wish to restart the mission?", "ar": "هل أنت متأكد من رغبتك في إعادة المهمة؟"}
+{"id": 547, "en": "Do you wish to restart the mission?", "ar": "هل تريد إعادة المهمة؟"}
+{"id": 548, "en": "Adjust the Time Length of each Round.", "ar": "ضبط المدة الزمنية لكل جولة."}
+{"id": 549, "en": "Number of Rounds", "ar": "عدد الجولات"}
+{"id": 550, "en": "Save your current profile.", "ar": "حفظ ملفك الشخصي الحالي."}
+{"id": 551, "en": "Set a score limit for the round.", "ar": "تحديد حد النقاط للجولة."}
+{"id": 552, "en": "Hold your ground against reinforcements", "ar": "اثبت في موقعك ضد التعزيزات"}
+{"id": 553, "en": "Intercept the U-boat shipping manifest", "ar": "اعترض بيان شحن الغواصات"}
+{"id": 554, "en": "Cover Baker Company with the Panzerschreck", "ar": "غط سرية بيكر باستخدام البانزرشريك"}
+{"id": 555, "en": "Eliminate the U-boat Commander", "ar": "اقض على قائد الغواصة"}
+{"id": 556, "en": "Find the Luftwaffe Me262 Schematics", "ar": "اعثر على مخططات طائرة ME262 الألمانية"}
+{"id": 557, "en": "Secure the Luftwaffe Reconnaissance Photos", "ar": "استول على صور استطلاع سلاح الجو الألماني"}
+{"id": 558, "en": "Steal the Documents C", "ar": "اسرق الوثائق C"}
+{"id": 559, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 560, "en": "Pickup the Italian Reconnaissance Reports", "ar": "التقط تقارير الاستطلاع الإيطالية"}
+{"id": 561, "en": "Steal the German Officer's Identification Papers", "ar": "اسرق أوراق هوية الضابط الألماني"}
+{"id": 562, "en": "Grab the maps detailing German Infantry Deployments", "ar": "استول على خرائط انتشار المشاة الألمان"}
+{"id": 563, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 564, "en": "Recover the British spy's communication papers", "ar": "استعد أوراق اتصالات الجاسوس البريطاني"}
+{"id": 565, "en": "Grab German Inventory Records", "ar": "استول على سجلات الجرد الألمانية"}
+{"id": 566, "en": "Steal an Italian officer's passport", "ar": "اسرق جواز سفر ضابط إيطالي"}
+{"id": 567, "en": "Find German Medical Reports", "ar": "اعثر على التقارير الطبية الألمانية"}
+{"id": 568, "en": "Find German V2 Weapon Research Papers", "ar": "اعثر على أبحاث سلاح V2 الألماني"}
+{"id": 569, "en": "Locate Maps of the German Supply Lines", "ar": "اعثر على خرائط خطوط الإمداد الألمانية"}
+{"id": 570, "en": "Locate German Supply Log Books", "ar": "اعثر على دفاتر سجلات الإمداد الألمانية"}
+{"id": 571, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 572, "en": "Clear the way back with the Panzerschreck", "ar": "افتح طريق العودة باستخدام البانزرشريك"}
+{"id": 573, "en": "Disable Axis officer car in the North District", "ar": "عطل سيارة ضابط المحور في الحي الشمالي"}
+{"id": 574, "en": "Obtain Axis troop deployment plans", "ar": "احصل على خطط انتشار قوات المحور"}
+{"id": 575, "en": "Disable Axis officer car in the South District", "ar": "عطل سيارة ضابط المحور في الحي الجنوبي"}
+{"id": 576, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 577, "en": "Locate German Field Report", "ar": "اعثر على التقرير الميداني الألماني"}
+{"id": 578, "en": "Find Maps of Netherlands Supply Lines", "ar": "اعثر على خرائط خطوط إمداد هولندا"}
+{"id": 579, "en": "Steal the Documents C", "ar": "اسرق الوثائق C"}
+{"id": 580, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 581, "en": "Secure German Command Instructions", "ar": "استول على تعليمات القيادة الألمانية"}
+{"id": 582, "en": "Find Communications to German Spy", "ar": "اعثر على اتصالات الجاسوس الألماني"}
+{"id": 583, "en": "Steal the Documents C", "ar": "اسرق الوثائق C"}
+{"id": 584, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 585, "en": "Find Document Detailing German Offensive", "ar": "اعثر على وثيقة تفاصيل الهجوم الألماني"}
+{"id": 586, "en": "Find German Documents describing Luftwaffe Numbers", "ar": "اعثر على وثائق أعداد سلاح الجو الألماني"}
+{"id": 587, "en": "Secure Maps Detailing German Targets", "ar": "استول على خرائط الأهداف الألمانية"}
+{"id": 588, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 589, "en": "Find the German Command Documents", "ar": "اعثر على وثائق القيادة الألمانية"}
+{"id": 590, "en": "Find the German Scientific Research Papers", "ar": "اعثر على أوراق الأبحاث العلمية الألمانية"}
+{"id": 591, "en": "Locate German General's Orders to Troops", "ar": "اعثر على أوامر الجنرال الألماني للقوات"}
+{"id": 592, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 593, "en": "Sabotage the generator", "ar": "خرب المولد الكهربائي"}
+{"id": 594, "en": "Uncover the scientist interrogation transcripts", "ar": "اكشف محاضر استجواب العلماء"}
+{"id": 595, "en": "Retrieve the POW list", "ar": "استعد قائمة أسرى الحرب"}
+{"id": 596, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 597, "en": "Find German Supply Records", "ar": "اعثر على سجلات الإمداد الألمانية"}
+{"id": 598, "en": "Secure the Maps to German Ammo Caches", "ar": "استول على خرائط مخابئ الذخيرة الألمانية"}
+{"id": 599, "en": "Capture the German Spy Photos", "ar": "استول على صور الجاسوس الألماني"}
+{"id": 600, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 601, "en": "Find the list of Surrounding Troop Armaments", "ar": "اعثر على قائمة تسليح القوات المحيطة"}
+{"id": 602, "en": "Grab the Allies spy drop of secret documents", "ar": "استول على وثائق جاسوس الحلفاء السرية"}
+{"id": 603, "en": "Steal the German Communications Transcripts", "ar": "اسرق محاضر الاتصالات الألمانية"}
+{"id": 604, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 605, "en": "Recover Stolen Supplies", "ar": "استعد الإمدادات المسروقة"}
+{"id": 606, "en": "Assassinate German Operative, Hans Kappler", "ar": "اغتل العميل الألماني، هانز كابلر"}
+{"id": 607, "en": "Assassinate German Officer, Karl Wolff", "ar": "اغتل الضابط الألماني، كارل وولف"}
+{"id": 608, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 609, "en": "Find Map of German Command Centers", "ar": "اعثر على خريطة مراكز القيادة الألمانية"}
+{"id": 610, "en": "Secure List of Belgian Political Prisoners", "ar": "استول على قائمة السجناء السياسيين البلجيكيين"}
+{"id": 611, "en": "Find the V2 rocket Scientific Research Papers", "ar": "اعثر على أوراق أبحاث صاروخ V2 العلمية"}
+{"id": 612, "en": "Steal the Documents D", "ar": "اسرق الوثائق D"}
+{"id": 613, "en": "Hold the village", "ar": "دافع عن القرية"}
+{"id": 614, "en": "Hook up with Baker Co. survivors", "ar": "التحم مع الناجين من سرية بيكر"}
+{"id": 615, "en": "Retrieve strike co-ordinates", "ar": "استعد إحداثيات القصف"}
+{"id": 616, "en": "Repel counter-attack", "ar": "صد الهجوم المضاد"}
+{"id": 617, "en": "Neutralize the SS officer stationed in the village", "ar": "اقض على ضابط SS المتمركز في القرية"}
+{"id": 618, "en": "Find the classified development schedule", "ar": "اعثر على جدول التطوير السري"}
+{"id": 619, "en": "Protect the Graveyard from the Axis counterattack", "ar": "احم المقبرة من هجوم المحور المضاد"}
+{"id": 620, "en": "Protect the motorcade from the Axis counterattack", "ar": "احم الموكب من هجوم المحور المضاد"}
+{"id": 621, "en": "Retrieve Uranium docket", "ar": "استعد ملف اليورانيوم"}
+{"id": 622, "en": "Find a radio and contact OSS Control", "ar": "اعثر على لاسلكي وتواصل مع قيادة OSS"}
+{"id": 623, "en": "Launch a suprise attack on the Axis reinforcements", "ar": "شن هجوما مفاجئا على تعزيزات المحور"}
+{"id": 624, "en": "Defend against rear attack", "ar": "دافع ضد الهجوم الخلفي"}
+{"id": 625, "en": "Radio OSS Control", "ar": "تواصل لاسلكيا مع قيادة OSS"}
+{"id": 626, "en": "Destroy anti-aircraft gun", "ar": "دمر المدفع المضاد للطائرات"}
+{"id": 627, "en": "Steal the warhead blue-prints", "ar": "اسرق مخططات الرأس الحربي"}
+{"id": 628, "en": "Use the Panzerschrek to clear the unloading area", "ar": "استخدم البانزرشريك لتطهير منطقة التفريغ"}
+{"id": 629, "en": "Steal the guards' duty roster", "ar": "اسرق جدول مناوبات الحراس"}
+{"id": 630, "en": "Retrieve shipping forecast", "ar": "استعد توقعات الشحن البحري"}
+{"id": 631, "en": "Rescue stranded squad", "ar": "أنقذ الفرقة العالقة"}
+{"id": 632, "en": "Retrieve POW records", "ar": "استعد سجلات أسرى الحرب"}
+{"id": 633, "en": "Take out SS agent", "ar": "اقض على عميل SS"}
+{"id": 634, "en": "Find a radio and contact HQ", "ar": "اعثر على لاسلكي وتواصل مع القيادة"}
+{"id": 635, "en": "Help Baker Company secure the Artillery Gun", "ar": "ساعد سرية بيكر على تأمين المدفعية"}
+{"id": 636, "en": "Adjust Sound Effects Volume.", "ar": "ضبط مستوى صوت المؤثرات."}
+{"id": 637, "en": "Set if the Shotgun should Auto Pump (Disable the gesture).", "ar": "تحديد التلقيم التلقائي لبندقية الصيد (تعطيل الإيماءة)."}
+{"id": 638, "en": "Your Skirmish Stats and Service Record.", "ar": "إحصائيات المناوشة وسجل الخدمة الخاص بك."}
+{"id": 639, "en": "Set if Sniper Rifle Zoom will be controlled by Distance or Twist.", "ar": "تحديد التحكم بتقريب بندقية القنص عبر المسافة أو التدوير."}
+{"id": 640, "en": "When ON the Sniper scope will center around where you were aiming.", "ar": "عند التشغيل يتمركز منظار القنص حول نقطة تصويبك."}
+{"id": 641, "en": "Accuracy", "ar": "الدقة"}
+{"id": 642, "en": "Enemies Killed", "ar": "الأعداء القتلى"}
+{"id": 643, "en": "Assists targeting an enemy while strafing.", "ar": "يساعد في التصويب على العدو أثناء الحركة الجانبية."}
+{"id": 644, "en": "Take out the three U-boats in the port area.", "ar": "دمر الغواصات الثلاث في منطقة الميناء."}
+{"id": 645, "en": "To protect the Allied bombers, five Anti-Air gun batteries need to be knocked out.", "ar": "لحماية قاذفات الحلفاء، يجب تدمير خمس بطاريات مضادة للطائرات."}
+{"id": 646, "en": "The Germans have holed up underground. Go take them out while staying safe from our bombardment.", "ar": "تحصن الألمان تحت الأرض. اقض عليهم مع الاحتماء من قصفنا."}
+{"id": 647, "en": "Fight your way through the fields to the Train Station. Whatever is on that train is too important to let go.", "ar": "شق طريقك عبر الحقول لمحطة القطار. ما على متنه أهم من أن يفلت."}
+{"id": 648, "en": "A key figure has set up a base of operations in a remote monastery. Crack the defenses and get whatever information you can.", "ar": "أقام قيادي بارز قاعدة عمليات في دير ناء. اخترق الدفاعات واجمع ما أمكن من معلومات."}
+{"id": 649, "en": "The time has come to put a permanent end to the Fuhrer's pet project. You're our only hope.", "ar": "حان الوقت لإنهاء مشروع الفوهرر نهائيا. أنت أملنا الوحيد."}
+{"id": 650, "en": "Land on the beach with the 5th Rangers, and push through the German defenses.", "ar": "اهبط على الشاطئ مع كتيبة الرينجرز الخامسة، واخترق الدفاعات الألمانية."}
+{"id": 651, "en": "Navigate through the minefield and retrieve the information from the downed agent.", "ar": "اعبر حقل الألغام واستعد المعلومات من العميل المصاب."}
+{"id": 652, "en": "Auto team-balance enabled.  Selecting this team would unbalance the teams.  Please select a different team.", "ar": "توازن الفرق التلقائي مفعل. اختيار هذا الفريق سيخل بالتوازن. يرجى اختيار فريق آخر."}
+{"id": 653, "en": "Set a time limit for the round.", "ar": "تحديد حد زمني للجولة."}
+{"id": 654, "en": "You are the only player in this game. No one to kick.", "ar": "أنت اللاعب الوحيد في هذه المباراة. لا يوجد أحد لطرده."}
+{"id": 655, "en": "Congratulations!  You have completed the CAMPAIGN MODE on Green.  To view all your awards select SERVICE RECORDS from the MAIN MENU.", "ar": "تهانينا! لقد أكملت وضع الحملة بصعوبة مبتدئ. لعرض جوائزك اختر سجل الخدمة من القائمة الرئيسية."}
+{"id": 656, "en": "Congratulations!  You have completed the CAMPAIGN MODE on Veteran.  To view all your awards select SERVICE RECORDS from the MAIN MENU.", "ar": "تهانينا! لقد أكملت وضع الحملة بصعوبة مخضرم. لعرض جوائزك اختر سجل الخدمة من القائمة الرئيسية."}
+{"id": 657, "en": "Congratulations!  You have completed the CAMPAIGN MODE on Hero.  To view all your awards select SERVICE RECORDS from the MAIN MENU.", "ar": "تهانينا! لقد أكملت وضع الحملة بصعوبة بطل. لعرض جوائزك اختر سجل الخدمة من القائمة الرئيسية."}
+{"id": 658, "en": "Congratulations, you’ve unlocked the next Mission!", "ar": "تهانينا، لقد فتحت المهمة التالية!"}
+{"id": 659, "en": "Congratulations! You have been promoted to %s.", "ar": "تهانينا! تمت ترقيتك إلى %s."}
+{"id": 660, "en": "Your screen will center itself when you move.", "ar": "ستتمركز الشاشة تلقائيا عند تحركك."}
+{"id": 661, "en": "Adjust UP and DOWN look speed.", "ar": "ضبط سرعة النظر للأعلى والأسفل."}
+{"id": 662, "en": "A vote is currently in progress. Cast your vote!", "ar": "يوجد تصويت جار حاليا. أدل بصوتك!"}
+{"id": 663, "en": "Initiate a vote to kick a player.", "ar": "بدء تصويت لطرد لاعب."}
+{"id": 664, "en": "Do you want to initiate a vote to kick %1?", "ar": "هل تريد بدء تصويت لطرد %1؟"}
+{"id": 665, "en": "Initiate a vote on the next map.", "ar": "بدء تصويت على الخريطة التالية."}
+{"id": 666, "en": "If you are using the Wii Zapper, do not forget to choose the Wii Zapper controls when starting a Mission.", "ar": "إذا كنت تستخدم WII ZAPPER، لا تنس اختيار تحكم WII ZAPPER عند بدء المهمة."}
+{"id": 667, "en": "Set if 'Triangle button' or 'R button' is used for FIRE. The other button will be mapped to GUNSIGHT.", "ar": "حدد استخدام زر المثلث أو زر R لإطلاق النار. وسيخصص الزر الآخر للتصويب."}
+{"id": 668, "en": "Document Added to Inventory!", "ar": "أضيفت الوثيقة إلى المخزون!"}
+{"id": 669, "en": "Press USE to Pickup OSS Document", "ar": "اضغط زر الاستخدام لالتقاط وثيقة OSS"}
+{"id": 670, "en": "Press 'L button' to Pickup OSS Document", "ar": "اضغط زر L لالتقاط وثيقة OSS"}
+{"id": 671, "en": "ESRB Notice: Game Experience May Change During Online Play", "ar": "تنبيه ESRB: قد تتغير تجربة اللعب أثناء الاتصال بالإنترنت"}
+{"id": 672, "en": "Please enter a game name from 1-4 characters", "ar": "يرجى إدخال اسم لعبة من 1 إلى 4 أحرف"}
+{"id": 673, "en": "Could not connect to game room", "ar": "تعذر الاتصال بغرفة اللعب"}
+{"id": 674, "en": "The game room is full", "ar": "غرفة اللعب ممتلئة"}
+{"id": 675, "en": "Could not connect to game room", "ar": "تعذر الاتصال بغرفة اللعب"}
+{"id": 676, "en": "Could not connect to host", "ar": "تعذر الاتصال بالمضيف"}
+{"id": 677, "en": "FILTER OPTIONS", "ar": "خيارات التصفية"}
+{"id": 678, "en": "%dH", "ar": "%d س"}
+{"id": 679, "en": "REFRESH", "ar": "تحديث"}
+{"id": 680, "en": "Unable to connect to the network.  Please check your network settings.", "ar": "تعذر الاتصال بالشبكة. يرجى التحقق من إعدادات الشبكة."}
+{"id": 681, "en": "Aim Assist", "ar": "مساعدة التصويب"}
+{"id": 682, "en": "Area", "ar": "المنطقة"}
+{"id": 683, "en": "Teamkill Auto Kick", "ar": "طرد تلقائي لقتل الزملاء"}
+{"id": 684, "en": "Autobalance", "ar": "توازن تلقائي"}
+{"id": 685, "en": "DOM", "ar": "هيمنة"}
+{"id": 686, "en": "Controls", "ar": "التحكم"}
+{"id": 687, "en": "INF", "ar": "تسلل"}
+{"id": 688, "en": "DEM", "ar": "تدمير"}
+{"id": 689, "en": "DM", "ar": "موت"}
+{"id": 690, "en": "SCR", "ar": "نقاط"}
+{"id": 691, "en": "Your entry is invalid. It must start with a letter or number, and contain only letters, numbers, and spaces.", "ar": "إدخالك غير صالح. يجب أن يبدأ بحرف أو رقم، ويحتوي فقط على أحرف وأرقام ومسافات."}
+{"id": 692, "en": "FILTER OPTIONS", "ar": "خيارات التصفية"}
+{"id": 693, "en": "Friendly Fire", "ar": "نيران صديقة"}
+{"id": 694, "en": "Map Selected", "ar": "الخريطة المختارة"}
+{"id": 695, "en": "Game Mode", "ar": "وضع اللعب"}
+{"id": 696, "en": "Game Name", "ar": "اسم اللعبة"}
+{"id": 697, "en": "Your entry is invalid. It must contain at least 3 characters, start with a letter or number, and contain only letters, numbers, and spaces.", "ar": "إدخالك غير صالح. يجب ألا يقل عن 3 أحرف، ويبدأ بحرف أو رقم، ويحتوي فقط على أحرف وأرقام ومسافات."}
+{"id": 698, "en": "Score Limit", "ar": "حد النقاط"}
+{"id": 699, "en": "HTL", "ar": "صمود"}
+{"id": 700, "en": "BL", "ar": "جبهة"}
+{"id": 701, "en": "Mode", "ar": "الوضع"}
+{"id": 702, "en": "Map", "ar": "الخريطة"}
+{"id": 703, "en": "Mode", "ar": "الوضع"}
+{"id": 704, "en": "No more games can be created in this lobby right now.", "ar": "لا يمكن إنشاء المزيد من المباريات في هذه الردهة الآن."}
+{"id": 705, "en": "Password", "ar": "كلمة المرور"}
+{"id": 706, "en": "Ping", "ar": "الاتصال"}
+{"id": 707, "en": "Plyrs", "ar": "اللاعبون"}
+{"id": 708, "en": "Point Limit", "ar": "حد النقاط"}
+{"id": 709, "en": "Round Time", "ar": "وقت الجولة"}
+{"id": 710, "en": "Number of Rounds", "ar": "عدد الجولات"}
+{"id": 711, "en": "TDM", "ar": "جماعي"}
+{"id": 712, "en": "Autobalance", "ar": "توازن تلقائي"}
+{"id": 713, "en": "Teamkill Limit", "ar": "حد قتل الزملاء"}
+{"id": 714, "en": "WEAPONS ALLOWED", "ar": "الأسلحة المسموحة"}
+{"id": 715, "en": "No Games", "ar": "لا توجد مباريات"}
+{"id": 716, "en": "No Players", "ar": "لا يوجد لاعبون"}
+{"id": 717, "en": "Domination", "ar": "الهيمنة"}
+{"id": 718, "en": "Infiltration", "ar": "التسلل"}
+{"id": 719, "en": "Demolition", "ar": "التدمير"}
+{"id": 720, "en": "Deathmatch", "ar": "معركة الموت"}
+{"id": 721, "en": "Hold the Line", "ar": "الصمود في الخط"}
+{"id": 722, "en": "Battlelines", "ar": "خطوط القتال"}
+{"id": 723, "en": "Max Players", "ar": "أقصى عدد لاعبين"}
+{"id": 724, "en": "Ranked", "ar": "مصنف"}
+{"id": 725, "en": "Team Deathmatch", "ar": "معركة الموت الجماعية"}
+{"id": 726, "en": "PLAYERS IN GAME", "ar": "اللاعبون في المباراة"}
+{"id": 727, "en": "COMMUNITY TOP 100", "ar": "أفضل 100 في المجتمع"}
+{"id": 728, "en": "COMMUNITY WEAPON LEADERS", "ar": "متصدرو الأسلحة في المجتمع"}
+{"id": 729, "en": "EA TOP 100", "ar": "أفضل 100 في EA"}
+{"id": 730, "en": "EA WEAPON LEADERS", "ar": "متصدرو الأسلحة في EA"}
+{"id": 731, "en": "MY COMMUNITY LEADERBOARD", "ar": "لوحة صدارة المجتمع الخاصة بي"}
+{"id": 732, "en": "MY EA LEADERBOARD", "ar": "لوحة صدارة EA الخاصة بي"}
+{"id": 733, "en": "LOBBY", "ar": "الردهة"}
+{"id": 734, "en": "Your Field Operations Manual will guide you through the first part of your mission and teach you the basics you need to survive.", "ar": "سيرشدك دليل العمليات الميدانية خلال الجزء الأول من مهمتك ويعلمك أساسيات البقاء."}
+{"id": 735, "en": "Through the Pause Menu you can change controller settings and options, and view tutorials for more advanced controls.", "ar": "من قائمة الإيقاف المؤقت يمكنك تغيير إعدادات التحكم والخيارات، وعرض الدروس للتحكم المتقدم."}
+{"id": 736, "en": "1. With ELITE controls, strafe by moving 'Analog button' left and right.\n2. Walk by moving 'Analog button' up or down.", "ar": "1. بتحكم النخبة، تحرك جانبيا بدفع عصا التحكم يمينا ويسارا.\n2. امش بدفع عصا التحكم للأعلى أو الأسفل."}
+{"id": 737, "en": "3. Aim the Wii Remote away from the center of the screen to look up and down and to turn.\n4. Fire by pressing 'Triangle button'.", "ar": "3. وجه ريموت WII بعيدا عن وسط الشاشة للنظر للأعلى والأسفل والالتفاف.\n4. أطلق النار بضغط زر المثلث."}
+{"id": 738, "en": "Only Primary Objectives are shown on the Compass. Not all objectives will be clearly outlined.", "ar": "تظهر الأهداف الرئيسية فقط على البوصلة. ليست كل الأهداف محددة بوضوح."}
+{"id": 739, "en": "Secondary Objectives are not critical to your mission but keep your eyes open for documents, safes and other targets of opportunity…", "ar": "الأهداف الثانوية ليست حاسمة لمهمتك، لكن ابحث عن الوثائق والخزائن والأهداف الإضافية..."}
+{"id": 740, "en": "The crosshair turns red when a Lock On is possible. When in range, Lock On to an enemy by pressing and holding 'R button'.", "ar": "يتحول مؤشر التصويب للأحمر عند إمكانية التثبيت. ضمن المدى، ثبت على العدو بالضغط المطول على زر R."}
+{"id": 741, "en": "You will stay Locked On until the enemy is taken out, or you lose line of sight. (This feature is only available in Green Campaign)", "ar": "سيبقى التثبيت حتى القضاء على العدو أو فقدان الرؤية. (متاحة فقط في حملة مبتدئ)"}
+{"id": 742, "en": "Press and hold 'L button' to lock the camera and pick off multiple targets without turning.", "ar": "اضغط مطولا على زر L لتثبيت الكاميرا وإصابة عدة أهداف دون الالتفاف."}
+{"id": 743, "en": "This feature is only available on the ELITE control scheme.", "ar": "هذه الميزة متاحة فقط في نمط تحكم النخبة."}
+{"id": 744, "en": "1. To crouch and take cover, press 'DPadD button'. \n2. To stand up, press 'DPadD button' again.", "ar": "1. للانحناء والاحتماء، اضغط زر الأسفل.\n2. للوقوف، اضغط زر الأسفل مجددا."}
+{"id": 745, "en": "Tip: Crouch behind cover to avoid enemy fire.", "ar": "نصيحة: انحن خلف الساتر لتفادي نيران العدو."}
+{"id": 746, "en": "Press 'L button' and push the Nunchuk to the left to do a 180 degrees Quick Turn.", "ar": "اضغط زر L وادفع النانشوك يسارا للالتفاف السريع 180 درجة."}
+{"id": 747, "en": "In the heat of the battle this enables you to quickly spin around and look behind you.", "ar": "في خضم المعركة، يتيح لك هذا الاستدارة سريعا والنظر خلفك."}
+{"id": 748, "en": "When you are taking damage, the screen will turn red to indicate the direction of incoming fire, and your vision will be affected.", "ar": "عند تلقي الضرر، تحمر الشاشة لتحديد اتجاه النيران وتتأثر رؤيتك."}
+{"id": 749, "en": "When your health reaches a critical level, crouch behind cover to recuperate. You'll soon be fit to fight.", "ar": "عندما تصل صحتك لمستوى حرج، انحن خلف ساتر للتعافي وستعود للقتال سريعا."}
+{"id": 750, "en": "Press 'Select button' any time to go to the Pause Menu.", "ar": "اضغط زر SELECT في أي وقت لفتح قائمة الإيقاف المؤقت."}
+{"id": 751, "en": "From the Pause Menu, you can change your settings, view the tutorials and more.", "ar": "من قائمة الإيقاف المؤقت يمكنك تغيير الإعدادات وعرض الدروس والمزيد."}
+{"id": 752, "en": "In Multiplayer games, press 'Square button' to bring up the Command Messenger.", "ar": "في اللعب الجماعي، اضغط زر المربع لفتح مرسل الأوامر."}
+{"id": 753, "en": "The Command Messenger is only available in Multiplayer and lets you send quick messages to teammates.", "ar": "مرسل الأوامر متاح في اللعب الجماعي فقط ويتيح إرسال رسائل سريعة لزملائك."}
+{"id": 754, "en": "The HUD will indicate when you are near a stationary weapon or any other object you can interact with.", "ar": "ستنبهك الشاشة عند الاقتراب من سلاح ثابت أو أي عنصر يمكن التفاعل معه."}
+{"id": 755, "en": "Press 'Start button' to use the weapon or interact with the object.", "ar": "اضغط زر START لاستخدام السلاح أو التفاعل مع العنصر."}
+{"id": 756, "en": "Press and hold 'X button' to go into Gunsight mode (useful for getting headshots!).", "ar": "اضغط مطولا على زر X لوضع التصويب الدقيق (مفيد لإصابات الرأس!)."}
+{"id": 757, "en": "If you crouch and activate the Gunsight behind low cover, you will automatically peek over.", "ar": "إذا انحنيت وفعلت التصويب الدقيق خلف ساتر منخفض، ستطل تلقائيا من فوقه."}
+{"id": 758, "en": "When aiming through the Gunsight (hold 'X button'), tilt the Nunchuk to either side to lean out.", "ar": "أثناء التصويب الدقيق (بضغط زر X مطولا)، أمل النانشوك لأي جانب للميل للخارج."}
+{"id": 759, "en": "Tip: This is especially useful in urban areas with a lot of high cover.", "ar": "نصيحة: هذا مفيد خاصة في المناطق الحضرية ذات السواتر العالية."}
+{"id": 760, "en": "Press 'DPadL button' or 'DPadR button' to toggle between the weapons you are carrying.", "ar": "اضغط زر اليسار أو اليمين للتبديل بين الأسلحة التي تحملها."}
+{"id": 761, "en": "Press 'Start button' to swap the weapon you have equipped for any weapon you find on the battlefield.", "ar": "اضغط زر START لتبديل سلاحك الحالي بأي سلاح تجده في ساحة المعركة."}
+{"id": 762, "en": "To reload, give the Wii Remote a quick shake (flick Wii Remote up or down).", "ar": "لإعادة التلقيم، هز ريموت WII سريعا (حركه للأعلى أو الأسفل)."}
+{"id": 763, "en": "Tactical reloads will give you an advantage on the battlefield, so manage your ammo well.", "ar": "إعادة التلقيم التكتيكية تمنحك أفضلية في المعركة، لذا أدر ذخيرتك جيدا."}
+{"id": 764, "en": "To perform a melee attack, thrust the Wii Remote and Nunchuk forward.", "ar": "لتنفيذ هجوم قتال قريب، ادفع ريموت WII والنانشوك للأمام."}
+{"id": 765, "en": "Using melee attacks is great for conserving ammo, and is highly effective in close quarter fighting.", "ar": "هجمات القتال القريب ممتازة لتوفير الذخيرة وفعالة جدا في الاشتباك المباشر."}
+{"id": 766, "en": "1. Aim with the crosshair and tap 'Triangle button'. \n2. Throw the grenade by doing a tossing motion with the Wii Remote. ", "ar": "1. صوب بالمؤشر واضغط زر المثلث.\n2. ارم القنبلة اليدوية بحركة رمي بريموت WII."}
+{"id": 767, "en": "3. Tap 'Triangle button' to set a new target. \n4. To cook the grenade, first press 'X button'.", "ar": "3. اضغط زر المثلث لتحديد هدف جديد.\n4. لتأخير القنبلة قبل الرمي، اضغط زر X أولا."}
+{"id": 768, "en": "1. Put the Wii Remote (Bazooka) on your shoulder (upside down, pointing back) to go into Aim mode.", "ar": "1. ضع ريموت WII (البازوكا) على كتفك مقلوبا وموجها للخلف لدخول وضع التصويب."}
+{"id": 769, "en": "2. Aim by moving 'Analog button'. \n3. Press 'Triangle button' to fire.\n4. Press and hold 'L button' to toggle to player movement with 'Analog button'.", "ar": "2. صوب بتحريك عصا التحكم.\n3. اضغط زر المثلث للإطلاق.\n4. اضغط مطولا على زر L للتبديل لحركة اللاعب بعصا التحكم."}
+{"id": 770, "en": "1. Put the Wii Remote (Bazooka) on your shoulder (upside down, pointing back) to enter Aim mode.", "ar": "1. ضع ريموت WII (البازوكا) على كتفك مقلوبا وموجها للخلف لدخول وضع التصويب."}
+{"id": 771, "en": "2. Aim by twisting the Wii Remote and by tilting it and up and down.\n3. Press 'Triangle button' to fire.", "ar": "2. صوب بتدوير ريموت WII وإمالته للأعلى والأسفل.\n3. اضغط زر المثلث للإطلاق."}
+{"id": 772, "en": "1. Press 'Triangle button' to fire the shotgun.", "ar": "1. اضغط زر المثلث لإطلاق بندقية الصيد."}
+{"id": 773, "en": "2. Pump the shotgun by flicking the Nunchuk up.\n3. Now you can fire the next round with 'Triangle button'.", "ar": "2. لقم بندقية الصيد بتحريك النانشوك للأعلى.\n3. الآن يمكنك إطلاق الطلقة التالية بزر المثلث."}
+{"id": 774, "en": "1. Press and hold 'X button' to go into Scope mode\n2. Zoom in by moving the Wii Remote towards the screen.", "ar": "1. اضغط مطولا على زر X لدخول وضع المنظار.\n2. قرب الرؤية بتحريك ريموت WII نحو الشاشة."}
+{"id": 775, "en": "3. Zoom out by moving the Wii Remote away from the screen.\n4. Press 'Triangle button' to fire.", "ar": "3. أبعد الرؤية بتحريك ريموت WII بعيدا عن الشاشة.\n4. اضغط زر المثلث للإطلاق."}
+{"id": 776, "en": "1. Press and hold 'X button' to go into Scope mode.\n2. Zoom in and out by twisting the Wii Remote clockwise and counterclockwise.", "ar": "1. اضغط مطولا على زر X لدخول وضع المنظار.\n2. قرب وأبعد بتدوير ريموت WII مع أو عكس عقارب الساعة."}
+{"id": 777, "en": "3. Press 'L button' to lock the Zoom level.\n4. Press 'Triangle button' to fire.", "ar": "3. اضغط زر L لتثبيت مستوى التكبير.\n4. اضغط زر المثلث للإطلاق."}
+{"id": 778, "en": "1. Raise both controllers slightly in front of you. \n2. Tilt the controllers to the sides to aim left/right.", "ar": "1. ارفع وحدتي التحكم قليلا أمامك.\n2. أمل وحدتي التحكم للجانبين للتصويب يسارا أو يمينا."}
+{"id": 779, "en": "3. Tilt the controllers up/down to aim up/down. \n4. Press 'Triangle button' to fire.", "ar": "3. أمل وحدتي التحكم للأعلى والأسفل للتصويب عموديا.\n4. اضغط زر المثلث للإطلاق."}
+{"id": 780, "en": "1. Use the Wii Remote as a Mine Detector.\n2. Scan the ground and let the Mine Detector sounds guide you to the safe path.", "ar": "1. استخدم ريموت WII ككاشف ألغام.\n2. امسح الأرض واتبع أصوات الكاشف نحو المسار الآمن."}
+{"id": 781, "en": "3. If a timer appears on the HUD, you need to navigate through the minefield before the time runs out.", "ar": "3. إذا ظهر مؤقت على الشاشة، عليك عبور حقل الألغام قبل نفاد الوقت."}
+{"id": 782, "en": "1. Wheel motion left with the Nunchuk to turn the artillery gun left. Wheel motion right to turn the artillery gun right.", "ar": "1. دور النانشوك يسارا لتوجيه المدفع يسارا، ويمينا لتوجيهه يمينا."}
+{"id": 783, "en": "2. Pull the Wii Remote up and towards you to fire.", "ar": "2. اسحب ريموت WII للأعلى ونحوك للإطلاق."}
+{"id": 784, "en": "1. Tilt the Nunchuk left and right to aim the mortar.\n2. Push 'Analog button' up and down to set the angle.", "ar": "1. أمل النانشوك يسارا ويمينا لتوجيه الهاون.\n2. ادفع عصا التحكم للأعلى والأسفل لضبط الزاوية."}
+{"id": 785, "en": "3. Flick the Wii Remote up to fire.", "ar": "3. حرك ريموت WII للأعلى للإطلاق."}
+{"id": 786, "en": "1. Tilt the Wii Remote clockwise to set the timer.\n2. The longer you hold the Wii Remote tilted, the higher the time is set.", "ar": "1. أمل ريموت WII مع عقارب الساعة لضبط المؤقت.\n2. كلما أطلت الإمالة، زاد الوقت المحدد."}
+{"id": 787, "en": "3. When set, pull the Wii Remote up and towards you to start the timer.\n4. Get to a safe place before the bomb detonates.", "ar": "3. بعد الضبط، اسحب ريموت WII للأعلى ونحوك لبدء العد.\n4. ابتعد لمكان آمن قبل انفجار القنبلة."}
+{"id": 788, "en": "1. Find the secret OSS transmission before time runs out!\n2. Tilt the Wii Remote left or right to change frequencies.", "ar": "1. اعثر على بث OSS السري قبل نفاد الوقت!\n2. أمل ريموت WII يسارا أو يمينا لتغيير الترددات."}
+{"id": 789, "en": "3. When you hear the OSS signalling you, press 'X button' to lock on to the frequency and listen to the full secret transmission.", "ar": "3. عند سماع إشارة OSS، اضغط زر X لتثبيت التردد والاستماع للبث السري كاملا."}
+{"id": 790, "en": "1. Hold both controllers in front of you (like handles) 2. Twist both controllers up to open the lamp and send a signal 3. Twist both controllers down to stop the signal.", "ar": "1. أمسك وحدتي التحكم أمامك كمقبضين. 2. دور الوحدتين للأعلى لفتح المصباح وإرسال إشارة. 3. دورهما للأسفل لإيقاف الإشارة."}
+{"id": 791, "en": "Tip: To send a short signal, only leave the lamp open for a short period of time.", "ar": "نصيحة: لإرسال إشارة قصيرة، اترك المصباح مفتوحا لفترة وجيزة فقط."}
+{"id": 792, "en": "1. Look for the microdot 2. Scan the piece of paper by aiming with the Wii Remote.", "ar": "1. ابحث عن النقطة المصغرة. 2. امسح الورقة بالتصويب بريموت WII."}
+{"id": 793, "en": "Your movement is controlled automatically. Point with the Wii Remote to aim your weapon.", "ar": "حركتك تدار تلقائيا. وجه ريموت WII للتصويب بسلاحك."}
+{"id": 794, "en": "You will be equipped with one weapon at a time. Ammo is unlimited, so fire away by pressing 'Triangle button'!", "ar": "ستحمل سلاحا واحدا كل مرة. الذخيرة غير محدودة، فأطلق النار بضغط زر المثلث!"}
+{"id": 795, "en": "The big bar on the left shows your health level. Kill the enemies before they kill you!", "ar": "يعرض الشريط الكبير على اليسار مستوى صحتك. اقتل الأعداء قبل أن يقتلوك!"}
+{"id": 796, "en": "Regain health by shooting at the green Health Packs.", "ar": "استعد صحتك بإطلاق النار على حقائب الصحة الخضراء."}
+{"id": 797, "en": "Your movement is controlled automatically. All you need to do is aim with the Wii Zapper and fire.", "ar": "حركتك تدار تلقائيا. كل ما عليك هو التصويب باستخدام WII ZAPPER وإطلاق النار."}
+{"id": 798, "en": "You will be equipped with one weapon at a time and ammo is unlimited. Use Gunsight aiming to get some zoom.", "ar": "ستحمل سلاحا واحدا والذخيرة غير محدودة. استخدم التصويب الدقيق للحصول على تكبير."}
+{"id": 799, "en": "To reload, give the Wii Zapper a quick shake (flick the Wii Zapper up or down).", "ar": "لإعادة التلقيم، هز WII ZAPPER سريعا للأعلى أو الأسفل."}
+{"id": 800, "en": "To crouch, hold 'Analog button' down. Release it to stand up.", "ar": "للانحناء، ادفع عصا التحكم للأسفل باستمرار. اتركها للوقوف."}
+{"id": 801, "en": "Prime (pump) the Shotgun by flicking the Wii Zapper up between each shot.", "ar": "لقم بندقية الصيد بتحريك WII ZAPPER للأعلى بين كل طلقة."}
+{"id": 802, "en": "To do a full reload, hold 'Analog button' up while flicking the Wii Zapper up or down.", "ar": "لإعادة تلقيم كاملة، ادفع عصا التحكم للأعلى أثناء تحريك WII ZAPPER للأعلى أو الأسفل."}
+{"id": 803, "en": "1. Press and hold 'R button' to go into Scope mode.", "ar": "1. اضغط مطولا على زر R لدخول وضع المنظار."}
+{"id": 804, "en": "2. Zoom by pushing 'Analog button' up or down.", "ar": "2. قرب وأبعد بدفع عصا التحكم للأعلى أو الأسفل."}
+{"id": 805, "en": "Use 'Analog button' to set the direction and angle of the mortar.", "ar": "استخدم عصا التحكم لضبط اتجاه الهاون وزاويته."}
+{"id": 806, "en": "When the aim is set - press 'Triangle button' to fire!", "ar": "عند ضبط التصويب، اضغط زر المثلث للإطلاق!"}
+{"id": 807, "en": "Rotate 'Analog button' to turn the Artillery Gun.", "ar": "أدر عصا التحكم لتوجيه المدفع."}
+{"id": 808, "en": "When the Artillery is aimed at the target - press 'Triangle button' to fire!", "ar": "عند توجيه المدفع نحو الهدف، اضغط زر المثلث للإطلاق!"}
+{"id": 809, "en": "1. Find the secret OSS transmission before time runs out!\n2. Push 'Analog button' left and right to change the frequency.", "ar": "1. اعثر على بث OSS السري قبل نفاد الوقت!\n2. ادفع عصا التحكم يسارا ويمينا لتغيير التردد."}
+{"id": 810, "en": "3. When you hear the OSS signalling you, press 'X button' to lock on to the frequency and listen to the full secret transmission.", "ar": "3. عند سماع إشارة OSS، اضغط زر X لتثبيت التردد والاستماع للبث السري كاملا."}
+{"id": 811, "en": "1. Tilt the Wii Zapper clockwise to set the timer.\n2. The longer you hold the Wii Zapper tilted, the higher the time is set.", "ar": "1. أمل WII ZAPPER مع عقارب الساعة لضبط المؤقت.\n2. كلما أطلت الإمالة، زاد الوقت المحدد."}
+{"id": 812, "en": "3. When set, pull the Wii Zapper up and towards you to start the timer.\n4. Get to a safe place before the bomb detonates.", "ar": "3. بعد الضبط، اسحب WII ZAPPER للأعلى ونحوك لبدء العد.\n4. ابتعد لمكان آمن قبل انفجار القنبلة."}
+{"id": 813, "en": "1. With Wii Zapper controls, strafe by moving 'Analog button' left and right.\n2. Walk by moving 'Analog button' up or down. ", "ar": "1. بتحكم WII ZAPPER، تحرك جانبيا بدفع عصا التحكم يسارا ويمينا.\n2. امش بدفع عصا التحكم للأعلى أو الأسفل."}
+{"id": 814, "en": "3. Aim the Wii Zapper away from the center of the screen to look up and down and to turn.", "ar": "3. وجه WII ZAPPER بعيدا عن وسط الشاشة للنظر للأعلى والأسفل والالتفاف."}
+{"id": 815, "en": "The crosshair turns red when a Lock On is possible. When in range, Lock On to an enemy by pressing and holding 'X button'.", "ar": "يتحول مؤشر التصويب للأحمر عند إمكانية التثبيت. ضمن المدى، ثبت على العدو بالضغط المطول على زر X."}
+{"id": 816, "en": "You will stay Locked On until the enemy is taken out, or you lose line of sight. (This feature is only available in Green Campaign)", "ar": "سيبقى التثبيت حتى القضاء على العدو أو فقدان الرؤية. (متاحة فقط في حملة مبتدئ)"}
+{"id": 817, "en": "Press 'DPadR button' or 'DPadL button' to toggle between the weapons you are carrying.", "ar": "اضغط زر اليمين أو اليسار للتبديل بين الأسلحة التي تحملها."}
+{"id": 818, "en": "Hold 'L button' to swap the weapon you have equipped for any weapon you find on the battlefield.", "ar": "اضغط مطولا على زر L لتبديل سلاحك الحالي بأي سلاح تجده في ساحة المعركة."}
+{"id": 819, "en": "The HUD will indicate when you are near a stationary weapon or any other object you can interact with.", "ar": "ستنبهك الشاشة عند الاقتراب من سلاح ثابت أو أي عنصر يمكن التفاعل معه."}
+{"id": 820, "en": "Press and hold 'L button' to use the weapon or interact with the object.", "ar": "اضغط مطولا على زر L لاستخدام السلاح أو التفاعل مع العنصر."}
+{"id": 821, "en": "Press and hold 'R button' to get a better shot (useful for getting headshots!).", "ar": "اضغط مطولا على زر R لتصويب أدق (مفيد لإصابات الرأس!)."}
+{"id": 822, "en": "If you crouch and use Gunsight aiming behind low cover, you will automatically peek over.", "ar": "إذا انحنيت واستخدمت التصويب الدقيق خلف ساتر منخفض، ستطل تلقائيا من فوقه."}
+{"id": 823, "en": "1. To crouch and take cover, press 'L button'.\n2. To stand up, press 'L button' again. ", "ar": "1. للانحناء والاحتماء، اضغط زر L.\n2. للوقوف، اضغط زر L مجددا."}
+{"id": 824, "en": "Tip: Crouch behind cover to avoid enemy fire.", "ar": "نصيحة: انحن خلف الساتر لتفادي نيران العدو."}
+{"id": 825, "en": "To reload, give the Wii Zapper a quick shake (flick the Wii Zapper up or down).", "ar": "لإعادة التلقيم، هز WII ZAPPER سريعا للأعلى أو الأسفل."}
+{"id": 826, "en": "Tactical reloads will give you an advantage on the battlefield, so manage your ammo well.", "ar": "إعادة التلقيم التكتيكية تمنحك أفضلية في المعركة، لذا أدر ذخيرتك جيدا."}
+{"id": 827, "en": "1. Use the Wii Zapper as a Mine Detector.\n2. Scan the ground and let the mine detector sounds guide you to the safe path.", "ar": "1. استخدم WII ZAPPER ككاشف ألغام.\n2. امسح الأرض واتبع أصوات الكاشف نحو المسار الآمن."}
+{"id": 828, "en": "3. If a timer appears on the HUD, you need to navigate through the minefield before the time runs out.", "ar": "3. إذا ظهر مؤقت على الشاشة، عليك عبور حقل الألغام قبل نفاد الوقت."}
+{"id": 829, "en": "1. Aim with the crosshair and tap 'Triangle button'.\n2. Throw the grenade by moving the Wii Zapper in a downwards motion.", "ar": "1. صوب بالمؤشر واضغط زر المثلث.\n2. ارم القنبلة اليدوية بتحريك WII ZAPPER للأسفل."}
+{"id": 830, "en": "3. Tap 'Triangle button' to set a new target.", "ar": "3. اضغط زر المثلث لتحديد هدف جديد."}
+{"id": 831, "en": "To perform a melee attack, thrust the Wii Zapper forward.", "ar": "لتنفيذ هجوم قتال قريب، ادفع WII ZAPPER للأمام."}
+{"id": 832, "en": "Using melee attacks is great for conserving ammo, and is highly effective in close quarter fighting.", "ar": "هجمات القتال القريب ممتازة لتوفير الذخيرة وفعالة جدا في الاشتباك المباشر."}
+{"id": 833, "en": "When aiming through the Gunsight (hold 'R button'), tilt the Wii Zapper to either side to lean out.", "ar": "أثناء التصويب الدقيق (بضغط زر R مطولا)، أمل WII ZAPPER لأي جانب للميل للخارج."}
+{"id": 834, "en": "Tip: This is especially useful in urban areas with a lot of high cover.", "ar": "نصيحة: هذا مفيد خاصة في المناطق الحضرية ذات السواتر العالية."}
+{"id": 835, "en": "1. To crouch and take cover, press 'R button'. \n2. To stand up, press 'R button' again.", "ar": "1. للانحناء والاحتماء، اضغط زر R.\n2. للوقوف، اضغط زر R مجددا."}
+{"id": 836, "en": "You can also press 'DPadD button' to change stance.", "ar": "يمكنك أيضا ضغط زر الأسفل لتغيير الوضعية."}
+{"id": 837, "en": "1. Put the Wii Remote (Bazooka) on your shoulder (upside down, pointing back) to go into Aim mode.", "ar": "1. ضع ريموت WII (البازوكا) على كتفك مقلوبا وموجها للخلف لدخول وضع التصويب."}
+{"id": 838, "en": "2. Aim by moving 'Analog button'.\n3. Press 'Triangle button' to fire.", "ar": "2. صوب بتحريك عصا التحكم.\n3. اضغط زر المثلث للإطلاق."}
+{"id": 839, "en": "Game has started!", "ar": "بدأت المباراة!"}
+{"id": 840, "en": "Grenade Ammo Full", "ar": "ذخيرة القنابل ممتلئة"}
+{"id": 841, "en": "Grenade Kill! + 15%", "ar": "قتل بقنبلة! + 15%"}
+{"id": 842, "en": "Picked up %1 grenades", "ar": "تم التقاط %1 قنابل يدوية"}
+{"id": 843, "en": "Picked up 1 grenade", "ar": "تم التقاط قنبلة يدوية واحدة"}
+{"id": 844, "en": "Accept", "ar": "قبول"}
+{"id": 845, "en": "BACK", "ar": "رجوع"}
+{"id": 846, "en": "CANCEL", "ar": "إلغاء"}
+{"id": 847, "en": "Change", "ar": "تغيير"}
+{"id": 848, "en": "CONFIRM", "ar": "تأكيد"}
+{"id": 849, "en": "Continue", "ar": "متابعة"}
+{"id": 850, "en": "Join", "ar": "انضمام"}
+{"id": 851, "en": "Leave", "ar": "مغادرة"}
+{"id": 852, "en": "Main Menu", "ar": "القائمة الرئيسية"}
+{"id": 853, "en": "Map", "ar": "الخريطة"}
+{"id": 854, "en": "New", "ar": "جديد"}
+{"id": 855, "en": "No", "ar": "لا"}
+{"id": 856, "en": "Options", "ar": "الإعدادات"}
+{"id": 857, "en": "Pause Menu", "ar": "قائمة الإيقاف المؤقت"}
+{"id": 858, "en": "Play", "ar": "لعب"}
+{"id": 859, "en": "Play Again", "ar": "اللعب مجددا"}
+{"id": 860, "en": "Refresh", "ar": "تحديث"}
+{"id": 861, "en": "Select", "ar": "اختيار"}
+{"id": 862, "en": "Send", "ar": "إرسال"}
+{"id": 863, "en": "Service Record", "ar": "سجل الخدمة"}
+{"id": 864, "en": "Yes", "ar": "نعم"}
+{"id": 865, "en": "Affirmative", "ar": "موافق"}
+{"id": 866, "en": "Checkpoint...", "ar": "نقطة حفظ..."}
+{"id": 867, "en": "ENEMIES KILLED:", "ar": "الأعداء المقتولون:"}
+{"id": 868, "en": "Enemy Spotted", "ar": "تم رصد عدو"}
+{"id": 869, "en": "GRENADE!", "ar": "قنبلة يدوية!"}
+{"id": 870, "en": "HEALTH INCREASED!", "ar": "زادت الصحة!"}
+{"id": 871, "en": "Hold Position", "ar": "اثبتوا في مواقعكم"}
+{"id": 872, "en": "Global Chat", "ar": "الدردشة العامة"}
+{"id": 873, "en": "Team Chat", "ar": "دردشة الفريق"}
+{"id": 874, "en": "Move Out", "ar": "تقدموا"}
+{"id": 875, "en": "Need Backup", "ar": "أحتاج للدعم"}
+{"id": 876, "en": "Negative", "ar": "مرفوض"}
+{"id": 877, "en": "NEW WEAPON!", "ar": "سلاح جديد!"}
+{"id": 878, "en": "PUMP SHOTGUN!", "ar": "لقم بندقية الصيد!"}
+{"id": 879, "en": "Retreat", "ar": "تراجعوا"}
+{"id": 880, "en": "ZOOM LOCKED", "ar": "تم قفل التكبير"}
+{"id": 881, "en": "ZOOM UNLOCKED", "ar": "تم إلغاء قفل التكبير"}
+{"id": 882, "en": "Head Shot! + 10%", "ar": "إصابة رأس! + 10%"}
+{"id": 883, "en": "Press  [$ACTION] to heal %1 %2", "ar": "اضغط [$ACTION] لعلاج %1 %2"}
+{"id": 884, "en": "Press [$ACTION] to Heal Squad.", "ar": "اضغط [$ACTION] لعلاج الفرقة."}
+{"id": 885, "en": "Full Health!", "ar": "الصحة مكتملة!"}
+{"id": 886, "en": "ACCEPT MISSION", "ar": "قبول المهمة"}
+{"id": 887, "en": "Auto Pick", "ar": "اختيار تلقائي"}
+{"id": 888, "en": "BACK", "ar": "رجوع"}
+{"id": 889, "en": "BACK", "ar": "رجوع"}
+{"id": 890, "en": "BACK TO MAIN MENU", "ar": "العودة للقائمة الرئيسية"}
+{"id": 891, "en": "BACK", "ar": "رجوع"}
+{"id": 892, "en": "'X button' DONE", "ar": "زر X تم"}
+{"id": 893, "en": "CANCEL", "ar": "إلغاء"}
+{"id": 894, "en": "DIFFICULTY", "ar": "الصعوبة"}
+{"id": 895, "en": "Chat Scroll", "ar": "تمرير الدردشة"}
+{"id": 896, "en": "CLOSE", "ar": "إغلاق"}
+{"id": 897, "en": "CONFIRM", "ar": "تأكيد"}
+{"id": 898, "en": "CONTINUE", "ar": "متابعة"}
+{"id": 899, "en": "Create Vote", "ar": "إنشاء تصويت"}
+{"id": 900, "en": "CUSTOMIZE", "ar": "تخصيص"}
+{"id": 901, "en": "CYCLE", "ar": "تبديل"}
+{"id": 902, "en": "DELETE", "ar": "حذف"}
+{"id": 903, "en": "DESCRIPTION", "ar": "الوصف"}
+{"id": 904, "en": "DONE", "ar": "تم"}
+{"id": 905, "en": "LEADERBOARD", "ar": "لوحة الصدارة"}
+{"id": 906, "en": "MAP", "ar": "الخريطة"}
+{"id": 907, "en": "MISSION DETAILS", "ar": "تفاصيل المهمة"}
+{"id": 908, "en": "SELECT", "ar": "اختيار"}
+{"id": 909, "en": "Move Cursor", "ar": "تحريك المؤشر"}
+{"id": 910, "en": "NEXT", "ar": "التالي"}
+{"id": 911, "en": "Play Next Mission", "ar": "لعب المهمة التالية"}
+{"id": 912, "en": "Play Arcade Mode", "ar": "لعب وضع الأركيد"}
+{"id": 913, "en": "Play Next Arcade Mission", "ar": "لعب مهمة الأركيد التالية"}
+{"id": 914, "en": "PREVIOUS", "ar": "السابق"}
+{"id": 915, "en": "QUIT", "ar": "خروج"}
+{"id": 916, "en": "RANDOMIZE", "ar": "عشوائي"}
+{"id": 917, "en": "Replay Mission", "ar": "إعادة المهمة"}
+{"id": 918, "en": "RESET DEFAULTS", "ar": "استعادة الافتراضي"}
+{"id": 919, "en": "RESET TO DEFAULT", "ar": "إعادة للافتراضي"}
+{"id": 920, "en": "ACCEPT CHANGES", "ar": "قبول التغييرات"}
+{"id": 921, "en": "SELECT", "ar": "اختيار"}
+{"id": 922, "en": "SELECT CAMPAIGN", "ar": "اختيار الحملة"}
+{"id": 923, "en": "SPACE", "ar": "مسافة"}
+{"id": 924, "en": "Start Campaign", "ar": "بدء الحملة"}
+{"id": 925, "en": "Submit Vote", "ar": "إرسال التصويت"}
+{"id": 926, "en": "VIEW MAP", "ar": "عرض الخريطة"}
+{"id": 927, "en": "VIEW SCOREBOARD", "ar": "عرض لوحة النتائج"}
+{"id": 928, "en": "%1: %2", "ar": "%1: %2"}
+{"id": 929, "en": "%1: (TEAM) %2", "ar": "%1: (الفريق) %2"}
+{"id": 930, "en": "Point at the screen with the Wii Remote", "ar": "وجه ريموت WII نحو الشاشة"}
+{"id": 931, "en": "%1 kicked from game", "ar": "تم طرد %1 من المباراة"}
+{"id": 932, "en": "Press USE to kick Grenade", "ar": "اضغط زر الاستخدام لركل القنبلة"}
+{"id": 933, "en": "Hold 'L button' to kick Grenade", "ar": "اضغط مطولا على زر L لركل القنبلة"}
+{"id": 934, "en": "OSS Objective Found!", "ar": "تم العثور على هدف OSS!"}
+{"id": 935, "en": "Medkit Found!", "ar": "تم العثور على حقيبة إسعاف!"}
+{"id": 936, "en": "Objective Complete", "ar": "اكتمل الهدف"}
+{"id": 937, "en": "Escape Objective Added", "ar": "تمت إضافة هدف الهروب"}
+{"id": 938, "en": "Objective Added", "ar": "تمت إضافة هدف"}
+{"id": 939, "en": "Primary Objective Added", "ar": "تمت إضافة هدف رئيسي"}
+{"id": 940, "en": "Secondary Objective Added", "ar": "تمت إضافة هدف ثانوي"}
+{"id": 941, "en": "PORT", "ar": "الميناء"}
+{"id": 942, "en": "CITY", "ar": "المدينة"}
+{"id": 943, "en": "SEWERS", "ar": "المجاري"}
+{"id": 944, "en": "VILLAGE", "ar": "القرية"}
+{"id": 945, "en": "MON.", "ar": "الدير"}
+{"id": 946, "en": "BASE", "ar": "القاعدة"}
+{"id": 947, "en": "AXIS", "ar": "المحور"}
+{"id": 948, "en": "Your screen will center itself when you move.", "ar": "ستتوسط الشاشة تلقائيا عند حركتك."}
+{"id": 949, "en": "(localized) Loading", "ar": "جاري التحميل"}
+{"id": 950, "en": "Lonnigan", "ar": "لونيغان"}
+{"id": 951, "en": "Capt", "ar": "نقيب"}
+{"id": 952, "en": "ACC.", "ar": "الدقة"}
+{"id": 953, "en": "Ad Hoc Stats", "ar": "إحصائيات الاتصال المحلي"}
+{"id": 954, "en": "Aim Assist", "ar": "مساعدة التصويب"}
+{"id": 955, "en": "Aiming Sensitivity", "ar": "حساسية التصويب"}
+{"id": 956, "en": "ALLIES", "ar": "الحلفاء"}
+{"id": 957, "en": "Teammate Bots", "ar": "زملاء آليون"}
+{"id": 958, "en": "ARCADE CONTROLS", "ar": "تحكم الأركيد"}
+{"id": 959, "en": "%s Mission unlocked in Arcade mode", "ar": "تم فتح مهمة %s في وضع الأركيد"}
+{"id": 960, "en": "ARCADE", "ar": "الأركيد"}
+{"id": 961, "en": "Standard", "ar": "قياسي"}
+{"id": 962, "en": "Wii Zapper", "ar": "WII ZAPPER"}
+{"id": 963, "en": "RECRUIT", "ar": "مجند"}
+{"id": 964, "en": "MARKSMAN", "ar": "رامي ماهر"}
+{"id": 965, "en": "EXPERT MARKSMAN", "ar": "رامي خبير"}
+{"id": 966, "en": "SHARPSHOOTER", "ar": "قناص"}
+{"id": 967, "en": "EXPERT SHARPSHOOTER", "ar": "قناص خبير"}
+{"id": 968, "en": "Autosave", "ar": "الحفظ التلقائي"}
+{"id": 969, "en": "Availabililty", "ar": "التوفر"}
+{"id": 970, "en": "MAP:", "ar": "الخريطة:"}
+{"id": 971, "en": "AWARD:", "ar": "الجائزة:"}
+{"id": 972, "en": "Awarded for completing Campaign mode on the Green difficulty setting.", "ar": "تمنح لإكمال وضع الحملة على صعوبة مبتدئ."}
+{"id": 973, "en": "Awarded for completing Campaign mode on the Veteran difficulty setting.", "ar": "تمنح لإكمال وضع الحملة على صعوبة مخضرم."}
+{"id": 974, "en": "Awarded for completing Campaign mode on the Hero difficulty setting.", "ar": "تمنح لإكمال وضع الحملة على صعوبة بطل."}
+{"id": 975, "en": "Awarded for completing a Mission with 75% accuracy.", "ar": "تمنح لإكمال مهمة بدقة 75%."}
+{"id": 976, "en": "Awarded for completing a Mission without being critically injured once.", "ar": "تمنح لإكمال مهمة دون التعرض لإصابة حرجة."}
+{"id": 977, "en": "Awarded for completing a Mission on Green without dying once.", "ar": "تمنح لإكمال مهمة على صعوبة مبتدئ دون الموت."}
+{"id": 978, "en": "Awarded for completing a Mission on Veteran without dying once.", "ar": "تمنح لإكمال مهمة على صعوبة مخضرم دون الموت."}
+{"id": 979, "en": "Awarded for completing a Mission on Hero without dying once.", "ar": "تمنح لإكمال مهمة على صعوبة بطل دون الموت."}
+{"id": 980, "en": "Awarded for killing 100 enemy soldiers on the battlefield.", "ar": "تمنح لقتل 100 جندي معاد في ساحة المعركة."}
+{"id": 981, "en": "Awarded for killing 250 enemy soldiers on the battlefield.", "ar": "تمنح لقتل 250 جندي معاد في ساحة المعركة."}
+{"id": 982, "en": "Awarded for killing 500 enemy soldiers on the battlefield.", "ar": "تمنح لقتل 500 جندي معاد في ساحة المعركة."}
+{"id": 983, "en": "Awarded for achieving 100 headshots on the battlefield.", "ar": "تمنح لتحقيق 100 إصابة رأس في ساحة المعركة."}
+{"id": 984, "en": "Awarded for killing 50 enemy soldiers with the Colt .45 or Luger pistol.", "ar": "تمنح لقتل 50 جندي معاد بمسدس كولت .45 أو لوغر."}
+{"id": 985, "en": "Awarded for killing 250 enemy soldiers with the Thompson or MP40 sub machine guns.", "ar": "تمنح لقتل 250 جندي معاد برشاش تومسون أو MP40 الخفيف."}
+{"id": 986, "en": "Awarded for killing 150 enemy soldiers with the BAR or STG44 light machine guns.", "ar": "تمنح لقتل 150 جندي معاد برشاش BAR أو STG44 الخفيف."}
+{"id": 987, "en": "Awarded for killing 50 enemy soldiers with the M1 Garand or Karabiner 98K rifles.", "ar": "تمنح لقتل 50 جندي معاد ببندقية M1 GARAND أو كارابينر 98K."}
+{"id": 988, "en": "Awarded for killing 50 enemy soldiers with the scoped Gewehr rifle or the scoped Springfield rifle.", "ar": "تمنح لقتل 50 جندي معاد ببندقية غيفير أو سبرينغفيلد بمنظار."}
+{"id": 989, "en": "Awarded for killing 50 enemy soldiers with the Shotgun.", "ar": "تمنح لقتل 50 جندي معاد ببندقية الصيد."}
+{"id": 990, "en": "Awarded for killing 25 enemy soldiers with the Bazooka or Panzerschrek rocket launcher.", "ar": "تمنح لقتل 25 جندي معاد بقاذفة بازوكا أو بانزرشريك."}
+{"id": 991, "en": "Awarded for killing 25 enemy soldiers with grenades.", "ar": "تمنح لقتل 25 جندي معاد بالقنابل اليدوية."}
+{"id": 992, "en": "Awarded for killing 50 enemy soldiers with the MG42 machine gun.", "ar": "تمنح لقتل 50 جندي معاد برشاش MG42."}
+{"id": 993, "en": "Awarded for killing 25 enemy soldiers in melee combat.", "ar": "تمنح لقتل 25 جندي معاد في القتال القريب."}
+{"id": 994, "en": "Awarded for getting at least 1 kill with each weapon in the game.", "ar": "تمنح لتحقيق قتلة واحدة على الأقل بكل سلاح في اللعبة."}
+{"id": 995, "en": "Participant", "ar": "مشارك"}
+{"id": 996, "en": "Veteran", "ar": "مخضرم"}
+{"id": 997, "en": "Heroism", "ar": "البطولة"}
+{"id": 998, "en": "Marksmanship", "ar": "دقة الرماية"}
+{"id": 999, "en": "Endurance", "ar": "التحمل"}
+{"id": 1000, "en": "Green Survivor", "ar": "ناج مبتدئ"}
+{"id": 1001, "en": "Veteran Survivor", "ar": "ناج مخضرم"}
+{"id": 1002, "en": "Hero Survivor", "ar": "ناج بطل"}
+{"id": 1003, "en": "Combat Basic", "ar": "قتال أساسي"}
+{"id": 1004, "en": "Combat Senior", "ar": "قتال متقدم"}
+{"id": 1005, "en": "Combat Master", "ar": "قتال احترافي"}
+{"id": 1006, "en": "Sharpshooter", "ar": "قناص"}
+{"id": 1007, "en": "Pistol Combat", "ar": "قتال المسدسات"}
+{"id": 1008, "en": "SMG Combat", "ar": "قتال الرشاشات الخفيفة"}
+{"id": 1009, "en": "LMG Combat", "ar": "قتال الرشاشات المتوسطة"}
+{"id": 1010, "en": "Rifle Combat", "ar": "قتال البنادق"}
+{"id": 1011, "en": "Sniper Combat", "ar": "قتال القنص"}
+{"id": 1012, "en": "Shotgun Combat", "ar": "قتال بنادق الصيد"}
+{"id": 1013, "en": "Rocket Combat", "ar": "قتال القاذفات"}
+{"id": 1014, "en": "Grenade Combat", "ar": "قتال القنابل اليدوية"}
+{"id": 1015, "en": "Machine Gun Combat", "ar": "قتال الرشاشات الثقيلة"}
+{"id": 1016, "en": "Melee Combat", "ar": "القتال القريب"}
+{"id": 1017, "en": "Weapon Expert", "ar": "خبير الأسلحة"}
+{"id": 1018, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1019, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1020, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1021, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1022, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1023, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1024, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1025, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1026, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1027, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1028, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1029, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1030, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1031, "en": "New Campaign Unlocked", "ar": "تم فتح حملة جديدة"}
+{"id": 1032, "en": "New Campaign Unlocked", "ar": "تم فتح حملة جديدة"}
+{"id": 1033, "en": "New Campaign Unlocked", "ar": "تم فتح حملة جديدة"}
+{"id": 1034, "en": "New Campaign Unlocked", "ar": "تم فتح حملة جديدة"}
+{"id": 1035, "en": "New Campaign Unlocked", "ar": "تم فتح حملة جديدة"}
+{"id": 1036, "en": "New Campaign Unlocked", "ar": "تم فتح حملة جديدة"}
+{"id": 1037, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1038, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1039, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1040, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1041, "en": "Special Medal Awarded", "ar": "وسام خاص ممنوح"}
+{"id": 1042, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1043, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1044, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1045, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1046, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1047, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1048, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1049, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1050, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1051, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1052, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1053, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1054, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1055, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1056, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1057, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1058, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1059, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1060, "en": "Special Medal Awarded", "ar": "تم منح وسام خاص"}
+{"id": 1061, "en": "Placeholder", "ar": "نص مؤقت"}
+{"id": 1062, "en": "AXIS", "ar": "المحور"}
+{"id": 1063, "en": "Enemy Bots", "ar": "جنود العدو"}
+{"id": 1064, "en": "Battle Chatter Volume", "ar": "صوت أحاديث المعركة"}
+{"id": 1065, "en": "Bazooka Aim", "ar": "تصويب البازوكا"}
+{"id": 1066, "en": "Bazooka Scope Assist", "ar": "مساعدة منظار البازوكا"}
+{"id": 1067, "en": "BELGIUM", "ar": "بلجيكا"}
+{"id": 1068, "en": "CAMPAIGN", "ar": "الحملة"}
+{"id": 1069, "en": "Campaign", "ar": "الحملة"}
+{"id": 1070, "en": "Campaign Videos", "ar": "مقاطع الحملة"}
+{"id": 1071, "en": "CANCEL", "ar": "إلغاء"}
+{"id": 1072, "en": "Capture Points", "ar": "نقاط الاستيلاء"}
+{"id": 1073, "en": "Captures", "ar": "الاستيلاءات"}
+{"id": 1074, "en": "KICK", "ar": "طرد"}
+{"id": 1075, "en": "CAST MAP VOTE", "ar": "التصويت للخريطة"}
+{"id": 1076, "en": "Change", "ar": "تغيير"}
+{"id": 1077, "en": "Change Gametype", "ar": "تغيير نمط اللعب"}
+{"id": 1078, "en": "Change Game Modes", "ar": "تغيير أنماط اللعب"}
+{"id": 1079, "en": "Change Map", "ar": "تغيير الخريطة"}
+{"id": 1080, "en": "Changes will take effect on next spawn", "ar": "ستطبق التغييرات عند العودة التالية"}
+{"id": 1081, "en": "Changes will take effect on next spawn", "ar": "ستطبق التغييرات عند العودة التالية"}
+{"id": 1082, "en": "Change To:", "ar": "تغيير إلى:"}
+{"id": 1083, "en": "You have a saved checkpoint on %1 (%2). If you start a new Campaign your old checkpoint will be lost.", "ar": "لديك نقطة حفظ في %1 (%2). بدء حملة جديدة سيفقدك نقطة الحفظ السابقة."}
+{"id": 1084, "en": "You have a saved checkpoint on %s. If you start a new Mission your old checkpoint will be lost.", "ar": "لديك نقطة حفظ في %s. بدء مهمة جديدة سيفقدك نقطة الحفظ السابقة."}
+{"id": 1085, "en": "Class", "ar": "الفئة"}
+{"id": 1086, "en": "Confirm Change", "ar": "تأكيد التغيير"}
+{"id": 1087, "en": "Confirm Vote", "ar": "تأكيد التصويت"}
+{"id": 1088, "en": "CONFIRM MAP VOTE", "ar": "تأكيد التصويت للخريطة"}
+{"id": 1089, "en": "CONTINUE", "ar": "متابعة"}
+{"id": 1090, "en": "Strafe Left / Right", "ar": "تحرك جانبي يسار / يمين"}
+{"id": 1091, "en": "COOK GRENADE (WHEN EQUIPPED)", "ar": "توقيت القنبلة اليدوية (عند حملها)"}
+{"id": 1092, "en": "FIRE WEAPON", "ar": "إطلاق النار"}
+{"id": 1093, "en": "Move Forward", "ar": "تحرك للأمام"}
+{"id": 1094, "en": "FREE LOOK MODIFIER", "ar": "مفتاح النظر الحر"}
+{"id": 1095, "en": "GUNSIGHT", "ar": "التصويب بالمنظار"}
+{"id": 1096, "en": "USE / CHAT", "ar": "استخدام / محادثة"}
+{"id": 1097, "en": "Jump", "ar": "قفز"}
+{"id": 1098, "en": "LEAN LEFT (GUNSIGHT)", "ar": "ميل لليسار (التصويب)"}
+{"id": 1099, "en": "LEAN RIGHT (GUNSIGHT)", "ar": "ميل لليمين (التصويب)"}
+{"id": 1100, "en": "LOOK", "ar": "النظر"}
+{"id": 1101, "en": "LOOK DOWN", "ar": "النظر للأسفل"}
+{"id": 1102, "en": "LOOK LEFT", "ar": "النظر لليسار"}
+{"id": 1103, "en": "Look Left / Right", "ar": "النظر يسار / يمين"}
+{"id": 1104, "en": "LOOK RIGHT", "ar": "النظر لليمين"}
+{"id": 1105, "en": "LOOK UP", "ar": "النظر للأعلى"}
+{"id": 1106, "en": "Use / Chat", "ar": "استخدام / محادثة"}
+{"id": 1107, "en": "MELEE ATTACK", "ar": "هجوم قتال قريب"}
+{"id": 1108, "en": "MOVE BACKWARD", "ar": "تحرك للخلف"}
+{"id": 1109, "en": "Move Forward", "ar": "تحرك للأمام"}
+{"id": 1110, "en": "Move Forward / Backward", "ar": "تحرك للأمام / للخلف"}
+{"id": 1111, "en": "MOVE FORWARD", "ar": "تحرك للأمام"}
+{"id": 1112, "en": "MOVE / LOOK", "ar": "حركة / نظر"}
+{"id": 1113, "en": "MOVE / STRAFE", "ar": "حركة / تحرك جانبي"}
+{"id": 1114, "en": "PAUSE MENU", "ar": "قائمة الإيقاف المؤقت"}
+{"id": 1115, "en": "QUICKLY LOOK LEFT (DOUBLE TAP)", "ar": "نظر سريع لليسار (ضغط مزدوج)"}
+{"id": 1116, "en": "QUICKLY LOOK RIGHT (DOUBLE TAP)", "ar": "نظر سريع لليمين (ضغط مزدوج)"}
+{"id": 1117, "en": "RELOAD", "ar": "إعادة التلقيم"}
+{"id": 1118, "en": "Control Scheme", "ar": "مخطط التحكم"}
+{"id": 1119, "en": "Control Scheme", "ar": "مخطط التحكم"}
+{"id": 1120, "en": "MELEE / GUNSIGHT (HOLD)", "ar": "قتال قريب / تصويب (اضغط مطولا)"}
+{"id": 1121, "en": "SPRINT (DOUBLE TAP)", "ar": "ركض سريع (ضغط مزدوج)"}
+{"id": 1122, "en": "CROUCH", "ar": "انحناء"}
+{"id": 1123, "en": "STRAFE LEFT", "ar": "تحرك جانبي لليسار"}
+{"id": 1124, "en": "STRAFE RIGHT", "ar": "تحرك جانبي لليمين"}
+{"id": 1125, "en": "CYCLE WEAPON", "ar": "تبديل السلاح"}
+{"id": 1126, "en": "ZOOM IN (SCOPE)", "ar": "تقريب (المنظار)"}
+{"id": 1127, "en": "ZOOM OUT (SCOPE)", "ar": "تبعيد (المنظار)"}
+{"id": 1128, "en": "Controls", "ar": "التحكم"}
+{"id": 1129, "en": "Control Schemes", "ar": "مخططات التحكم"}
+{"id": 1130, "en": "Controls", "ar": "التحكم"}
+{"id": 1131, "en": "Need for Speed™ Carbon Preview", "ar": "معاينة NEED FOR SPEED CARBON"}
+{"id": 1132, "en": "CURRENT RANK:", "ar": "الرتبة الحالية:"}
+{"id": 1133, "en": "Dead Zone Size", "ar": "حجم المنطقة الميتة"}
+{"id": 1134, "en": "DIFFICULTY:", "ar": "الصعوبة:"}
+{"id": 1135, "en": "GREEN", "ar": "مبتدئ"}
+{"id": 1136, "en": "Enemies", "ar": "الأعداء"}
+{"id": 1137, "en": "Enemy Indicator", "ar": "مؤشر العدو"}
+{"id": 1138, "en": "Control Schemes", "ar": "مخططات التحكم"}
+{"id": 1139, "en": "Quick Look", "ar": "النظر السريع"}
+{"id": 1140, "en": "Sprinting", "ar": "الركض السريع"}
+{"id": 1141, "en": "Radar Objectives", "ar": "أهداف الرادار"}
+{"id": 1142, "en": "Crouching", "ar": "الانحناء"}
+{"id": 1143, "en": "Gunsights", "ar": "التصويب بالمنظار"}
+{"id": 1144, "en": "Sniper Zoom", "ar": "تقريب القناصة"}
+{"id": 1145, "en": "Peeking", "ar": "استراق النظر"}
+{"id": 1146, "en": "Leaning", "ar": "الميلان"}
+{"id": 1147, "en": "Tactical Reloading", "ar": "إعادة التلقيم التكتيكي"}
+{"id": 1148, "en": "Melee Combat", "ar": "القتال القريب"}
+{"id": 1149, "en": "Grenade Quick Switching", "ar": "التبديل السريع للقنبلة"}
+{"id": 1150, "en": "Grenade Radar Indicator", "ar": "مؤشر القنبلة على الرادار"}
+{"id": 1151, "en": "Cooking Grenades", "ar": "توقيت القنابل اليدوية"}
+{"id": 1152, "en": "Multiplayer Battle Commands", "ar": "أوامر معركة اللعب الجماعي"}
+{"id": 1153, "en": "Multiplayer Chat", "ar": "محادثة اللعب الجماعي"}
+{"id": 1154, "en": "FLAGS", "ar": "الأعلام"}
+{"id": 1155, "en": "Friendly Fire", "ar": "النيران الصديقة"}
+{"id": 1156, "en": "Domination", "ar": "الهيمنة"}
+{"id": 1157, "en": "Infiltration", "ar": "التسلل"}
+{"id": 1158, "en": "Demolition", "ar": "التدمير"}
+{"id": 1159, "en": "Deathmatch", "ar": "معركة الموت"}
+{"id": 1160, "en": "Hold the Line", "ar": "الثبات في الخط"}
+{"id": 1161, "en": "Battlelines", "ar": "خطوط المعركة"}
+{"id": 1162, "en": "Hold the Line", "ar": "الثبات في الخط"}
+{"id": 1163, "en": "Battlelines", "ar": "خطوط المعركة"}
+{"id": 1164, "en": "Game Name", "ar": "اسم المباراة"}
+{"id": 1165, "en": "Enter a name 3-12 characters long.", "ar": "أدخل اسما من 3 إلى 12 حرفا."}
+{"id": 1166, "en": "Team Deathmatch", "ar": "معركة الموت الجماعية"}
+{"id": 1167, "en": "Game Type", "ar": "نمط اللعب"}
+{"id": 1168, "en": "GAME TYPE:", "ar": "نمط اللعب:"}
+{"id": 1169, "en": "Green", "ar": "مبتدئ"}
+{"id": 1170, "en": "HERO", "ar": "بطل"}
+{"id": 1171, "en": "HELP TIPS", "ar": "نصائح المساعدة"}
+{"id": 1172, "en": "Helper Arrow", "ar": "سهم المساعدة"}
+{"id": 1173, "en": "Hero", "ar": "بطل"}
+{"id": 1174, "en": "HIGHSCORES", "ar": "أعلى النقاط"}
+{"id": 1175, "en": "Horizontal Look Speed", "ar": "سرعة النظر الأفقي"}
+{"id": 1176, "en": "Would you like to play?", "ar": "هل تود اللعب؟"}
+{"id": 1177, "en": "I’m starting a game.", "ar": "سأبدأ مباراة."}
+{"id": 1178, "en": "I’m looking for a challenge.", "ar": "أبحث عن تحد."}
+{"id": 1179, "en": "I’m just playing for fun.", "ar": "ألعب للمتعة فقط."}
+{"id": 1180, "en": "I'll add you to my friends list.", "ar": "سأضيفك إلى قائمة أصدقائي."}
+{"id": 1181, "en": "Good game.", "ar": "مباراة جيدة."}
+{"id": 1182, "en": "Great game!", "ar": "مباراة رائعة!"}
+{"id": 1183, "en": "Thanks.", "ar": "شكرا."}
+{"id": 1184, "en": "You are welcome.", "ar": "على الرحب والسعة."}
+{"id": 1185, "en": "That was a close game!", "ar": "كانت مباراة متقاربة!"}
+{"id": 1186, "en": "I have to go.", "ar": "علي المغادرة."}
+{"id": 1187, "en": "Let’s play a game later.", "ar": "لنلعب لاحقا."}
+{"id": 1188, "en": "Let’s play again tomorrow.", "ar": "لنلعب مجددا غدا."}
+{"id": 1189, "en": "Join my game.", "ar": "انضم إلى مباراتي."}
+{"id": 1190, "en": "See you later.", "ar": "أراك لاحقا."}
+{"id": 1191, "en": "Yes.", "ar": "نعم."}
+{"id": 1192, "en": "No.", "ar": "لا."}
+{"id": 1193, "en": "Deathmatch?", "ar": "معركة الموت؟"}
+{"id": 1194, "en": "Team Deathmatch?", "ar": "معركة الموت الجماعية؟"}
+{"id": 1195, "en": "Infiltration?", "ar": "التسلل؟"}
+{"id": 1196, "en": "In-game Tutorials", "ar": "الدروس داخل اللعب"}
+{"id": 1197, "en": "Invert Bazooka Stick", "ar": "عكس عصا البازوكا"}
+{"id": 1198, "en": "Invert Horizontal", "ar": "عكس المحور الأفقي"}
+{"id": 1199, "en": "Invert Sniper Twist", "ar": "عكس تدوير القناصة"}
+{"id": 1200, "en": "Invert Vertical", "ar": "عكس المحور العمودي"}
+{"id": 1201, "en": "Invert Verticle", "ar": "عكس المحور العمودي"}
+{"id": 1202, "en": "ITALY", "ar": "إيطاليا"}
+{"id": 1203, "en": "Kick Player:", "ar": "طرد لاعب:"}
+{"id": 1204, "en": "Kill Limit", "ar": "حد القتلى"}
+{"id": 1205, "en": "Kills", "ar": "القتلى"}
+{"id": 1206, "en": "KILLS", "ar": "القتلى"}
+{"id": 1207, "en": "Points", "ar": "النقاط"}
+{"id": 1208, "en": "Points", "ar": "النقاط"}
+{"id": 1209, "en": "Battlelines", "ar": "خطوط المعركة"}
+{"id": 1210, "en": "LOADING...", "ar": "جاري التحميل..."}
+{"id": 1211, "en": "Lock On System", "ar": "نظام تثبيت التصويب"}
+{"id": 1212, "en": "Losses", "ar": "الخسائر"}
+{"id": 1213, "en": "Are you sure you want to make the following change(s)?", "ar": "هل أنت متأكد من إجراء التغييرات التالية؟"}
+{"id": 1214, "en": "Map", "ar": "الخريطة"}
+{"id": 1215, "en": "Port", "ar": "الميناء"}
+{"id": 1216, "en": "City", "ar": "المدينة"}
+{"id": 1217, "en": "Sewers", "ar": "المجاري"}
+{"id": 1218, "en": "Village", "ar": "القرية"}
+{"id": 1219, "en": "Monastery", "ar": "الدير"}
+{"id": 1220, "en": "Base", "ar": "القاعدة"}
+{"id": 1221, "en": "Map Awards", "ar": "جوائز الخريطة"}
+{"id": 1222, "en": "Map Name", "ar": "اسم الخريطة"}
+{"id": 1223, "en": "PORT", "ar": "الميناء"}
+{"id": 1224, "en": "CITY", "ar": "المدينة"}
+{"id": 1225, "en": "SEWERS", "ar": "المجاري"}
+{"id": 1226, "en": "VILLAGE", "ar": "القرية"}
+{"id": 1227, "en": "MONASTERY", "ar": "الدير"}
+{"id": 1228, "en": "BASE", "ar": "القاعدة"}
+{"id": 1229, "en": "Maps", "ar": "الخرائط"}
+{"id": 1230, "en": "Max Look Up and Down", "ar": "أقصى مدى للنظر العمودي"}
+{"id": 1231, "en": "Minutes", "ar": "دقائق"}
+{"id": 1232, "en": "MISSION:", "ar": "المهمة:"}
+{"id": 1233, "en": "Mission Complete", "ar": "اكتملت المهمة"}
+{"id": 1234, "en": "Mission Incomplete", "ar": "المهمة غير مكتملة"}
+{"id": 1235, "en": "Mission Locked", "ar": "المهمة مقفلة"}
+{"id": 1236, "en": "MISSION RESULTS", "ar": "نتائج المهمة"}
+{"id": 1237, "en": "MISSION STATISTICS:", "ar": "إحصائيات المهمة:"}
+{"id": 1238, "en": "STATUS:", "ar": "الحالة:"}
+{"id": 1239, "en": "NEW MISSION UNLOCKED!", "ar": "تم فتح مهمة جديدة!"}
+{"id": 1240, "en": "Missions", "ar": "المهام"}
+{"id": 1241, "en": "MMG Lock On", "ar": "تثبيت تصويب الرشاش"}
+{"id": 1242, "en": "MULTIPLAYER STATS", "ar": "إحصائيات اللعب الجماعي"}
+{"id": 1243, "en": "Music Volume", "ar": "مستوى الموسيقى"}
+{"id": 1244, "en": "CONTROL SCHEME RESTRICTIONS", "ar": "قيود مخطط التحكم"}
+{"id": 1245, "en": "Type", "ar": "النوع"}
+{"id": 1246, "en": "NETHERLANDS", "ar": "هولندا"}
+{"id": 1247, "en": "NEW AWARD!", "ar": "جائزة جديدة!"}
+{"id": 1248, "en": "No", "ar": "لا"}
+{"id": 1249, "en": "VETERAN", "ar": "مخضرم"}
+{"id": 1250, "en": "OK", "ar": "موافق"}
+{"id": 1251, "en": "Password Protected", "ar": "محمية بكلمة مرور"}
+{"id": 1252, "en": "%", "ar": "%"}
+{"id": 1253, "en": "PLAYER", "ar": "اللاعب"}
+{"id": 1254, "en": "Player Change", "ar": "تغيير اللاعب"}
+{"id": 1255, "en": "Point Limit", "ar": "حد النقاط"}
+{"id": 1256, "en": "Pointer in Menu", "ar": "المؤشر في القائمة"}
+{"id": 1257, "en": "POINTS", "ar": "النقاط"}
+{"id": 1258, "en": "PRIMARY CONTROLS", "ar": "عناصر التحكم الرئيسية"}
+{"id": 1259, "en": "PRIMARY OBJECTIVES:", "ar": "الأهداف الرئيسية:"}
+{"id": 1260, "en": "Current Active Profile:", "ar": "الملف الشخصي النشط:"}
+{"id": 1261, "en": "Profile Size:", "ar": "حجم الملف الشخصي:"}
+{"id": 1262, "en": "YOU'VE BEEN PROMOTED!", "ar": "لقد تمت ترقيتك!"}
+{"id": 1263, "en": "QUIT", "ar": "خروج"}
+{"id": 1264, "en": "RANK NEEDED:", "ar": "الرتبة المطلوبة:"}
+{"id": 1265, "en": "RANK STATUS:", "ar": "حالة الرتبة:"}
+{"id": 1266, "en": "Ranked", "ar": "مصنف"}
+{"id": 1267, "en": "RANKING", "ar": "التصنيف"}
+{"id": 1268, "en": "Ranks", "ar": "الرتب"}
+{"id": 1269, "en": "Record", "ar": "السجل"}
+{"id": 1270, "en": "Reload Screen Freeze", "ar": "تجميد الشاشة عند التلقيم"}
+{"id": 1271, "en": "Reminder Tutorials", "ar": "دروس التذكير"}
+{"id": 1272, "en": "Rename Profile", "ar": "إعادة تسمية الملف الشخصي"}
+{"id": 1273, "en": "RESTART", "ar": "إعادة البدء"}
+{"id": 1274, "en": "Do you want to continue from your last saved Checkpoint?", "ar": "هل تريد المتابعة من آخر نقطة حفظ؟"}
+{"id": 1275, "en": "Round Time", "ar": "مدة الجولة"}
+{"id": 1276, "en": "Rounds", "ar": "الجولات"}
+{"id": 1277, "en": "ROUNDS", "ar": "الجولات"}
+{"id": 1278, "en": "ACCURACY:", "ar": "الدقة:"}
+{"id": 1279, "en": "ENEMIES KILLED:", "ar": "الأعداء القتلى:"}
+{"id": 1280, "en": "RANKING: ", "ar": "التصنيف: "}
+{"id": 1281, "en": "SCORE LIMIT:", "ar": "حد النقاط:"}
+{"id": 1282, "en": "SECONDARY OBJECTIVES:", "ar": "الأهداف الثانوية:"}
+{"id": 1283, "en": "ADVANCED CONTROLS", "ar": "عناصر التحكم المتقدمة"}
+{"id": 1284, "en": "SECONDARY OBJECTIVES:", "ar": "الأهداف الثانوية:"}
+{"id": 1285, "en": "Select Player", "ar": "اختر لاعبا"}
+{"id": 1286, "en": "SEND", "ar": "إرسال"}
+{"id": 1287, "en": "SFX Volume", "ar": "صوت المؤثرات"}
+{"id": 1288, "en": "Shotgun Auto Pump", "ar": "تلقيم آلي لبندقية الصيد"}
+{"id": 1289, "en": "Skirmish Stats", "ar": "إحصائيات المناوشة"}
+{"id": 1290, "en": "Sniper Zoom", "ar": "تقريب القناصة"}
+{"id": 1291, "en": "Sniper Aim Assist", "ar": "مساعدة تصويب القناصة"}
+{"id": 1292, "en": "Special Awards", "ar": "الجوائز الخاصة"}
+{"id": 1293, "en": "Strafe Assist", "ar": "مساعدة التحرك الجانبي"}
+{"id": 1294, "en": "Submit change", "ar": "إرسال التغيير"}
+{"id": 1295, "en": "Submit Vote", "ar": "إرسال التصويت"}
+{"id": 1296, "en": "Submit these options for voting:", "ar": "عرض هذه الخيارات للتصويت:"}
+{"id": 1297, "en": "Team", "ar": "الفريق"}
+{"id": 1298, "en": "Autobalance", "ar": "توازن تلقائي"}
+{"id": 1299, "en": "Team Selection Denied", "ar": "تم رفض اختيار الفريق"}
+{"id": 1300, "en": "Time Limit", "ar": "حد الوقت"}
+{"id": 1301, "en": "Time", "ar": "الوقت"}
+{"id": 1302, "en": "TIME LIMIT:", "ar": "حد الوقت:"}
+{"id": 1303, "en": "ATTEMPTS", "ar": "المحاولات"}
+{"id": 1304, "en": "BACK", "ar": "رجوع"}
+{"id": 1305, "en": "INTRODUCTION", "ar": "مقدمة"}
+{"id": 1306, "en": "BASICS", "ar": "الأساسيات"}
+{"id": 1307, "en": "WEAPON BASICS", "ar": "أساسيات السلاح"}
+{"id": 1308, "en": "SPECIFIC WEAPONS", "ar": "أسلحة محددة"}
+{"id": 1309, "en": "SPECIAL OPS", "ar": "العمليات الخاصة"}
+{"id": 1310, "en": "ARCADE", "ar": "الأركيد"}
+{"id": 1311, "en": "ARCADE Wii Zapper", "ar": "أركيد WII ZAPPER"}
+{"id": 1312, "en": "Wii Zapper CONTROLS", "ar": "تحكم WII ZAPPER"}
+{"id": 1313, "en": "FIG.01", "ar": "شكل 01"}
+{"id": 1314, "en": "FIG.02", "ar": "شكل 02"}
+{"id": 1315, "en": "NEXT", "ar": "التالي"}
+{"id": 1316, "en": "PREVIOUS", "ar": "السابق"}
+{"id": 1317, "en": "SELECT", "ar": "اختيار"}
+{"id": 1318, "en": "TRY IT", "ar": "جربها"}
+{"id": 1319, "en": "Easy - Movement", "ar": "سهل - الحركة"}
+{"id": 1320, "en": "Easy - Aiming", "ar": "سهل - التصويب"}
+{"id": 1321, "en": "Elite - Movement", "ar": "نخبة - الحركة"}
+{"id": 1322, "en": "Objectives", "ar": "الأهداف"}
+{"id": 1323, "en": "Lock On", "ar": "تثبيت التصويب"}
+{"id": 1324, "en": "Screen Freeze", "ar": "تجميد الشاشة"}
+{"id": 1325, "en": "Stance", "ar": "الوضعية"}
+{"id": 1326, "en": "Quick Turn", "ar": "الالتفاف السريع"}
+{"id": 1327, "en": "Health", "ar": "الصحة"}
+{"id": 1328, "en": "Pause Menu", "ar": "قائمة الإيقاف المؤقت"}
+{"id": 1329, "en": "Communication", "ar": "التواصل"}
+{"id": 1330, "en": "Use/Interact", "ar": "استخدام/تفاعل"}
+{"id": 1331, "en": "Gunsight Aiming", "ar": "التصويب بالمنظار"}
+{"id": 1332, "en": "Leaning", "ar": "الميلان"}
+{"id": 1333, "en": "Inventory", "ar": "المخزون"}
+{"id": 1334, "en": "Reloading", "ar": "إعادة التلقيم"}
+{"id": 1335, "en": "Melee attacks", "ar": "هجمات القتال القريب"}
+{"id": 1336, "en": "Throw grenades", "ar": "رمي القنابل اليدوية"}
+{"id": 1337, "en": "Cook grenades", "ar": "توقيت القنابل اليدوية"}
+{"id": 1338, "en": "Bazooka (Default)", "ar": "بازوكا (افتراضي)"}
+{"id": 1339, "en": "Bazooka (tilt)", "ar": "بازوكا (إمالة)"}
+{"id": 1340, "en": "Shotgun", "ar": "بندقية صيد"}
+{"id": 1341, "en": "Sniper rifle (distance)", "ar": "بندقية قنص (المسافة)"}
+{"id": 1342, "en": "Sniper rifle (twist)", "ar": "بندقية قنص (التدوير)"}
+{"id": 1343, "en": "Machine gun", "ar": "رشاش"}
+{"id": 1344, "en": "Mine Detector", "ar": "كاشف الألغام"}
+{"id": 1345, "en": "Artillery", "ar": "المدفعية"}
+{"id": 1346, "en": "Mortar", "ar": "الهاون"}
+{"id": 1347, "en": "Explosives", "ar": "المتفجرات"}
+{"id": 1348, "en": "Radio", "ar": "اللاسلكي"}
+{"id": 1349, "en": "Signal Lamp", "ar": "مصباح الإشارة"}
+{"id": 1350, "en": "Decoding", "ar": "فك التشفير"}
+{"id": 1351, "en": "TUTORIALS", "ar": "الدروس التعليمية"}
+{"id": 1352, "en": "EASY CONTROLS 1", "ar": "تحكم سهل 1"}
+{"id": 1353, "en": "EASY CONTROLS 2", "ar": "تحكم سهل 2"}
+{"id": 1354, "en": "ELITE CONTROLS", "ar": "تحكم النخبة"}
+{"id": 1355, "en": "OBJECTIVES", "ar": "الأهداف"}
+{"id": 1356, "en": "LOCK ON", "ar": "تثبيت التصويب"}
+{"id": 1357, "en": "CAMERA LOCK", "ar": "قفل الكاميرا"}
+{"id": 1358, "en": "STANCE", "ar": "الوضعية"}
+{"id": 1359, "en": "QUICK TURN", "ar": "الالتفاف السريع"}
+{"id": 1360, "en": "HEALTH", "ar": "الصحة"}
+{"id": 1361, "en": "PAUSE MENU", "ar": "قائمة الإيقاف المؤقت"}
+{"id": 1362, "en": "COMMUNICATION", "ar": "التواصل"}
+{"id": 1363, "en": "USE/INTERACT", "ar": "استخدام/تفاعل"}
+{"id": 1364, "en": "GUNSIGHT", "ar": "التصويب بالمنظار"}
+{"id": 1365, "en": "LEANING", "ar": "الميلان"}
+{"id": 1366, "en": "WEAPONS", "ar": "الأسلحة"}
+{"id": 1367, "en": "RELOADING", "ar": "إعادة التلقيم"}
+{"id": 1368, "en": "MELEE ATTACKS", "ar": "هجمات القتال القريب"}
+{"id": 1369, "en": "GRENADES", "ar": "القنابل اليدوية"}
+{"id": 1370, "en": "COOK GRENADES", "ar": "توقيت القنابل اليدوية"}
+{"id": 1371, "en": "BAZOOKA (DEFAULT)", "ar": "بازوكا (افتراضي)"}
+{"id": 1372, "en": "BAZOOKA (TILT)", "ar": "بازوكا (إمالة)"}
+{"id": 1373, "en": "SHOTGUN", "ar": "بندقية صيد"}
+{"id": 1374, "en": "SNIPER (DISTANCE)", "ar": "قناص (المسافة)"}
+{"id": 1375, "en": "SNIPER (TWIST)", "ar": "قناص (التدوير)"}
+{"id": 1376, "en": "MACHINE GUN", "ar": "رشاش"}
+{"id": 1377, "en": "MINE DETECTOR", "ar": "كاشف الألغام"}
+{"id": 1378, "en": "ARTILLERY", "ar": "المدفعية"}
+{"id": 1379, "en": "MORTAR", "ar": "الهاون"}
+{"id": 1380, "en": "EXPLOSIVES", "ar": "المتفجرات"}
+{"id": 1381, "en": "RADIO", "ar": "اللاسلكي"}
+{"id": 1382, "en": "SIGNAL LAMP", "ar": "مصباح الإشارة"}
+{"id": 1383, "en": "DECODING", "ar": "فك التشفير"}
+{"id": 1384, "en": "ARCADE MODE", "ar": "طور الأركيد"}
+{"id": 1385, "en": "ARCADE HEALTH", "ar": "صحة الأركيد"}
+{"id": 1386, "en": "Wii Zapper", "ar": "WII ZAPPER"}
+{"id": 1387, "en": "RELOAD AND CROUCH", "ar": "إعادة التلقيم والانحناء"}
+{"id": 1388, "en": "SHOTGUN", "ar": "بندقية صيد"}
+{"id": 1389, "en": "SNIPER RIFLE", "ar": "بندقية قنص"}
+{"id": 1390, "en": "MORTAR", "ar": "الهاون"}
+{"id": 1391, "en": "ARTILLERY", "ar": "المدفعية"}
+{"id": 1392, "en": "RADIO", "ar": "اللاسلكي"}
+{"id": 1393, "en": "EXPLOSIVES", "ar": "المتفجرات"}
+{"id": 1394, "en": "Wii Zapper CONTROLS", "ar": "تحكم WII ZAPPER"}
+{"id": 1395, "en": "LOCK ON", "ar": "تثبيت التصويب"}
+{"id": 1396, "en": "WEAPONS", "ar": "الأسلحة"}
+{"id": 1397, "en": "USE/INTERACT", "ar": "استخدام/تفاعل"}
+{"id": 1398, "en": "GUNSIGHT", "ar": "منظار السلاح"}
+{"id": 1399, "en": "STANCE", "ar": "الوضعية"}
+{"id": 1400, "en": "RELOAD", "ar": "إعادة التلقيم"}
+{"id": 1401, "en": "MINE DETECTOR", "ar": "كاشف الألغام"}
+{"id": 1402, "en": "GRENADES", "ar": "قنابل يدوية"}
+{"id": 1403, "en": "MELEE ATTACKS", "ar": "هجمات القتال القريب"}
+{"id": 1404, "en": "LEANING", "ar": "الميل"}
+{"id": 1405, "en": "UNABLE TO CREATE VOTE", "ar": "تعذر إنشاء التصويت"}
+{"id": 1406, "en": "Uniform", "ar": "الزي العسكري"}
+{"id": 1407, "en": "Rangers 2nd", "ar": "الفرقة الثانية رينجرز"}
+{"id": 1408, "en": "Rangers 4th", "ar": "الفرقة الرابعة رينجرز"}
+{"id": 1409, "en": "Rangers 5th", "ar": "الفرقة الخامسة رينجرز"}
+{"id": 1410, "en": "Axis Rookie", "ar": "مجند المحور"}
+{"id": 1411, "en": "Axis Regular", "ar": "جندي المحور"}
+{"id": 1412, "en": "Axis Elite", "ar": "نخبة المحور"}
+{"id": 1413, "en": "New Campaign Available", "ar": "حملة جديدة متاحة"}
+{"id": 1414, "en": "Campaign Finished", "ar": "انتهت الحملة"}
+{"id": 1415, "en": "NEW CAMPAIGN AVAILABLE", "ar": "حملة جديدة متاحة"}
+{"id": 1416, "en": "Campaign Complete", "ar": "اكتملت الحملة"}
+{"id": 1417, "en": "Participant Award", "ar": "جائزة المشاركة"}
+{"id": 1418, "en": "Participator - Italy", "ar": "مشارك - إيطاليا"}
+{"id": 1419, "en": "Participator - Netherlands", "ar": "مشارك - هولندا"}
+{"id": 1420, "en": "Participator - Belgium", "ar": "مشارك - بلجيكا"}
+{"id": 1421, "en": "Victor Award", "ar": "جائزة النصر"}
+{"id": 1422, "en": "Campaign Victory - Italy", "ar": "نصر الحملة - إيطاليا"}
+{"id": 1423, "en": "Campaign Victory - Netherlands", "ar": "نصر الحملة - هولندا"}
+{"id": 1424, "en": "Campaign Victory - Belgium", "ar": "نصر الحملة - بلجيكا"}
+{"id": 1425, "en": "Heroism Award", "ar": "جائزة البطولة"}
+{"id": 1426, "en": "Heroic Action  - Italy", "ar": "عمل بطولي - إيطاليا"}
+{"id": 1427, "en": "Heroic Action  - Netherlands", "ar": "عمل بطولي - هولندا"}
+{"id": 1428, "en": "Heroic Action - Belgium", "ar": "عمل بطولي - بلجيكا"}
+{"id": 1429, "en": "PROMOTION", "ar": "ترقية"}
+{"id": 1430, "en": "SPECIAL AWARD EARNED", "ar": "تم نيل جائزة خاصة"}
+{"id": 1431, "en": "Vertical Auto Level", "ar": "تعديل عمودي تلقائي"}
+{"id": 1432, "en": "Vertical Look Speed", "ar": "سرعة النظر العمودي"}
+{"id": 1433, "en": "Verticle Look Speed", "ar": "سرعة النظر العمودي"}
+{"id": 1434, "en": "Veteran", "ar": "مخضرم"}
+{"id": 1435, "en": "Campaign Finale Video", "ar": "فيديو نهاية الحملة"}
+{"id": 1436, "en": "Campaign Start Video", "ar": "فيديو بداية الحملة"}
+{"id": 1437, "en": "Beach Attack Video", "ar": "فيديو الهجوم على الشاطئ"}
+{"id": 1438, "en": "Sink U-boats Video", "ar": "فيديو إغراق الغواصات"}
+{"id": 1439, "en": "Destroy the Guns Video", "ar": "فيديو تدمير المدافع"}
+{"id": 1440, "en": "Monastery Assault Video", "ar": "فيديو اقتحام الدير"}
+{"id": 1441, "en": "Downed Agent Video", "ar": "فيديو العميل المصاب"}
+{"id": 1442, "en": "Destroy Train Video", "ar": "فيديو تدمير القطار"}
+{"id": 1443, "en": "Base Demolition Video", "ar": "فيديو نسف القاعدة"}
+{"id": 1444, "en": "Vote to Change Game Type", "ar": "تصويت لتغيير نوع اللعب"}
+{"id": 1445, "en": "VOTE TO KICK PLAYER", "ar": "تصويت لطرد لاعب"}
+{"id": 1446, "en": "CREATE MAP VOTE", "ar": "إنشاء تصويت للخريطة"}
+{"id": 1447, "en": "A vote is already in progress.", "ar": "يوجد تصويت جار حاليا."}
+{"id": 1448, "en": "VOTE DENIED", "ar": "تم رفض التصويت"}
+{"id": 1449, "en": "Unable to vote at this time. Not enough time has elapsed since your last vote.", "ar": "لا يمكنك التصويت الآن. لم يمض وقت كاف منذ تصويتك الأخير."}
+{"id": 1450, "en": "Weapon", "ar": "سلاح"}
+{"id": 1451, "en": ".45 Automatic", "ar": "مسدس .45 آلي"}
+{"id": 1452, "en": "BAR", "ar": "BAR"}
+{"id": 1453, "en": "Springfield Rifle", "ar": "بندقية سبرينغفيلد"}
+{"id": 1454, "en": "Gewehr Rifle", "ar": "بندقية غيفير"}
+{"id": 1455, "en": "Karabiner", "ar": "كارابينر"}
+{"id": 1456, "en": "M1 Garand", "ar": "M1 GARAND"}
+{"id": 1457, "en": "M1 Bazooka", "ar": "بازوكا M1"}
+{"id": 1458, "en": "Melee", "ar": "قتال قريب"}
+{"id": 1459, "en": "MG42", "ar": "MG42"}
+{"id": 1460, "en": "MMG", "ar": "MMG"}
+{"id": 1461, "en": "MP40", "ar": "MP40"}
+{"id": 1462, "en": "Luger", "ar": "لوغر"}
+{"id": 1463, "en": "Panzerschreck", "ar": "بانزرشريك"}
+{"id": 1464, "en": "Shotgun", "ar": "بندقية صيد"}
+{"id": 1465, "en": "StG44", "ar": "STG44"}
+{"id": 1466, "en": "Grenades", "ar": "قنابل يدوية"}
+{"id": 1467, "en": "Thompson", "ar": "طومسون"}
+{"id": 1468, "en": "USAGE", "ar": "الاستخدام"}
+{"id": 1469, "en": "Weapons", "ar": "الأسلحة"}
+{"id": 1470, "en": "Wins", "ar": "الانتصارات"}
+{"id": 1471, "en": "Yes", "ar": "نعم"}
+{"id": 1472, "en": "Wii Zapper Controls", "ar": "تحكم WII ZAPPER"}
+{"id": 1473, "en": "Wii Zapper Fire", "ar": "إطلاق النار بـ WII ZAPPER"}
+{"id": 1474, "en": "Manon", "ar": "مانون"}
+{"id": 1475, "en": "Medkit Used!!", "ar": "تم استخدام حقيبة الإسعاف!!"}
+{"id": 1476, "en": "Medkit Added to Inventory", "ar": "تمت إضافة حقيبة إسعاف إلى المخزون"}
+{"id": 1477, "en": "Press [$ACTION] to add Medkit to inventory", "ar": "اضغط [$ACTION] لإضافة حقيبة إسعاف إلى المخزون"}
+{"id": 1478, "en": "Medkits Full!", "ar": "حقائب الإسعاف ممتلئة!"}
+{"id": 1479, "en": "Mission Complete", "ar": "اكتملت المهمة"}
+{"id": 1480, "en": "Mission Failed", "ar": "فشلت المهمة"}
+{"id": 1481, "en": "Press USE to use Weapon", "ar": "اضغط استخدام لاستعمال السلاح"}
+{"id": 1482, "en": "Hold 'L button' to use Weapon", "ar": "اضغط مطولا على زر L لاستعمال السلاح"}
+{"id": 1483, "en": "Aim Assist", "ar": "مساعدة التصويب"}
+{"id": 1484, "en": "Availability", "ar": "التوفر"}
+{"id": 1485, "en": "Friendly Fire", "ar": "نيران صديقة"}
+{"id": 1486, "en": "Game Mode", "ar": "طور اللعب"}
+{"id": 1487, "en": "Game Name", "ar": "اسم اللعبة"}
+{"id": 1488, "en": "Map", "ar": "الخريطة"}
+{"id": 1489, "en": "Max Players", "ar": "أقصى عدد للاعبين"}
+{"id": 1490, "en": "Password Protected", "ar": "محمي بكلمة مرور"}
+{"id": 1491, "en": "Ranked", "ar": "مصنف"}
+{"id": 1492, "en": "Defeat %1!", "ar": "اهزم %1!"}
+{"id": 1493, "en": "%1 Defeated!", "ar": "تمت هزيمة %1!"}
+{"id": 1494, "en": "10 Minutes", "ar": "10 دقائق"}
+{"id": 1495, "en": "15 Minutes", "ar": "15 دقيقة"}
+{"id": 1496, "en": "20 Minutes", "ar": "20 دقيقة"}
+{"id": 1497, "en": "30 Minutes", "ar": "30 دقيقة"}
+{"id": 1498, "en": "5 Minutes", "ar": "5 دقائق"}
+{"id": 1499, "en": "Ad Hoc", "ar": "اتصال محلي"}
+{"id": 1500, "en": "Ad Hoc Stats", "ar": "إحصائيات الاتصال المحلي"}
+{"id": 1501, "en": "ADMIN", "ar": "المشرف"}
+{"id": 1502, "en": "All", "ar": "الكل"}
+{"id": 1503, "en": "All Weapons", "ar": "جميع الأسلحة"}
+{"id": 1504, "en": "ALLIES", "ar": "الحلفاء"}
+{"id": 1505, "en": "Allowed", "ar": "مسموح"}
+{"id": 1506, "en": "Any", "ar": "أي"}
+{"id": 1507, "en": "ARCADE", "ar": "الأركيد"}
+{"id": 1508, "en": "CONTROLS:", "ar": "التحكم:"}
+{"id": 1509, "en": "STANDARD", "ar": "قياسي"}
+{"id": 1510, "en": "Standard", "ar": "قياسي"}
+{"id": 1511, "en": "Wii Zapper", "ar": "WII ZAPPER"}
+{"id": 1512, "en": "Awards", "ar": "الجوائز"}
+{"id": 1513, "en": "AXIS", "ar": "المحور"}
+{"id": 1514, "en": "B Button", "ar": "زر B"}
+{"id": 1515, "en": "BAR", "ar": "BAR"}
+{"id": 1516, "en": "Bazooka", "ar": "بازوكا"}
+{"id": 1517, "en": "Control Stick", "ar": "عصا التحكم"}
+{"id": 1518, "en": "Tilt", "ar": "إمالة"}
+{"id": 1519, "en": "Bazookas", "ar": "قاذفات البازوكا"}
+{"id": 1520, "en": "CAMPAIGN", "ar": "الحملة"}
+{"id": 1521, "en": "Campaign Stats", "ar": "إحصائيات الحملة"}
+{"id": 1522, "en": "CANCEL", "ar": "إلغاء"}
+{"id": 1523, "en": "Domination", "ar": "الهيمنة"}
+{"id": 1524, "en": "COMMANDO", "ar": "المغوار"}
+{"id": 1525, "en": "CONFIRM VOTE", "ar": "تأكيد التصويت"}
+{"id": 1526, "en": "Continue", "ar": "متابعة"}
+{"id": 1527, "en": "CONTINUE MISSION", "ar": "متابعة المهمة"}
+{"id": 1528, "en": "Create Vote", "ar": "إنشاء تصويت"}
+{"id": 1529, "en": "Credits", "ar": "فريق العمل"}
+{"id": 1530, "en": "PLACEHOLDER GAME TRAILER 1", "ar": "عرض تشويقي مؤقت للعبة 1"}
+{"id": 1533, "en": "Infiltration", "ar": "التسلل"}
+{"id": 1534, "en": "Custom", "ar": "مخصص"}
+{"id": 1535, "en": "Default", "ar": "افتراضي"}
+{"id": 1536, "en": "Degrees", "ar": "درجات"}
+{"id": 1537, "en": "File Management", "ar": "إدارة الملفات"}
+{"id": 1538, "en": "Delete Profile", "ar": "حذف الملف الشخصي"}
+{"id": 1539, "en": "Demolition", "ar": "التدمير"}
+{"id": 1540, "en": "Disallowed", "ar": "غير مسموح"}
+{"id": 1541, "en": "Distance", "ar": "المسافة"}
+{"id": 1542, "en": "Deathmatch", "ar": "معركة الموت"}
+{"id": 1543, "en": "Done", "ar": "تم"}
+{"id": 1544, "en": "Abstain", "ar": "امتناع"}
+{"id": 1545, "en": "EA Extras", "ar": "إضافات EA"}
+{"id": 1546, "en": "Green", "ar": "مبتدئ"}
+{"id": 1547, "en": "Wii Zapper", "ar": "WII ZAPPER"}
+{"id": 1548, "en": "EASY ONLY", "ar": "سهل فقط"}
+{"id": 1549, "en": "ELITE", "ar": "النخبة"}
+{"id": 1550, "en": "ELITE", "ar": "النخبة"}
+{"id": 1551, "en": "ELITE ONLY", "ar": "النخبة فقط"}
+{"id": 1552, "en": "Springfield Rifle", "ar": "بندقية سبرينغفيلد"}
+{"id": 1553, "en": "File Management", "ar": "إدارة الملفات"}
+{"id": 1554, "en": "Full", "ar": "ممتلئ"}
+{"id": 1555, "en": "Your team must find and hold various poitions on the map. Control all positions to achieve victory.", "ar": "يجب على فريقك إيجاد مواقع مختلفة في الخريطة والسيطرة عليها. سيطر على جميع المواقع لتحقيق النصر."}
+{"id": 1556, "en": "Find and grab the enemy flag then bring it back to your base for points.", "ar": "اعثر على علم العدو وخذه ثم أعده إلى قاعدتك لكسب النقاط."}
+{"id": 1557, "en": "Your team's mission is to find the objective and demolish them. When all objectives have been destroyed your team is victorious.", "ar": "مهمة فريقك هي إيجاد الأهداف وتدميرها. عند تدمير جميع الأهداف ينتصر فريقك."}
+{"id": 1558, "en": "In Deathmatch you have no friends. Everyone is out to get you. Kill as many opponents as possible.", "ar": "في معركة الموت لا يوجد أصدقاء، فالجميع يريد القضاء عليك. اقتل أكبر عدد ممكن من الخصوم."}
+{"id": 1559, "en": "Hold this point as long as possible. Both teams will fight to control the one point. The longer you hold this point the more your points increase.", "ar": "حافظ على هذه النقطة لأطول وقت ممكن. يتقاتل الفريقان للسيطرة عليها، وكلما طالت سيطرتك زادت نقاطك."}
+{"id": 1560, "en": "Your team's mission is to find and hold various locations on the map for an accumulating score. Once you achieve the target score your team wins.", "ar": "مهمة فريقك هي إيجاد مواقع مختلفة في الخريطة والسيطرة عليها لتجميع النقاط. عند بلوغ النقاط المطلوبة يفوز فريقك."}
+{"id": 1561, "en": "You get one chance to defeat the other team. If you died you must wait until the end of the round to try again.", "ar": "لديك فرصة واحدة لهزيمة الفريق الآخر. إذا مت فعليك الانتظار حتى نهاية الجولة للمحاولة مجددا."}
+{"id": 1562, "en": "OPTIONS", "ar": "الإعدادات"}
+{"id": 1563, "en": "Your team must kill members of the other team. The team with the most kills wins.", "ar": "يجب على فريقك القضاء على أفراد الفريق الآخر. الفريق صاحب أكبر عدد من القتلى يفوز."}
+{"id": 1564, "en": "Garand", "ar": "GARAND"}
+{"id": 1565, "en": "Gewehr Rifle", "ar": "بندقية غيفير"}
+{"id": 1566, "en": "Grenades", "ar": "قنابل يدوية"}
+{"id": 1567, "en": "Hero", "ar": "بطل"}
+{"id": 1568, "en": "HELP TIPS", "ar": "نصائح المساعدة"}
+{"id": 1569, "en": "HMGs", "ar": "رشاشات ثقيلة"}
+{"id": 1570, "en": "Infinate", "ar": "غير محدود"}
+{"id": 1571, "en": "Infinite", "ar": "غير محدود"}
+{"id": 1572, "en": "Infrastructure", "ar": "البنية التحتية"}
+{"id": 1573, "en": "Karabiner", "ar": "كارابينر"}
+{"id": 1574, "en": "Hold the Line", "ar": "صمود الخط"}
+{"id": 1575, "en": "Battlelines", "ar": "خطوط المعركة"}
+{"id": 1576, "en": "Load Profile", "ar": "تحميل الملف الشخصي"}
+{"id": 1577, "en": "Last Man Standing", "ar": "آخر من يبقى حيا"}
+{"id": 1578, "en": "Port", "ar": "الميناء"}
+{"id": 1579, "en": "City", "ar": "المدينة"}
+{"id": 1580, "en": "Sewers", "ar": "المجاري"}
+{"id": 1581, "en": "Village", "ar": "القرية"}
+{"id": 1582, "en": "Monastery", "ar": "الدير"}
+{"id": 1583, "en": "Base", "ar": "القاعدة"}
+{"id": 1584, "en": "Mission", "ar": "المهمة"}
+{"id": 1585, "en": "MODIFY VOTE", "ar": "تعديل التصويت"}
+{"id": 1586, "en": "MP40", "ar": "MP40"}
+{"id": 1587, "en": "StG44", "ar": "STG44"}
+{"id": 1588, "en": "MULTIPLAYER", "ar": "اللعب الجماعي"}
+{"id": 1589, "en": "MULTIPLAYER STATS", "ar": "إحصائيات اللعب الجماعي"}
+{"id": 1590, "en": "Both", "ar": "كلاهما"}
+{"id": 1591, "en": "CANCEL", "ar": "إلغاء"}
+{"id": 1592, "en": "CREATE", "ar": "إنشاء"}
+{"id": 1593, "en": "CTF", "ar": "استيلاء على العلم"}
+{"id": 1594, "en": "DM", "ar": "معركة الموت"}
+{"id": 1595, "en": "Elite", "ar": "النخبة"}
+{"id": 1596, "en": "JOIN", "ar": "انضمام"}
+{"id": 1597, "en": "TDM", "ar": "موت جماعي"}
+{"id": 1598, "en": "Wii Zapper", "ar": "WII ZAPPER"}
+{"id": 1599, "en": "New Game", "ar": "لعبة جديدة"}
+{"id": 1600, "en": "New Profile", "ar": "ملف شخصي جديد"}
+{"id": 1601, "en": "No", "ar": "لا"}
+{"id": 1602, "en": "No", "ar": "لا"}
+{"id": 1603, "en": "Veteran", "ar": "مخضرم"}
+{"id": 1604, "en": "Not Full", "ar": "غير ممتلئ"}
+{"id": 1605, "en": "Off", "ar": "إيقاف"}
+{"id": 1606, "en": "OK", "ar": "موافق"}
+{"id": 1607, "en": "On", "ar": "تشغيل"}
+{"id": 1608, "en": "OPTIONS", "ar": "الإعدادات"}
+{"id": 1609, "en": "Panzerschreck", "ar": "بانزرشريك"}
+{"id": 1610, "en": "PATHFINDER", "ar": "المستكشف"}
+{"id": 1611, "en": "Pistols & Grenades Only", "ar": "مسدسات وقنابل فقط"}
+{"id": 1612, "en": "PLAYER OPTIONS", "ar": "إعدادات اللاعب"}
+{"id": 1613, "en": "PLAYERS", "ar": "اللاعبون"}
+{"id": 1614, "en": "PROFILE", "ar": "الملف الشخصي"}
+{"id": 1615, "en": "QUIT", "ar": "خروج"}
+{"id": 1616, "en": "Rank", "ar": "الرتبة"}
+{"id": 1617, "en": "Ranked", "ar": "مصنف"}
+{"id": 1618, "en": "Ranks", "ar": "الرتب"}
+{"id": 1619, "en": "Recommended", "ar": "موصى به"}
+{"id": 1620, "en": "Reflective", "ar": "انعكاسي"}
+{"id": 1621, "en": "RESTART", "ar": "إعادة التشغيل"}
+{"id": 1622, "en": "RESTART", "ar": "إعادة التشغيل"}
+{"id": 1623, "en": "RESTART FROM CHECKPOINT", "ar": "الإعادة من نقطة الحفظ"}
+{"id": 1624, "en": "RESTART MISSION", "ar": "إعادة المهمة"}
+{"id": 1625, "en": "RESUME", "ar": "استئناف"}
+{"id": 1626, "en": "Return to Main Menu", "ar": "العودة للقائمة الرئيسية"}
+{"id": 1627, "en": "RETURN TO MISSION SELECT", "ar": "العودة لاختيار المهمة"}
+{"id": 1628, "en": "Rifles", "ar": "البنادق"}
+{"id": 1629, "en": "Save Profile", "ar": "حفظ الملف الشخصي"}
+{"id": 1630, "en": "Select Player", "ar": "اختر اللاعب"}
+{"id": 1631, "en": "SERVER INFO", "ar": "معلومات الخادم"}
+{"id": 1632, "en": "RECORDS", "ar": "السجلات"}
+{"id": 1633, "en": "Shotgun", "ar": "بندقية صيد"}
+{"id": 1634, "en": "Shotguns", "ar": "بنادق الصيد"}
+{"id": 1635, "en": "EXIT", "ar": "خروج"}
+{"id": 1636, "en": "SKIRMISH", "ar": "المناوشة"}
+{"id": 1637, "en": "Skirmish Stats", "ar": "إحصائيات المناوشة"}
+{"id": 1638, "en": "SMGs", "ar": "رشاشات خفيفة"}
+{"id": 1639, "en": "SNIPER", "ar": "قناص"}
+{"id": 1640, "en": "Sniper Rifles", "ar": "بنادق القنص"}
+{"id": 1641, "en": "Start Game", "ar": "بدء اللعبة"}
+{"id": 1642, "en": "START NEW CAMPAIGN", "ar": "بدء حملة جديدة"}
+{"id": 1643, "en": "START NEW MISSION", "ar": "بدء مهمة جديدة"}
+{"id": 1644, "en": "Team Deathmatch", "ar": "معركة الموت الجماعية"}
+{"id": 1645, "en": "Thompson", "ar": "طومسون"}
+{"id": 1646, "en": "TUTORIALS", "ar": "الدروس التعليمية"}
+{"id": 1647, "en": "Twist", "ar": "تدوير"}
+{"id": 1648, "en": "Unranked", "ar": "غير مصنف"}
+{"id": 1649, "en": "VOTE", "ar": "تصويت"}
+{"id": 1650, "en": "Yes", "ar": "نعم"}
+{"id": 1651, "en": "Yes", "ar": "نعم"}
+{"id": 1652, "en": "Z Button", "ar": "زر Z"}
+{"id": 1653, "en": "Wii Zapper", "ar": "WII ZAPPER"}
+{"id": 1654, "en": "Withstand upper tunnel attack.", "ar": "تصد لهجوم النفق العلوي."}
+{"id": 1655, "en": "Revive Used - One Revive Left", "ar": "تم استخدام الإنعاش - تبقى إنعاش واحد"}
+{"id": 1656, "en": "Out of Ammo!", "ar": "نفدت الذخيرة!"}
+{"id": 1657, "en": "All Objectives Complete", "ar": "اكتملت جميع الأهداف"}
+{"id": 1658, "en": "Autosave", "ar": "الحفظ التلقائي"}
+{"id": 1659, "en": "Cinematic Volume", "ar": "صوت المشاهد"}
+{"id": 1660, "en": "Complete", "ar": "مكتمل"}
+{"id": 1661, "en": "Control Schemes", "ar": "أنماط التحكم"}
+{"id": 1662, "en": "Crosshairs", "ar": "مؤشر التصويب"}
+{"id": 1663, "en": "Explore to unlock.", "ar": "استكشف لفتحه."}
+{"id": 1664, "en": "for Bronze", "ar": "للبرونزية"}
+{"id": 1665, "en": "for Gold", "ar": "للذهبية"}
+{"id": 1666, "en": "for Silver", "ar": "للفضية"}
+{"id": 1667, "en": "Grenade Cook", "ar": "توقيت القنبلة اليدوية"}
+{"id": 1668, "en": "HUD", "ar": "واجهة العرض"}
+{"id": 1669, "en": "Invert Y Axis", "ar": "عكس المحور Y"}
+{"id": 1670, "en": "MISSION OBJECTIVES", "ar": "أهداف المهمة"}
+{"id": 1671, "en": "Music Volume", "ar": "صوت الموسيقى"}
+{"id": 1672, "en": "Objectives", "ar": "الأهداف"}
+{"id": 1673, "en": "Off", "ar": "إيقاف"}
+{"id": 1674, "en": "On", "ar": "تشغيل"}
+{"id": 1675, "en": "Options", "ar": "الإعدادات"}
+{"id": 1676, "en": "OPTIONS", "ar": "الإعدادات"}
+{"id": 1677, "en": "Pause", "ar": "إيقاف مؤقت"}
+{"id": 1678, "en": "PAUSED", "ar": "متوقف مؤقتا"}
+{"id": 1679, "en": "QUIT", "ar": "خروج"}
+{"id": 1680, "en": "Are you sure you want to quit?\nAll unsaved progress will be lost.", "ar": "هل أنت متأكد من رغبتك في الخروج؟\nسيفقد كل التقدم غير المحفوظ."}
+{"id": 1681, "en": "RESTART", "ar": "إعادة التشغيل"}
+{"id": 1682, "en": "Are you sure you want to restart this level?\nAll unsaved progress will be lost.", "ar": "هل أنت متأكد من إعادة هذه المرحلة؟\nسيفقد كل التقدم غير المحفوظ."}
+{"id": 1683, "en": "Resume", "ar": "استئناف"}
+{"id": 1684, "en": "SFX Volume", "ar": "صوت المؤثرات"}
+{"id": 1685, "en": "LOADING", "ar": "جاري التحميل"}
+{"id": 1686, "en": "LOADING", "ar": "جاري التحميل"}
+{"id": 1687, "en": "You picked up a health pack", "ar": "التقطت حقيبة إسعاف"}
+{"id": 1688, "en": "%s joined the game", "ar": "انضم %s إلى اللعبة"}
+{"id": 1689, "en": "%1 killed %2", "ar": "قتل %1 اللاعب %2"}
+{"id": 1690, "en": "%2 killed enemy %1", "ar": "قتل %2 العدو %1"}
+{"id": 1691, "en": "%1 killed themselves", "ar": "قتل %1 نفسه"}
+{"id": 1692, "en": "%2 killed teammate %1", "ar": "قتل %2 زميله %1"}
+{"id": 1693, "en": "%s left the game", "ar": "غادر %s اللعبة"}
+{"id": 1694, "en": "%s was moved to the other team", "ar": "تم نقل %s إلى الفريق الآخر"}
+{"id": 1695, "en": "has died!", "ar": "قد مات!"}
+{"id": 1696, "en": "%s switched team", "ar": "بدل %s فريقه"}
+{"id": 1697, "en": "Press the A Button to Continue", "ar": "اضغط زر A للمتابعة"}
+{"id": 1698, "en": "Find OSS Transmission", "ar": "اعثر على إرسال OSS"}
+{"id": 1699, "en": "Failed to get Intelligence from HQ", "ar": "فشل الحصول على معلومات من القيادة"}
+{"id": 1700, "en": "Jolly good, Berg. I'm glad you're on our side. That's one U-boat down - two to go... By the way - my name is Lt. Rafferty. I'm your eyes and ears from HQ. Capt. Lasry's reconnaissance photos suggested that Jerry has left a weak spot behind the large red fuel tank. You'll be able to gain access into the rest of the pens if you can blow it up. We know the Germans were using heavy weapons from the top of that large tower. Try to find a heavy weapon up there so you can blow the tank. Show them some of your American know how.", "ar": "أحسنت يا بيرغ، يسعدني أنك في صفنا. أغرقنا غواصة وبقيت اثنتان... بالمناسبة، أنا الملازم رافيرتي، عينك وأذنك في القيادة. تشير صور استطلاع النقيب لاسري إلى أن الألمان تركوا نقطة ضعف خلف خزان الوقود الأحمر الكبير. ستتمكن من دخول بقية الحظائر إذا فجرته. نعلم أن الألمان استخدموا أسلحة ثقيلة أعلى ذلك البرج الكبير. حاول العثور على سلاح ثقيل هناك لتفجير الخزان، وأرهم براعتك الأمريكية."}
+{"id": 1701, "en": "Well Berg, a little blood sweat and tears goes a long way, I see. \nI have good news and bad news. The good news is our bombers are extremely close to zero hour. The bad news is - Unfortunately for you they are unaware of your presence so you better head for cover underground. There should be an entrance to the sewers nearby. Once inside - your next objective is to find an exit. Capt Harris will brief you when you resurface. Good luck, Lt, I hope those tunnels don’t collapse on top of you.", "ar": "حسنا يا بيرغ، أرى أن الجهد والتضحية يؤتيان ثمارهما.\nلدي خبر سار وآخر سيئ. الخبر السار أن قاذفاتنا اقتربت جدا من ساعة الصفر، والسيئ أنها لا تعلم بوجودك، لذا من الأفضل أن تحتمي تحت الأرض. يفترض وجود مدخل للمجاري قريبا. فور دخولك سيكون هدفك التالي إيجاد مخرج. سيطلعك النقيب هاريس على التعليمات عند خروجك. حظا موفقا أيها الملازم، آمل ألا تنهار الأنفاق فوقك."}
+{"id": 1702, "en": "Good work disabling that generator.  There should be another close by -- destroying it will seriously hamper enemy operations in these tunnels.  Make your way out and once on the surface keep your eyes peeled for the Rangers. They’ll be supporting you on your next mission.", "ar": "أحسنت في تعطيل ذلك المولد. يفترض وجود مولد آخر بالقرب منه، وتدميره سيعيق عمليات العدو في هذه الأنفاق بشدة. شق طريقك للخارج، وفور وصولك إلى السطح ابحث عن قوات الرينجرز، فسيدعمونك في مهمتك التالية."}
+{"id": 1703, "en": "Back for more punishment, Berg? I have a straightforward secondary objective this time. Intel claims there's two rather nasty German Officers stationed here. Find their houses and eliminate them.\nOnce you're finished get back to stopping that train. Capt. Harris has told me to pass on to you that the Germans appear to be moving up the timetable on their schedule. You must strike quickly.\n", "ar": "عدت لمزيد من المتاعب يا بيرغ؟ لدي هدف ثانوي واضح هذه المرة. تشير الاستخبارات إلى وجود ضابطين ألمانيين خطيرين هنا. اعثر على منزليهما واقض عليهما.\nبعد الانتهاء، عد لإيقاف ذلك القطار. طلب مني النقيب هاريس إبلاغك بأن الألمان يسرعون جدولهم الزمني، لذا يجب أن تتحرك بسرعة.\n"}
+{"id": 1704, "en": "Lt, before you get too excited it seems that Jerry is planning a counter attack. The monastery has significant weapon fortifications. Look for an enemy weapon that will give you the advantage.", "ar": "أيها الملازم، قبل أن تتحمس كثيرا، يبدو أن الألمان يخططون لهجوم مضاد. يضم الدير تحصينات أسلحة قوية. ابحث عن سلاح معاد يمنحك الأفضلية."}
+{"id": 1705, "en": "You're so close to wrapping this up, Berg. Now all you have to do is place charges on the support columns. It won't give you much time to get out but it will ensure the facility is destroyed. Then, I suppose you’re hoping Capt. Harris will send you back to jolly ol’ England for some R&R. Good luck with that! Lt. Rafferty signing off.", "ar": "أوشكت على إنهاء الأمر يا بيرغ. كل ما تبقى هو زرع المتفجرات على أعمدة الدعم. لن يمنحك ذلك وقتا طويلا للخروج، لكنه سيضمن تدمير المنشأة. وأظنك تأمل بعدها أن يعيدك النقيب هاريس إلى إنجلترا للراحة. حظا موفقا في ذلك! الملازم رافيرتي ينهي الإرسال."}
+{"id": 1706, "en": "I have good news and bad news for you Lt. The good news is you're close to finishing your current objective. However, I now have a new secondary objective for you. The Germans have a stash of POW records in a safe nearby. Eliminate the guard and get those records.", "ar": "لدي خبر سار وآخر سيئ لك أيها الملازم. السار أنك أوشكت على إنهاء هدفك الحالي، لكن لدي هدفا ثانويا جديدا لك. يحتفظ الألمان بسجلات أسرى الحرب في خزنة قريبة. اقض على الحارس واستول على تلك السجلات."}
+{"id": 1707, "en": "Recon", "ar": "استطلاع"}
+{"id": 1708, "en": "Reloader", "ar": "سريع التلقيم"}
+{"id": 1709, "en": "Shooting Accuracy", "ar": "دقة التصويب"}
+{"id": 1710, "en": "Allies", "ar": "الحلفاء"}
+{"id": 1711, "en": "Allies Win", "ar": "فوز الحلفاء"}
+{"id": 1712, "en": "Axis", "ar": "المحور"}
+{"id": 1713, "en": "Axis Win", "ar": "فوز المحور"}
+{"id": 1714, "en": "BAR", "ar": "BAR"}
+{"id": 1715, "en": "Bazooka", "ar": "بازوكا"}
+{"id": 1716, "en": "BRONZE:", "ar": "برونزية:"}
+{"id": 1717, "en": "Bronze Medals", "ar": "الأوسمة البرونزية"}
+{"id": 1718, "en": "Captain", "ar": "نقيب"}
+{"id": 1719, "en": "Colt", "ar": "كولت"}
+{"id": 1720, "en": "Command Sgt. Major", "ar": "كبير الرقباء"}
+{"id": 1721, "en": "COMPLETE", "ar": "مكتمل"}
+{"id": 1722, "en": "Corporal", "ar": "عريف"}
+{"id": 1723, "en": "Deaths", "ar": "الوفيات"}
+{"id": 1724, "en": "Enemy Casualties", "ar": "خسائر العدو"}
+{"id": 1725, "en": "Springfield Rifle", "ar": "بندقية سبرينغفيلد"}
+{"id": 1726, "en": "First Lieutenant", "ar": "ملازم أول"}
+{"id": 1727, "en": "Garand", "ar": "غاراند"}
+{"id": 1728, "en": "Gewehr Rifle", "ar": "بندقية غيفير"}
+{"id": 1729, "en": "GOLD:", "ar": "ذهبية:"}
+{"id": 1730, "en": "Gold Medals", "ar": "الأوسمة الذهبية"}
+{"id": 1731, "en": "Grenade", "ar": "قنبلة يدوية"}
+{"id": 1732, "en": "Grenade Kills", "ar": "قتلى القنابل"}
+{"id": 1733, "en": "Groin", "ar": "أسفل البطن"}
+{"id": 1734, "en": "Head", "ar": "الرأس"}
+{"id": 1735, "en": "Headshot Kills:", "ar": "إصابات الرأس القاتلة:"}
+{"id": 1736, "en": "Rounds Hit:", "ar": "الطلقات المصيبة:"}
+{"id": 1737, "en": "INCOMPLETE", "ar": "غير مكتمل"}
+{"id": 1738, "en": "Karabiner", "ar": "كارابينر"}
+{"id": 1739, "en": "Enemies Killed:", "ar": "الأعداء المقتولون:"}
+{"id": 1740, "en": "Killing Streak", "ar": "سلسلة القتل"}
+{"id": 1741, "en": "Kills", "ar": "القتلى"}
+{"id": 1742, "en": "Left Arm", "ar": "الذراع اليسرى"}
+{"id": 1743, "en": "Left Leg", "ar": "الساق اليسرى"}
+{"id": 1744, "en": "Losses", "ar": "الخسائر"}
+{"id": 1745, "en": "Luger", "ar": "لوغر"}
+{"id": 1746, "en": "Master Sergeant", "ar": "رقيب رئيسي"}
+{"id": 1747, "en": "Medals Earned", "ar": "الأوسمة المكتسبة"}
+{"id": 1748, "en": "Melee", "ar": "قتال قريب"}
+{"id": 1749, "en": "Melee Kills", "ar": "قتلى القتال القريب"}
+{"id": 1750, "en": "MP40", "ar": "MP40"}
+{"id": 1751, "en": "StG44", "ar": "STG44"}
+{"id": 1752, "en": "Panzerschreck", "ar": "بانزرشريك"}
+{"id": 1753, "en": "Percentage Complete", "ar": "نسبة الإكمال"}
+{"id": 1754, "en": "Player Deaths", "ar": "وفيات اللاعب"}
+{"id": 1755, "en": "Private", "ar": "جندي"}
+{"id": 1756, "en": "Private First Class", "ar": "جندي أول"}
+{"id": 1757, "en": "Right Arm", "ar": "الذراع اليمنى"}
+{"id": 1758, "en": "Right Leg", "ar": "الساق اليمنى"}
+{"id": 1759, "en": "Rounds Fired:", "ar": "الطلقات المطلقة:"}
+{"id": 1760, "en": "Rounds Fired", "ar": "الطلقات المطلقة"}
+{"id": 1761, "en": "Rounds Hit", "ar": "الطلقات المصيبة"}
+{"id": 1762, "en": "Score", "ar": "النقاط"}
+{"id": 1763, "en": "Sergeant First Class", "ar": "رقيب درجة أولى"}
+{"id": 1764, "en": "Second Lieutenant", "ar": "ملازم ثان"}
+{"id": 1765, "en": "Sergeant", "ar": "رقيب"}
+{"id": 1766, "en": "Sergeant Major", "ar": "مساعد أول"}
+{"id": 1767, "en": "Shotgun", "ar": "بندقية صيد"}
+{"id": 1768, "en": "SILVER:", "ar": "فضية:"}
+{"id": 1769, "en": "Silver Medals", "ar": "الأوسمة الفضية"}
+{"id": 1770, "en": "Specialist", "ar": "أخصائي"}
+{"id": 1771, "en": "Staff Sergeant", "ar": "رقيب أول"}
+{"id": 1772, "en": "Thompson", "ar": "تومسون"}
+{"id": 1773, "en": "Time", "ar": "الوقت"}
+{"id": 1774, "en": "Torso", "ar": "الجذع"}
+{"id": 1775, "en": "Total", "ar": "الإجمالي"}
+{"id": 1776, "en": "Total Kills:", "ar": "إجمالي القتلى:"}
+{"id": 1777, "en": "Wins", "ar": "الانتصارات"}
+{"id": 1778, "en": "Allies", "ar": "الحلفاء"}
+{"id": 1779, "en": "Axis", "ar": "المحور"}
+{"id": 1780, "en": "CAPTURES", "ar": "عمليات الاستيلاء"}
+{"id": 1781, "en": "Deaths", "ar": "الوفيات"}
+{"id": 1782, "en": "Kills", "ar": "القتلى"}
+{"id": 1783, "en": "PLAYER", "ar": "اللاعب"}
+{"id": 1784, "en": "ROUNDS WON", "ar": "الجولات الفائزة"}
+{"id": 1785, "en": "Score", "ar": "النقاط"}
+{"id": 1786, "en": "Team Score", "ar": "نقاط الفريق"}
+{"id": 1787, "en": "Team Wins", "ar": "انتصارات الفريق"}
+{"id": 1788, "en": "Total", "ar": "الإجمالي"}
+{"id": 1789, "en": "TOTALS", "ar": "الإجماليات"}
+{"id": 1790, "en": "Sharp Shooter", "ar": "قناص ماهر"}
+{"id": 1791, "en": "Sharpshooter (3 kills)! + 15%", "ar": "قناص ماهر (3 قتلى)! + 15%"}
+{"id": 1792, "en": "Sharpshooter (5 kills)! + 25%", "ar": "قناص ماهر (5 قتلى)! + 25%"}
+{"id": 1793, "en": "TBD] [Skins TBD]", "ar": "غير محدد] [المظاهر غير محددة]"}
+{"id": 1794, "en": "ÁÀÂÄÆÇÉÈÊËÍÌÎÏÑÓÒÔÖŒ§ÚÙÛÜ€?<>:;áàâäæçéèêëíìîïñóòôöœßúùûü€!@#$%^&*()\\ +}{<>?_\\=][,./-~¤ ¿`|¥£¢÷×«»•±™®°€ãœøõýÿÅŒØÕÝºÃ", "ar": "ÁÀÂÄÆÇÉÈÊËÍÌÎÏÑÓÒÔÖŒ§ÚÙÛÜ€?<>:;áàâäæçéèêëíìîïñóòôöœßúùûü€!@#$%^&*()\\ +}{<>?_\\=][,./-~¤ ¿`|¥£¢÷×«»•±™®°€ãœøõýÿÅŒØÕÝºÃ"}
+{"id": 1795, "en": "You have killed yourself!", "ar": "لقد قتلت نفسك!"}
+{"id": 1796, "en": "Swap?", "ar": "تبديل؟"}
+{"id": 1797, "en": "AD HOC SERVICE RECORD", "ar": "سجل خدمة اللعب المحلي"}
+{"id": 1798, "en": "ADMIN OPTIONS", "ar": "إعدادات المشرف"}
+{"id": 1799, "en": "ARCADE", "ar": "الأركيد"}
+{"id": 1800, "en": "Enter your name", "ar": "أدخل اسمك"}
+{"id": 1801, "en": "ARCADE MISSION UNLOCKED", "ar": "تم فتح مهمة أركيد"}
+{"id": 1802, "en": "TRY CAMPAIGN MODE", "ar": "جرب طور الحملة"}
+{"id": 1803, "en": "CONGRATULATIONS!\nOPERATION AVALANCHE COMPLETE", "ar": "تهانينا!\nاكتملت عملية أفالانش"}
+{"id": 1804, "en": "CONGRATULATIONS!\nOPERATION MARKET GARDEN COMPLETE", "ar": "تهانينا!\nاكتملت عملية ماركت غاردن"}
+{"id": 1805, "en": "CONGRATULATIONS!\nBATTLE OF THE BULGE COMPLETE", "ar": "تهانينا!\nاكتملت معركة الثغرة"}
+{"id": 1806, "en": "CAMPAIGN SERVICE RECORD", "ar": "سجل خدمة الحملة"}
+{"id": 1807, "en": "CAMPAIGN VIDEOS", "ar": "مقاطع فيديو الحملة"}
+{"id": 1808, "en": "CHECKPOINT", "ar": "نقطة تفتيش"}
+{"id": 1809, "en": "CONTROL SCHEME", "ar": "مخطط التحكم"}
+{"id": 1811, "en": "DEAD ZONE SETTINGS", "ar": "إعدادات المنطقة الميتة"}
+{"id": 1812, "en": "Lt. Berg", "ar": "الملازم بيرغ"}
+{"id": 1813, "en": "DIFFICULTY SELECT", "ar": "اختيار الصعوبة"}
+{"id": 1814, "en": "EA EXTRAS", "ar": "إضافات EA"}
+{"id": 1815, "en": "EASY DEFAULT SETTINGS", "ar": "الإعدادات الافتراضية السهلة"}
+{"id": 1816, "en": "Enter Password", "ar": "أدخل كلمة المرور"}
+{"id": 1817, "en": "Enter Profile Name", "ar": "أدخل اسم الملف الشخصي"}
+{"id": 1818, "en": "HELP TIPS", "ar": "نصائح المساعدة"}
+{"id": 1819, "en": "OPTIONS", "ar": "الإعدادات"}
+{"id": 1820, "en": "HIGHSCORE", "ar": "أعلى نتيجة"}
+{"id": 1821, "en": "INCORRECT PASSWORD", "ar": "كلمة مرور خاطئة"}
+{"id": 1822, "en": "GAME CREATION FAILED", "ar": "فشل إنشاء اللعبة"}
+{"id": 1823, "en": "Licensed by Nintendo", "ar": "مرخص من NINTENDO"}
+{"id": 1824, "en": "MANAGE PROFILES", "ar": "إدارة الملفات الشخصية"}
+{"id": 1825, "en": "Mission:", "ar": "المهمة:"}
+{"id": 1826, "en": "MISSION SELECT", "ar": "اختيار المهمة"}
+{"id": 1827, "en": "MULTIPLAYER SELECT", "ar": "اختيار اللعب الجماعي"}
+{"id": 1828, "en": "MULTIPLAYER SERVICE RECORD", "ar": "سجل خدمة اللعب الجماعي"}
+{"id": 1829, "en": "OPTIONS", "ar": "الإعدادات"}
+{"id": 1830, "en": "PLAYER OPTIONS", "ar": "إعدادات اللاعب"}
+{"id": 1831, "en": "to Start", "ar": "للبدء"}
+{"id": 1832, "en": "REPLAY LEVEL?", "ar": "إعادة المرحلة؟"}
+{"id": 1833, "en": "SERVER INFO", "ar": "معلومات الخادم"}
+{"id": 1834, "en": "SERVICE RECORD", "ar": "سجل الخدمة"}
+{"id": 1835, "en": "SERVICE RECORD AWARDS", "ar": "جوائز سجل الخدمة"}
+{"id": 1836, "en": "SERVICE RECORD RANKS", "ar": "رتب سجل الخدمة"}
+{"id": 1837, "en": "SKIRMISH SERVICE RECORD", "ar": "سجل خدمة المناوشة"}
+{"id": 1838, "en": "SKIRMISH", "ar": "المناوشة"}
+{"id": 1839, "en": "SUBMIT CHANGE", "ar": "إرسال التغيير"}
+{"id": 1840, "en": "SUBMIT VOTE", "ar": "إرسال التصويت"}
+{"id": 1841, "en": "VOTE", "ar": "تصويت"}
+{"id": 1842, "en": "VOTING OPTIONS", "ar": "خيارات التصويت"}
+{"id": 1843, "en": "Waiting on Host", "ar": "بانتظار المضيف"}
+{"id": 1844, "en": "WARNING", "ar": "تحذير"}
+{"id": 1845, "en": "You have team killed", "ar": "لقد قتلت زميلا في الفريق"}
+{"id": 1846, "en": "You have been kicked for excessive teamkilling", "ar": "تم طردك بسبب قتل زملاء الفريق المتكرر"}
+{"id": 1847, "en": "30 Seconds Remaining", "ar": "تبقى 30 ثانية"}
+{"id": 1848, "en": "DELETE PROFILE", "ar": "حذف الملف الشخصي"}
+{"id": 1849, "en": "LOAD PROFILE", "ar": "تحميل الملف الشخصي"}
+{"id": 1850, "en": "No data", "ar": "لا توجد بيانات"}
+{"id": 1851, "en": "SAVE PROFILE", "ar": "حفظ الملف الشخصي"}
+{"id": 1852, "en": "You require %iKB space to save your profile.", "ar": "تحتاج إلى مساحة %iKB لحفظ ملفك الشخصي."}
+{"id": 1853, "en": "ALL BONUS OBJECTIVES COMPLETED", "ar": "اكتملت جميع الأهداف الإضافية"}
+{"id": 1854, "en": "*", "ar": "*"}
+{"id": 1855, "en": "Authenticating", "ar": "جاري المصادقة"}
+{"id": 1856, "en": "Best Record", "ar": "أفضل رقم قياسي"}
+{"id": 1857, "en": "Best Records", "ar": "أفضل الأرقام القياسية"}
+{"id": 1858, "en": "block", "ar": "كتلة"}
+{"id": 1859, "en": "blocks", "ar": "كتل"}
+{"id": 1860, "en": "NOT ALL BONUS OBJECTIVES HAVE BEEN COMPLETED", "ar": "لم تكتمل جميع الأهداف الإضافية"}
+{"id": 1861, "en": "BRONZE", "ar": "برونزية"}
+{"id": 1862, "en": "Change failed", "ar": "فشل التغيير"}
+{"id": 1863, "en": "Change in progress", "ar": "التغيير قيد التنفيذ"}
+{"id": 1864, "en": "Change submitted", "ar": "تم إرسال التغيير"}
+{"id": 1865, "en": "Contacting Server", "ar": "جاري الاتصال بالخادم"}
+{"id": 1866, "en": "Continue", "ar": "متابعة"}
+{"id": 1867, "en": "© 2007 Electronic Arts Inc. All Rights Reserved.", "ar": "© 2007 ELECTRONIC ARTS INC. جميع الحقوق محفوظة."}
+{"id": 1868, "en": "D", "ar": "و"}
+{"id": 1869, "en": "Hero", "ar": "بطل"}
+{"id": 1870, "en": "You have been disconnected from the network", "ar": "تم قطع اتصالك بالشبكة"}
+{"id": 1871, "en": "Disconnection", "ar": "انقطاع الاتصال"}
+{"id": 1872, "en": "WINS!", "ar": "يفوز!"}
+{"id": 1873, "en": "DRAW BATTLE", "ar": "معركة تعادل"}
+{"id": 1874, "en": "Press 'Start button' to Continue", "ar": "اضغط زر START للمتابعة"}
+{"id": 1875, "en": "You can select the Control Scheme that best fits your playing style by selecting CONTROL SCHEMES in the OPTIONS menu.  You can also adjust a variety of control SETTINGS in the OPTIONS menu for a more customized experience.", "ar": "يمكنك اختيار مخطط التحكم المناسب لأسلوب لعبك من مخططات التحكم في قائمة الإعدادات، كما يمكنك ضبط خيارات التحكم الأخرى لتخصيص تجربتك."}
+{"id": 1876, "en": "To look around quickly, double-tap and hold in the direction you want to look when using the default Commando Control Scheme.", "ar": "للنظر حولك بسرعة، اضغط مرتين مع الاستمرار في الاتجاه المطلوب عند استخدام مخطط تحكم الكوماندوز الافتراضي."}
+{"id": 1877, "en": "Double tap and hold forward to perform a short SPRINT. While sprinting your energy level will start to deplete. It automatically refills when not sprinting.", "ar": "اضغط مرتين للأمام مع الاستمرار للركض السريع. تنخفض طاقتك أثناء الركض وتتعافى تلقائيا عند التوقف."}
+{"id": 1878, "en": "You can use the RADAR to help you find your MISSION OBJECTIVES. YELLOW STARS indicate PRIMARY OBJECTIVES. SECONDARY OBJECTIVES are not indicated on the RADAR.", "ar": "استخدم الرادار لإيجاد أهداف المهمة. تشير النجوم الصفراء إلى الأهداف الرئيسية، بينما لا تظهر الأهداف الثانوية على الرادار."}
+{"id": 1879, "en": "When standing, press the 'DPadD button' to CROUCH. When crouched, press the 'DPadD button' to stand up again.", "ar": "أثناء الوقوف، اضغط زر الاتجاه للأسفل للانحناء. وعند الانحناء، اضغط الزر نفسه للوقوف مجددا."}
+{"id": 1880, "en": "For increased accuracy, press and hold 'L button' to bring up your weapon's gunsights when using the default Commando Control Scheme.", "ar": "لزيادة الدقة، اضغط مع الاستمرار على زر L للتصويب عبر المنظار الحديدي عند استخدام مخطط الكوماندوز الافتراضي."}
+{"id": 1881, "en": "Press and hold 'L button' to use your sniper rifle's scope when using the default Commando Control Scheme. When in scope view, press 'DPadU button' to zoom in and 'DPadD button' to zoom out.", "ar": "اضغط مع الاستمرار على زر L لاستخدام منظار بندقية القنص في مخطط الكوماندوز الافتراضي. اضغط للأعلى للتقريب وللأسفل للتبعيد."}
+{"id": 1882, "en": "Use your gunsight view when crouched behind a low cover object to PEEK over the object.", "ar": "استخدم وضع التصويب أثناء الانحناء خلف ساتر منخفض للاستطلاع من فوقه."}
+{"id": 1883, "en": "When in gunsight view, press 'DPadL button' to LEAN left or 'DPadR button' to LEAN right.", "ar": "في وضع التصويب، اضغط زر الاتجاه لليسار للميل يسارا أو لليمين للميل يمينا."}
+{"id": 1884, "en": "To perform a TACTICAL RELOAD on most weapons, press 'DPadL button'. TACTICAL RELOADS do not apply to all weapons, such as the M1 Garand rifle which uses a non-reloadable clip and must be emptied before reloading.", "ar": "لإعادة التلقيم التكتيكي في معظم الأسلحة، اضغط زر الاتجاه لليسار. لا ينطبق ذلك على كل الأسلحة مثل M1 غاراند الذي يجب إفراغ مشطه قبل إعادة التلقيم."}
+{"id": 1885, "en": "Get in close and tap 'L button' to MELEE attack your enemies when using the default Commando Control Scheme.", "ar": "اقترب من الأعداء واضغط زر L لتنفيذ هجوم قتال قريب عند استخدام مخطط الكوماندوز الافتراضي."}
+{"id": 1886, "en": "To quickly switch from your primary weapon to your grenades, double tap 'DPadR button'.", "ar": "للتبديل السريع من سلاحك الرئيسي إلى القنابل اليدوية، اضغط زر الاتجاه لليمين مرتين."}
+{"id": 1887, "en": "When there's a live grenade nearby it will appear on your RADAR as an orange icon.  Move away from the GRENADE INDICATOR to avoid taking damage.", "ar": "عند وجود قنبلة نشطة قريبة، تظهر على الرادار كأيقونة برتقالية. ابتعد عن مؤشر القنبلة لتفادي الضرر."}
+{"id": 1888, "en": "While holding a grenade, you can cook it by holding 'L button' when using the default Commando Control Scheme. Once cooked, the grenade is live so be sure to throw it before it explodes.", "ar": "أثناء حمل قنبلة، يمكنك تجهيزها بالضغط المستمر على زر L في مخطط الكوماندوز الافتراضي. احرص على رميها قبل أن تنفجر."}
+{"id": 1889, "en": "In MULTIPLAYER games send quick BATTLE COMMANDS to teammates via the BATTLE COMMAND menu by pressing the USE button, 'DPadU button' when using the default Commando Control Scheme.", "ar": "في اللعب الجماعي، أرسل أوامر معركة سريعة لزملائك عبر قائمة أوامر المعركة بالضغط على زر الاستخدام (الاتجاه للأعلى) في مخطط الكوماندوز الافتراضي."}
+{"id": 1890, "en": "In MULTIPLAYER games send messages to other players via the BATTLE COMMAND menu by pressing the USE button, 'DPadU button' when using the default Commando Control Scheme. Select GLOBAL CHAT to send a message to all players or TEAM CHAT to send a message only to teammates.", "ar": "في اللعب الجماعي، أرسل رسائل للاعبين عبر قائمة أوامر المعركة بالضغط على زر الاستخدام (الاتجاه للأعلى). اختر الدردشة العامة للجميع أو دردشة الفريق لزملائك فقط."}
+{"id": 1891, "en": "%.2i:%.2i:%.2i Time Played", "ar": "%.2i:%.2i:%.2i وقت اللعب"}
+{"id": 1892, "en": "GOLD", "ar": "ذهبية"}
+{"id": 1893, "en": "Incorrect password.", "ar": "كلمة المرور غير صحيحة."}
+{"id": 1894, "en": "Game can not be created using invalid characters. Please only use A-Z and 0-9 when naming your game.", "ar": "لا يمكن إنشاء اللعبة بأحرف غير صالحة. يرجى استخدام A-Z و 0-9 فقط عند تسمية لعبتك."}
+{"id": 1895, "en": "You have been vote kicked.", "ar": "تم طردك بالتصويت."}
+{"id": 1896, "en": "K", "ar": "ق"}
+{"id": 1897, "en": "KB", "ar": "KB"}
+{"id": 1898, "en": "20 seconds until map cycle", "ar": "20 ثانية حتى تغيير الخريطة"}
+{"id": 1899, "en": "Re: Sink U-boats\nLocation: Port & Submarine Base\n\n\nYour primary objective is to knock-out three U-boats. When you reach a U-boat, find a way on to the deck and search for an appropriate spot to plant an explosive charge. You must manually set the fuse timer for each charge. If you can’t get on the U-boat deck you’ll have to get creative and look for some other way to blow it up…\n\nFinally, keep your eyes peeled for radios. Tune them to our hidden OSS frequency. Lt. Rafferty from HQ in London will keep in contact with you and give you further updates.", "ar": "الموضوع: إغراق الغواصات\nالموقع: الميناء وقاعدة الغواصات\n\n\nهدفك الرئيسي هو تدمير ثلاث غواصات ألمانية. عند الوصول إلى كل غواصة، اصعد إلى سطحها وابحث عن موضع مناسب لزرع عبوة ناسفة، واضبط مؤقتها يدويا. إن لم تستطع الصعود إلى السطح، فابحث عن طريقة مبتكرة لتفجيرها.\n\nأخيرا، ابحث عن أجهزة الراديو واضبطها على تردد OSS السري. سيتواصل معك الملازم رافيرتي من مقر لندن لتزويدك بالتحديثات."}
+{"id": 1900, "en": "Re: Destroy the Guns\nLocation: City\n\n\nAllied bombers have been directed to bomb the city to support the Rangers' advance. However, there are five Anti Air gun batteries in the city waiting to knock out our planes. You must destroy those Anti Aircraft guns! You'll need something big to take them out so keep your eyes peeled.\n\nKeep on the lookout for any targets of opportunity that you can destroy. It's not often that we get a shot like this.", "ar": "الموضوع: تدمير المدافع\nالموقع: المدينة\n\n\nتم توجيه قاذفات الحلفاء لقصف المدينة دعما لتقدم الرينجرز، لكن هناك خمس بطاريات مضادة للطائرات تترصد طائراتنا. يجب تدمير تلك المدافع المضادة للطائرات! ستحتاج إلى سلاح ثقيل لتدميرها، لذا أبق عينيك مفتوحتين.\n\nترقب أي أهداف سانحة يمكنك تدميرها، فلا تتاح لنا فرصة كهذه كثيرا."}
+{"id": 1901, "en": "Re: Through the Sewers\nLocation: Beneath the City\n\n\nAll we know for sure is that the city’s sewer systems are extensive. It’s probable that the enemy is using the sewer system to move supplies quickly underneath the city.\n\nIf you wind up in the sewers, scout them and do your best to destroy whatever operations the enemy has going on down there. However, your top priority is to get out and regroup with the Rangers. There’s a lot of fighting on the surface left to go.", "ar": "الموضوع: عبر المجاري\nالموقع: أسفل المدينة\n\n\nكل ما نعرفه يقينا هو أن شبكة مجاري المدينة واسعة جدا، ومن المرجح أن العدو يستخدمها لنقل الإمدادات بسرعة تحت المدينة.\n\nإذا وجدت نفسك في المجاري، استكشفها ودمر ما أمكنك من عمليات العدو هناك. لكن أولويتك القصوى هي الخروج والالتحاق بالرينجرز، فلا يزال هناك قتال عنيف على السطح."}
+{"id": 1902, "en": "Re: Destroy Train\nLocation: Village & Trainyard\n\n\nAt this moment the Germans are trying to ship a prototype V2 rocket out on a train. The station is at the outskirts of the city. You'll have to get through farmlands seething with enemy troops to get there.\n\nOnce you're at the station, knock out the train and destroy the rocket.", "ar": "الموضوع: تدمير القطار\nالموقع: القرية ومحطة القطار\n\n\nيحاول الألمان الآن شحن نموذج أولي لصاروخ V2 على متن قطار. تقع المحطة في أطراف المدينة، وسيتعين عليك عبور مزارع تعج بجنود العدو للوصول إليها.\n\nفور وصولك إلى المحطة، عطل القطار ودمر الصاروخ."}
+{"id": 1903, "en": "Re: Monastery Assault\nLocation: Monastery\n\n\nYou’ve crippled their underground operations. However, we still do not know what the enemy is really up to. The documents you found contained a hand written message from their leadership declaring that they’re developing some kind of super weapon.\n\nThe Rangers are assaulting a monastery known to have been used by German military scientists. Get in there and retrieve their work.", "ar": "الموضوع: اقتحام الدير\nالموقع: الدير\n\n\nلقد شللت عملياتهم تحت الأرض، لكننا ما زلنا نجهل مخطط العدو الحقيقي. احتوت الوثائق التي عثرت عليها على رسالة بخط اليد من قيادتهم تؤكد تطويرهم لسلاح خارق.\n\nيقتحم الرينجرز ديرا يعتقد أن علماء الجيش الألماني استخدموه. ادخل هناك واستعد أبحاثهم."}
+{"id": 1904, "en": "Re: Base Demolition\nLocation: Secret Base\n\n\nWe now know for certain that the Germans are making an Atomic Bomb.\n\nYour next objective is to breach their secret lab. It’s well guarded and you’ll have to get across a minefield first. Once you’re past the perimeter, seize all the papers and records you can. Destroy everything and demolish the base. We must stop the enemy here and now.", "ar": "الموضوع: نسف القاعدة\nالموقع: القاعدة السرية\n\n\nتأكدنا الآن أن الألمان يصنعون قنبلة ذرية.\n\nهدفك التالي هو اختراق مختبرهم السري. إنه محروس جيدا وعليك عبور حقل ألغام أولا. بعد تجاوز المحيط، استول على كل الأوراق والسجلات الممكنة، ودمر كل شيء وانسف القاعدة. يجب إيقاف العدو هنا والآن."}
+{"id": 1905, "en": "Re: Beach Attack\nLocation: Beach Head\n\n\nLt. Berg, welcome to your first operation with the O.S.S. You’re going in with the 5th Rangers. Their mission is to push through German defenses and liberate the city. You will be given your own objectives.\nYour first task is to fight your way along the beach and find a way into the fortified guard house. Expect tough resistance from the minute you land. You’re going in armed with your Thompson, pistol, and grenades and you’ll need to use them all in order to fight your way through. Move out!", "ar": "الموضوع: الهجوم على الشاطئ\nالموقع: رأس الشاطئ\n\n\nأيها الملازم بيرغ، مرحبا بك في أولى عملياتك مع OSS. ستنزل مع قوات الرينجرز الخامسة، ومهمتهم اختراق الدفاعات الألمانية وتحرير المدينة، بينما ستتولى أهدافك الخاصة.\nمهمتك الأولى هي القتال على طول الشاطئ وإيجاد مدخل لمبنى الحراسة المحصن. توقع مقاومة شرسة منذ لحظة الإنزال. أنت مسلح بتومسون ومسدس وقنابل يدوية وستحتاجها جميعا لشق طريقك. انطلق!"}
+{"id": 1906, "en": "Re: Downed Agent\nLocation: City\n\n\nI just received a report that our agent, Capt. Lasry stole an enemy airplane and was on his way back to England. Unfortunately, he was shot down over the city. The information he has is critical to us and you’re going to go back in and get it.\nThe area has been heavily bombed, but the Germans have re-fortified several positions. Your best plan of attack is to navigate your way through a minefield that blocks one side of the city. Be careful. One false move can prove fatal. Once past the minefield, locate Lasry and secure those files.\n\nCapt. Harris\nO.S.S.", "ar": "الموضوع: العميل المنكوب\nالموقع: المدينة\n\n\nتلقيت للتو تقريرا يفيد بأن عميلنا النقيب لاسري سرق طائرة معادية في طريقه إلى إنجلترا، لكنه أسقط فوق المدينة. المعلومات التي بحوزته بالغة الأهمية وعليك العودة لاستعادتها.\nتعرضت المنطقة لقصف عنيف، لكن الألمان أعادوا تحصين عدة مواقع. أفضل خطة هي شق طريقك عبر حقل ألغام يغلق أحد جوانب المدينة. كن حذرا، فأي خطوة خاطئة قد تكون قاتلة. بعد تجاوز الألغام، اعثر على لاسري وأمن تلك الملفات.\n\nالنقيب هاريس\nOSS"}
+{"id": 1907, "en": "Your primary objective is to knock-out three U-boats. When you reach a U-boat, find a way on to the deck and search for an appropriate spot to plant an explosive charge. You’ll need to manually set the fuse timer for each charge. If you can’t get on the U-boat deck you’ll have to get creative and look for some other way to blow it up…", "ar": "هدفك الرئيسي هو تدمير ثلاث غواصات ألمانية. عند الوصول إلى كل غواصة، اصعد إلى سطحها وابحث عن موضع مناسب لزرع عبوة ناسفة، واضبط مؤقتها يدويا. إن لم تستطع الصعود إلى السطح، فابحث عن طريقة مبتكرة لتفجيرها."}
+{"id": 1908, "en": "Allied bombers have been directed to bomb the city to support the Rangers' advance. However, there are five Anti Air gun batteries in the city waiting to knock out our planes. You must destroy those Anti Aircraft guns! You'll need something big to take them out so keep your eyes peeled.", "ar": "تم توجيه قاذفات الحلفاء لقصف المدينة دعما لتقدم الرينجرز، لكن هناك خمس بطاريات مضادة للطائرات تترصد طائراتنا. يجب تدمير تلك المدافع المضادة للطائرات! ستحتاج إلى سلاح ثقيل لتدميرها، لذا أبق عينيك مفتوحتين."}
+{"id": 1909, "en": "We are not intending to carry out any underground operations on this mission. So if you find yourself in the sewers, you’re off the plan. All we know for sure is that the city’s sewer systems are extensive. It’s probable that the enemy is using the sewer system to move supplies quickly through the city and as shelter from bombing.", "ar": "لا نخطط لأي عمليات تحت الأرض في هذه المهمة، لذا إن وجدت نفسك في المجاري فقد خرجت عن الخطة. نعلم فقط أن شبكة المجاري واسعة، ويرجح أن العدو يستخدمها لنقل الإمدادات والاحتماء من القصف."}
+{"id": 1910, "en": "At this moment the Germans are trying to ship a prototype V2 rocket out on a train. The station is in the outskirts of the city. You'll have to get through a farming community seething with Germans to get to it.", "ar": "يحاول الألمان الآن شحن نموذج أولي لصاروخ V2 على متن قطار. تقع المحطة في أطراف المدينة، وسيتعين عليك عبور منطقة زراعية تعج بالألمان للوصول إليها."}
+{"id": 1911, "en": "You’ve crippled their underground operations. However, we still do not know what the enemy is really up to. The documents you found contained a hand written message from their leadership declaring that they’re developing something that they consider to be their best hope to decisively win the war. ", "ar": "لقد شللت عملياتهم تحت الأرض، لكننا ما زلنا نجهل مخطط العدو الحقيقي. احتوت الوثائق التي عثرت عليها على رسالة بخط اليد من قيادتهم تؤكد تطويرهم لما يعتبرونه أملهم الأكبر لحسم الحرب."}
+{"id": 1912, "en": "We now know for certain that the Germans are making an Atomic Bomb. The A-bomb gives the Germans the power to destroy any target they want: a city, an army, a fleet, or anything else they want in an instant.", "ar": "تأكدنا الآن أن الألمان يصنعون قنبلة ذرية. تمنحهم القنبلة الذرية القدرة على تدمير أي هدف يريدونه: مدينة أو جيشا أو أسطولا في لحظة واحدة."}
+{"id": 1913, "en": "Lt. Berg, welcome to your first operation with the O.S.S. \nYou’re going to land on the beach with the 5th Rangers. Their mission is to push through German defenses and liberate the city. You will be given your own objectives.", "ar": "أيها الملازم بيرغ، مرحبا بك في أولى عملياتك مع OSS.\nستنزل على الشاطئ مع قوات الرينجرز الخامسة، ومهمتهم اختراق الدفاعات الألمانية وتحرير المدينة، بينما ستتولى أهدافك الخاصة."}
+{"id": 1914, "en": "I just received a report that our agent, Capt. Lasry stole an enemy airplane and was on his way back to England. Unfortunately, he was shot down over the city.\nThe information he has is critical to us and you’re going to go back in and get it. ", "ar": "تلقيت للتو تقريرا يفيد بأن عميلنا النقيب لاسري سرق طائرة معادية في طريقه إلى إنجلترا، لكنه أسقط فوق المدينة.\nالمعلومات التي بحوزته بالغة الأهمية وعليك العودة لاستعادتها."}
+{"id": 1915, "en": "Also, search for any documents or intel that will help us piece together the full extent of enemy operations here. The Germans like to keep their secrets locked away so look for hidden safes. Bust them open any way you can and take everything. Finally, keep your eyes peeled for radios. Tune them to our hidden OSS frequency. Lt. Rafferty from HQ in London will keep in contact with you and give you further updates.", "ar": "ابحث أيضا عن أي وثائق أو معلومات استخباراتية تكشف حجم عمليات العدو هنا. يحب الألمان إخفاء أسرارهم في خزائن سرية، فافتحها بأي وسيلة وخذ كل ما فيها. وأخيرا، ابحث عن أجهزة الراديو واضبطها على تردد OSS السري ليتواصل معك الملازم رافيرتي من لندن."}
+{"id": 1916, "en": "Keep on the lookout for any targets of opportunity that you can destroy. It's not often that we get a shot like this.", "ar": "ترقب أي أهداف سانحة يمكنك تدميرها، فلا تتاح لنا فرصة كهذه كثيرا."}
+{"id": 1917, "en": "If you wind up in the sewers, scout them and do your best to destroy whatever operations the enemy has going on down there. However, your top priority is to get out and regroup with the Rangers. There’s a lot of fighting on the surface left to go.", "ar": "إذا وجدت نفسك في المجاري، استكشفها ودمر ما أمكنك من عمليات العدو هناك. لكن أولويتك القصوى هي الخروج والالتحاق بالرينجرز، فلا يزال هناك قتال عنيف على السطح."}
+{"id": 1918, "en": "Once you're at the station, knock out the train and destroy the rocket.", "ar": "فور وصولك إلى المحطة، عطل القطار ودمر الصاروخ."}
+{"id": 1919, "en": "The Rangers are assaulting a monastery that is believed to have been used by German scientists that recently evacuated. Get in there and retrieve their work.", "ar": "يقتحم الرينجرز ديرا يعتقد أن علماء ألمانا أخلوا المكان منه مؤخرا. ادخل هناك واستعد أبحاثهم."}
+{"id": 1920, "en": "Your next objective is to breach their secret lab. It’s well guarded and you’ll have to get across a minefield first. Once you’re past the perimeter, seize all the papers and records you can. Destroy all opposition and demolish the base. We must stop the Germans here and now.", "ar": "هدفك التالي هو اختراق مختبرهم السري. إنه محروس جيدا وعليك عبور حقل ألغام أولا. بعد تجاوز المحيط، استول على كل الأوراق والسجلات الممكنة، واقض على كل مقاومة وانسف القاعدة. يجب إيقاف الألمان هنا والآن."}
+{"id": 1921, "en": "Your first task is to fight your way along the beach until you can find a way into the fortified guard house. German forces are determined to hold out against us so expect tough resistance from the minute you land. You’re going in armed with your Thompson, pistol, and grenades and you’ll need to use them all in order to fight your way through to victory. I'll brief you more when you get there. Move out!", "ar": "مهمتك الأولى هي القتال على طول الشاطئ حتى تجد مدخلا لمبنى الحراسة المحصن. القوات الألمانية مصممة على الصمود، فتوقع مقاومة شرسة منذ لحظة الإنزال. أنت مسلح بتومسون ومسدس وقنابل يدوية وستحتاجها جميعا لتحقيق النصر. سأطلعك على المزيد عند وصولك. انطلق!"}
+{"id": 1922, "en": "Even though the area has been heavily bombed the Germans have managed to re-fortify several positions there. Your best plan of attack is to navigate your way through a minefield that blocks one side of the city. I’m giving you a mine detector that you’ll use to pick your way through the mines. Be careful. One false move and you’ll be blown to shreds. Once past the minefield, locate Lasry and secure those files.", "ar": "رغم القصف العنيف للمنطقة، تمكن الألمان من إعادة تحصين عدة مواقع. أفضل خطة هي عبور حقل ألغام يغلق أحد جوانب المدينة. أزودك بكاشف ألغام لتشق طريقك عبرها. كن حذرا، فأي خطوة خاطئة ستمزقك إربا. بعد تجاوز الألغام، اعثر على لاسري وأمن تلك الملفات."}
+{"id": 1923, "en": "Capt. Harris\nO.S.S.", "ar": "النقيب هاريس\nOSS"}
+{"id": 1924, "en": "Capt. Harris\nO.S.S.", "ar": "النقيب هاريس\nOSS"}
+{"id": 1925, "en": "Capt. Harris\nO.S.S.", "ar": "النقيب هاريس\nOSS"}
+{"id": 1926, "en": "Capt. Harris\nO.S.S.", "ar": "النقيب هاريس\nOSS"}
+{"id": 1927, "en": "Capt. Harris\nO.S.S.", "ar": "النقيب هاريس\nOSS"}
+{"id": 1928, "en": "Capt. Harris\nO.S.S.", "ar": "النقيب هاريس\nOSS"}
+{"id": 1929, "en": "Capt. Harris\nO.S.S.", "ar": "النقيب هاريس\nOSS"}
+{"id": 1930, "en": "Capt. Harris\nO.S.S.", "ar": "النقيب هاريس\nOSS"}
+{"id": 1931, "en": "Re: Sink U-boats\nLocation: Port & Submarine Base", "ar": "الموضوع: إغراق الغواصات\nالموقع: الميناء وقاعدة الغواصات"}
+{"id": 1932, "en": "Re: Destroy the Guns\nLocation: City", "ar": "الموضوع: تدمير المدافع\nالموقع: المدينة"}
+{"id": 1933, "en": "Re: Through the Sewers\nLocation: Beneath the City", "ar": "الموضوع: عبر المجاري\nالموقع: أسفل المدينة"}
+{"id": 1934, "en": "Re: Destroy Train\nLocation: Village & Trainyard", "ar": "الموضوع: تدمير القطار\nالموقع: القرية ومحطة القطار"}
+{"id": 1935, "en": "Re: Monastery Assault\nLocation: Monastery", "ar": "الموضوع: اقتحام الدير\nالموقع: الدير"}
+{"id": 1936, "en": "Re: Base Demolition\nLocation: Secret Base", "ar": "الموضوع: نسف القاعدة\nالموقع: القاعدة السرية"}
+{"id": 1937, "en": "Re: Beach Attack\nLocation: Beach Head", "ar": "الموضوع: الهجوم على الشاطئ\nالموقع: رأس الشاطئ"}
+{"id": 1938, "en": "Re: Downed Agent\nLocation: City", "ar": "الموضوع: العميل المنكوب\nالموقع: المدينة"}
+{"id": 1939, "en": "Medal of Honor Heroes™ 2", "ar": "MEDAL OF HONOR HEROES™ 2"}
+{"id": 1940, "en": "Respawn in %d.%d seconds", "ar": "إعادة الظهور خلال %d.%d ثانية"}
+{"id": 1941, "en": "Waiting for other team", "ar": "بانتظار الفريق الآخر"}
+{"id": 1942, "en": "Network Error", "ar": "خطأ في الشبكة"}
+{"id": 1943, "en": "NEW RECORD!", "ar": "رقم قياسي جديد!"}
+{"id": 1944, "en": "NEW RECORD ACHIEVED", "ar": "تم تحقيق رقم قياسي جديد"}
+{"id": 1945, "en": "You have made no changes.", "ar": "لم تقم بأي تغييرات."}
+{"id": 1946, "en": "You have made changes to your options but have selected BACK. Please press 'Circle button' on the Options screen if you wish to save your changes. \nDo you wish to cancel your changes?", "ar": "لقد أجريت تغييرات على إعداداتك ولكنك اخترت رجوع. اضغط زر الدائرة في شاشة الإعدادات إذا كنت ترغب في حفظ التغييرات.\nهل تريد إلغاء التغييرات؟"}
+{"id": 1947, "en": "Created {M}/{D}/{Y} {Hr}:{Min}:{S}", "ar": "أنشئ في {M}/{D}/{Y} {Hr}:{Min}:{S}"}
+{"id": 1948, "en": "Created {D}/{M}/{Y} {Hr}:{Min}:{S}", "ar": "أنشئ في {D}/{M}/{Y} {Hr}:{Min}:{S}"}
+{"id": 1949, "en": "Twist the Wii Remote to the Right and Left to locate Lt. Rafferty's Radio signal.", "ar": "أدر جهاز WII REMOTE يمينا ويسارا لتحديد إشارة راديو الملازم رافيرتي."}
+{"id": 1950, "en": "Press the A Button to lock in to Lt. Rafferty's signal and receive your update from the OSS.", "ar": "اضغط زر A لتثبيت إشارة الملازم رافيرتي وتلقي التحديث من OSS."}
+{"id": 1951, "en": "You must lock onto to the correct Radio signal before time runs out!", "ar": "يجب تثبيت إشارة الراديو الصحيحة قبل نفاد الوقت!"}
+{"id": 1952, "en": "INFILTRATION", "ar": "التسلل"}
+{"id": 1953, "en": "DEATHMATCH", "ar": "معركة الموت"}
+{"id": 1954, "en": "TEAM DEATHMATCH", "ar": "معركة الموت الجماعية"}
+{"id": 1955, "en": "You have been disconnected from the network.", "ar": "تم قطع اتصالك بالشبكة."}
+{"id": 1956, "en": "You have been disconnected from the network.", "ar": "تم قطع اتصالك بالشبكة."}
+{"id": 1957, "en": "S", "ar": "ن"}
+{"id": 1958, "en": "SILVER", "ar": "فضية"}
+{"id": 1959, "en": "Submitting change", "ar": "جاري إرسال التغيير"}
+{"id": 1960, "en": "Submitting vote", "ar": "جاري إرسال التصويت"}
+{"id": 1961, "en": "Time Remaining", "ar": "الوقت المتبقي"}
+{"id": 1962, "en": "Play Campaign to Unlock Skirmish Maps", "ar": "العب الحملة لفتح خرائط المناوشة"}
+{"id": 1963, "en": "%i of %i items unlocked", "ar": "تم فتح %i من أصل %i عنصر"}
+{"id": 1964, "en": "NEW VOTE ALLOWED IN:", "ar": "يسمح بتصويت جديد خلال:"}
+{"id": 1965, "en": "Vote Change", "ar": "التصويت على التغيير"}
+{"id": 1966, "en": "Vote failed", "ar": "فشل التصويت"}
+{"id": 1967, "en": "Vote in progress", "ar": "التصويت قيد التقدم"}
+{"id": 1968, "en": "Vote Kick", "ar": "التصويت على الطرد"}
+{"id": 1969, "en": "Vote submitted", "ar": "تم إرسال التصويت"}
+{"id": 1970, "en": "Waiting for Host to Initialize Server", "ar": "بانتظار المضيف لتهيئة الخادم"}
+{"id": 1971, "en": "WIN!", "ar": "فوز!"}
+{"id": 1972, "en": "The WLAN switch is OFF, please turn it back ON. You will be returned to the Multiplayer Menu.", "ar": "مفتاح WLAN متوقف، يرجى تشغيله مجددا. ستتم إعادتك إلى قائمة اللعب الجماعي."}
+{"id": 1973, "en": "Press 'Start button' to continue", "ar": "اضغط زر START للمتابعة"}
+{"id": 1974, "en": "TUTORIAL MENU", "ar": "قائمة التدريب"}
+{"id": 1975, "en": "Press [>cancel_button] to skip all", "ar": "اضغط [>cancel_button] لتخطي الكل"}
+{"id": 1976, "en": "Returning from sleep mode", "ar": "جاري العودة من وضع السكون"}
+{"id": 1977, "en": "Vote to kick failed", "ar": "فشل التصويت على الطرد"}
+{"id": 1978, "en": "Vote to kick passed", "ar": "نجح التصويت على الطرد"}
+{"id": 1979, "en": "Vote Started", "ar": "بدأ التصويت"}
+{"id": 1980, "en": "Vote to change map failed", "ar": "فشل التصويت على تغيير الخريطة"}
+{"id": 1981, "en": "Vote to change map passed", "ar": "نجح التصويت على تغيير الخريطة"}
+{"id": 1982, "en": "Vote Started", "ar": "بدأ التصويت"}
+{"id": 1983, "en": "50 Cal", "ar": "عيار 50"}
+{"id": 1984, "en": "BAR", "ar": "BAR"}
+{"id": 1985, "en": "Boys Antitank Rifle", "ar": "بندقية بويز المضادة للدبابات"}
+{"id": 1986, "en": "Bren", "ar": "برين"}
+{"id": 1987, "en": "Brit Grenade", "ar": "قنبلة بريطانية"}
+{"id": 1988, "en": "DP1928", "ar": "DP1928"}
+{"id": 1989, "en": "Springfield Rifle", "ar": "بندقية سبرينغفيلد"}
+{"id": 1990, "en": "Springfield Rifle", "ar": "بندقية سبرينغفيلد"}
+{"id": 1991, "en": "German 88", "ar": "مدفع 88 الألماني"}
+{"id": 1992, "en": "Gewehr Rifle", "ar": "بندقية غيفير"}
+{"id": 1993, "en": "Gewehr Rifle", "ar": "بندقية غيفير"}
+{"id": 1994, "en": "Karabiner 98k", "ar": "كارابينر 98K"}
+{"id": 1995, "en": "Lewis", "ar": "لويس"}
+{"id": 1996, "en": "Lugur", "ar": "لوغر"}
+{"id": 1997, "en": "M1911 Pistol", "ar": "مسدس M1911"}
+{"id": 1998, "en": "M1 Bazooka", "ar": "بازوكا M1"}
+{"id": 1999, "en": "M1 Garand", "ar": "M1 غاراند"}
+{"id": 2000, "en": "M1 Garand", "ar": "M1 غاراند"}
+{"id": 2001, "en": "M1 Mine", "ar": "لغم M1"}
+{"id": 2002, "en": "M1 Thompson SMG", "ar": "رشاش M1 تومسون"}
+{"id": 2003, "en": "Grenade", "ar": "قنبلة يدوية"}
+{"id": 2004, "en": "Grenade Pouch", "ar": "جراب قنابل"}
+{"id": 2005, "en": "M9 Bazooka", "ar": "بازوكا M9"}
+{"id": 2006, "en": "Map", "ar": "خريطة"}
+{"id": 2007, "en": "Maxim 1910", "ar": "ماكسيم 1910"}
+{"id": 2008, "en": "Medkit", "ar": "حقيبة إسعاف"}
+{"id": 2009, "en": "Melee Attack", "ar": "هجوم قتال قريب"}
+{"id": 2010, "en": "MG42", "ar": "MG42"}
+{"id": 2011, "en": "Moisan-Nagant 1891", "ar": "موسين ناغانت 1891"}
+{"id": 2012, "en": "Moisan-Nagant VP", "ar": "موسين ناغانت VP"}
+{"id": 2013, "en": "Molotov Cocktail", "ar": "زجاجة مولوتوف"}
+{"id": 2014, "en": "MP28", "ar": "MP28"}
+{"id": 2015, "en": "MP40 SMG", "ar": "رشاش MP40"}
+{"id": 2016, "en": "Panzerschreck", "ar": "بانزرشريك"}
+{"id": 2017, "en": "PPSh", "ar": "PPSH"}
+{"id": 2018, "en": "Remington 141", "ar": "ريمنغتون 141"}
+{"id": 2019, "en": "Satchel Charge", "ar": "عبوة ناسفة"}
+{"id": 2020, "en": "Shotgun", "ar": "بندقية صيد"}
+{"id": 2021, "en": "Sten Mk II", "ar": "ستين MK II"}
+{"id": 2022, "en": "StG44", "ar": "STG44"}
+{"id": 2023, "en": "Stick Grenade", "ar": "قنبلة عصوية"}
+{"id": 2024, "en": "Tokarev", "ar": "توكاريف"}
+{"id": 2025, "en": "Vickers Mk3", "ar": "فيكرز MK3"}
+{"id": 2026, "en": "Webley", "ar": "ويبلي"}
+{"id": 2027, "en": "Press USE to pick up %1", "ar": "اضغط زر الاستخدام لالتقاط %1"}
+{"id": 2028, "en": "Hold 'L button' to pick up %1", "ar": "اضغط مع الاستمرار على زر L لالتقاط %1"}
+{"id": 2029, "en": "Hold USE to swap %1 to %2", "ar": "اضغط باستمرار على الاستخدام لتبديل %1 إلى %2"}
+{"id": 2030, "en": "You were killed by %1", "ar": "لقد قتلك %1"}
+{"id": 2031, "en": "You were killed by Teammate %1", "ar": "لقد قتلك زميلك %1"}
